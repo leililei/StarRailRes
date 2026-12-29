@@ -48,3 +48,62 @@ StarRailRes
 ## Links
 
 Game data source: [Dimbreath/StarRailData](https://github.com/Dimbreath/StarRailData)
+
+## 发布索引
+
+根目录的 `manifest.json` 是给 GitHub Pages 聚合站读取的入口；`data/resources/` 是按分类
+拆分的资源分片。当前发布两个分片：
+
+| 分片 | 分类 | 条数 |
+| --- | --- | --- |
+| `data/resources/character.json` | 角色 | 101 |
+| `data/resources/light_cone.json` | 光锥 | 174 |
+
+分片由仓库内已有的索引文件生成，不依赖仓库外的临时文件：
+
+- 角色：`index_min/<语言>/characters.json` + `image/character_portrait/<id>.png`（立绘）
+  + `icon/character/<id>.png`（缩略图）
+- 光锥：`index_min/<语言>/light_cones.json` + `image/light_cone_portrait/<id>.png`（立绘）
+  + `icon/light_cone/<id>.png`（缩略图）
+
+`image` 资源的结构如下：
+
+```json
+"asset": {
+  "type": "image",
+  "uri": "image/character_portrait/1001.png",
+  "thumbnail_uri": "icon/character/1001.png"
+}
+```
+
+`uri` 是立绘大图，`thumbnail_uri` 是缩略图。`image/character_preview/`、
+`image/light_cone_preview/`、`icon/avatar/` 等目录仍然保留在仓库里，但当前不写入分片。
+
+`name_i18n` 会读取 `index_min/` 下的全部语言目录，当前有 13 个：`cht、cn、de、en、es、fr、
+id、jp、kr、pt、ru、th、vi`，输出时转换成对应的 BCP 47 语言标签：
+
+| 目录 | 标签 | 说明 |
+| --- | --- | --- |
+| `cn` | `zh-CN` | 简体中文 |
+| `cht` | `zh-TW` | 繁体中文（用词为台湾腔：網路、裡面、品質、專案） |
+| `jp` | `ja-JP` | 目录名不是 ISO 639-1 代码，日语应为 `ja` |
+| `kr` | `ko-KR` | 目录名不是 ISO 639-1 代码，韩语应为 `ko` |
+| `pt` | `pt-BR` | 巴西葡萄牙语（tela、usuário、você；没有 ecrã、utilizador） |
+| `es` | `es-419` | 拉美西班牙语（没有 vosotros、coger；用 frijol、computadora、celular） |
+| 其余 | 同名加地区 | `de-DE`、`en-US`、`fr-FR`、`id-ID`、`ru-RU`、`th-TH`、`vi-VN` |
+
+标签取的是仓库里实际文本的变体，而不是目录名的字面意思，所以 `pt` 不是 `pt-PT`、
+`es` 不是 `es-ES`。以后新增语言目录会被脚本自动发现。`index_new/` 与 `index_min/`
+内容相同，只是后者去掉了空白，脚本读取的是 `index_min/`。
+
+生成脚本为 `scripts/build-manifest.mjs`，需要 Node.js（已在 Node.js 26 上验证）。修改索引
+或增删立绘后，在仓库根目录运行：
+
+```powershell
+node scripts/build-manifest.mjs
+node scripts/build-manifest.mjs --check
+```
+
+第一条命令更新分片和 `manifest.json`；`--check` 只校验文件是否最新，不写入，可用于 CI。
+`manifest.json` 中每个分片带有 `category`、`category_name_i18n`、`url` 和 `count`。
+根目录的 `.nojekyll` 让 GitHub Pages 原样发布这些静态文件。
