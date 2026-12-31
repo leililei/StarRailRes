@@ -131,8 +131,7 @@ function buildShard(def, languages) {
     return {
       id,
       category: def.category,
-      parent_category: null,
-      parent_id: null,
+      links: [],
       name_i18n: nameI18n,
       asset: { type: 'image', uri, thumbnail_uri: thumbnailUri },
     };

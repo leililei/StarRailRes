@@ -11,8 +11,7 @@
     {
       "id": "20000",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "鋒鏑",
         "zh-CN": "锋镝",
@@ -37,8 +36,7 @@
     {
       "id": "20001",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "物穰",
         "zh-CN": "物穰",
@@ -63,8 +61,7 @@
     {
       "id": "20002",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "天傾",
         "zh-CN": "天倾",
@@ -89,8 +86,7 @@
     {
       "id": "20003",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "琥珀",
         "zh-CN": "琥珀",
@@ -115,8 +111,7 @@
     {
       "id": "20004",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "幽邃",
         "zh-CN": "幽邃",
@@ -141,8 +136,7 @@
     {
       "id": "20005",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "齊頌",
         "zh-CN": "齐颂",
@@ -167,8 +161,7 @@
     {
       "id": "20006",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "智庫",
         "zh-CN": "智库",
@@ -193,8 +186,7 @@
     {
       "id": "20007",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "離弦",
         "zh-CN": "离弦",
@@ -219,8 +211,7 @@
     {
       "id": "20008",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "嘉果",
         "zh-CN": "嘉果",
@@ -245,8 +236,7 @@
     {
       "id": "20009",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "樂圮",
         "zh-CN": "乐圮",
@@ -271,8 +261,7 @@
     {
       "id": "20010",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "戍禦",
         "zh-CN": "戍御",
@@ -297,8 +286,7 @@
     {
       "id": "20011",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "淵環",
         "zh-CN": "渊环",
@@ -323,8 +311,7 @@
     {
       "id": "20012",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "輪契",
         "zh-CN": "轮契",
@@ -349,8 +336,7 @@
     {
       "id": "20013",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "靈鑰",
         "zh-CN": "灵钥",
@@ -375,8 +361,7 @@
     {
       "id": "20014",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "相抗",
         "zh-CN": "相抗",
@@ -401,8 +386,7 @@
     {
       "id": "20015",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "蕃息",
         "zh-CN": "蕃息",
@@ -427,8 +411,7 @@
     {
       "id": "20016",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "俱歿",
         "zh-CN": "俱殁",
@@ -453,8 +436,7 @@
     {
       "id": "20017",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "開疆",
         "zh-CN": "开疆",
@@ -479,8 +461,7 @@
     {
       "id": "20018",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "匿影",
         "zh-CN": "匿影",
@@ -505,8 +486,7 @@
     {
       "id": "20019",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "調和",
         "zh-CN": "调和",
@@ -531,8 +511,7 @@
     {
       "id": "20020",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "睿見",
         "zh-CN": "睿见",
@@ -557,8 +536,7 @@
     {
       "id": "20021",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "焚影",
         "zh-CN": "焚影",
@@ -583,8 +561,7 @@
     {
       "id": "20022",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "溯憶",
         "zh-CN": "溯忆",
@@ -609,8 +586,7 @@
     {
       "id": "20023",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "嗤笑",
         "zh-CN": "嗤笑",
@@ -635,8 +611,7 @@
     {
       "id": "20024",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "殘淚",
         "zh-CN": "残泪",
@@ -661,8 +636,7 @@
     {
       "id": "21000",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "一場術後對話",
         "zh-CN": "一场术后对话",
@@ -687,8 +661,7 @@
     {
       "id": "21001",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "晚安與睡顏",
         "zh-CN": "晚安与睡颜",
@@ -713,8 +686,7 @@
     {
       "id": "21002",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "餘生的第一天",
         "zh-CN": "余生的第一天",
@@ -739,8 +711,7 @@
     {
       "id": "21003",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "唯有沉默",
         "zh-CN": "唯有沉默",
@@ -765,8 +736,7 @@
     {
       "id": "21004",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "記憶中的模樣",
         "zh-CN": "记忆中的模样",
@@ -791,8 +761,7 @@
     {
       "id": "21005",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "鼴鼠黨歡迎你",
         "zh-CN": "鼹鼠党欢迎你",
@@ -817,8 +786,7 @@
     {
       "id": "21006",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "「我」的誕生",
         "zh-CN": "「我」的诞生",
@@ -843,8 +811,7 @@
     {
       "id": "21007",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "同一種心情",
         "zh-CN": "同一种心情",
@@ -869,8 +836,7 @@
     {
       "id": "21008",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "獵物的視線",
         "zh-CN": "猎物的视线",
@@ -895,8 +861,7 @@
     {
       "id": "21009",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "朗道的選擇",
         "zh-CN": "朗道的选择",
@@ -921,8 +886,7 @@
     {
       "id": "21010",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "論劍",
         "zh-CN": "论剑",
@@ -947,8 +911,7 @@
     {
       "id": "21011",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "與行星相會",
         "zh-CN": "与行星相会",
@@ -973,8 +936,7 @@
     {
       "id": "21012",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "秘密誓心",
         "zh-CN": "秘密誓心",
@@ -999,8 +961,7 @@
     {
       "id": "21013",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "別讓世界靜下來",
         "zh-CN": "别让世界静下来",
@@ -1025,8 +986,7 @@
     {
       "id": "21014",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "此時恰好",
         "zh-CN": "此时恰好",
@@ -1051,8 +1011,7 @@
     {
       "id": "21015",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "決心如汗珠般閃耀",
         "zh-CN": "决心如汗珠般闪耀",
@@ -1077,8 +1036,7 @@
     {
       "id": "21016",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "宇宙市場趨勢",
         "zh-CN": "宇宙市场趋势",
@@ -1103,8 +1061,7 @@
     {
       "id": "21017",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "按個追蹤吧！",
         "zh-CN": "点个关注吧！",
@@ -1129,8 +1086,7 @@
     {
       "id": "21018",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "舞！舞！舞！",
         "zh-CN": "舞！舞！舞！",
@@ -1155,8 +1111,7 @@
     {
       "id": "21019",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "在藍天下",
         "zh-CN": "在蓝天下",
@@ -1181,8 +1136,7 @@
     {
       "id": "21020",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "天才們的休憩",
         "zh-CN": "天才们的休憩",
@@ -1207,8 +1161,7 @@
     {
       "id": "21021",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "等價交換",
         "zh-CN": "等价交换",
@@ -1233,8 +1186,7 @@
     {
       "id": "21022",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "延長記號",
         "zh-CN": "延长记号",
@@ -1259,8 +1211,7 @@
     {
       "id": "21023",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "我們是地火",
         "zh-CN": "我们是地火",
@@ -1285,8 +1236,7 @@
     {
       "id": "21024",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "春水初生",
         "zh-CN": "春水初生",
@@ -1311,8 +1261,7 @@
     {
       "id": "21025",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "過往未來",
         "zh-CN": "过往未来",
@@ -1337,8 +1286,7 @@
     {
       "id": "21026",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "汪！散步時間！",
         "zh-CN": "汪！散步时间！",
@@ -1363,8 +1311,7 @@
     {
       "id": "21027",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "早餐的儀式感",
         "zh-CN": "早餐的仪式感",
@@ -1389,8 +1336,7 @@
     {
       "id": "21028",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "暖夜不會漫長",
         "zh-CN": "暖夜不会漫长",
@@ -1415,8 +1361,7 @@
     {
       "id": "21029",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "後會有期",
         "zh-CN": "后会有期",
@@ -1441,8 +1386,7 @@
     {
       "id": "21030",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "這就是我啦！",
         "zh-CN": "这就是我啦！",
@@ -1467,8 +1411,7 @@
     {
       "id": "21031",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "重返幽冥",
         "zh-CN": "重返幽冥",
@@ -1493,8 +1436,7 @@
     {
       "id": "21032",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "鏤月裁雲之意",
         "zh-CN": "镂月裁云之意",
@@ -1519,8 +1461,7 @@
     {
       "id": "21033",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "無處可逃",
         "zh-CN": "无处可逃",
@@ -1545,8 +1486,7 @@
     {
       "id": "21034",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "今日亦是和平的一日",
         "zh-CN": "今日亦是和平的一日",
@@ -1571,8 +1511,7 @@
     {
       "id": "21035",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "何物為真",
         "zh-CN": "何物为真",
@@ -1597,8 +1536,7 @@
     {
       "id": "21036",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "美夢小鎮大冒險",
         "zh-CN": "美梦小镇大冒险",
@@ -1623,8 +1561,7 @@
     {
       "id": "21037",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "最後的贏家",
         "zh-CN": "最后的赢家",
@@ -1649,8 +1586,7 @@
     {
       "id": "21038",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "在火的遠處",
         "zh-CN": "在火的远处",
@@ -1675,8 +1611,7 @@
     {
       "id": "21039",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "織造命運之線",
         "zh-CN": "织造命运之线",
@@ -1701,8 +1636,7 @@
     {
       "id": "21040",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銀河淪陷日",
         "zh-CN": "银河沦陷日",
@@ -1727,8 +1661,7 @@
     {
       "id": "21041",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "好戲開演",
         "zh-CN": "好戏开演",
@@ -1753,8 +1686,7 @@
     {
       "id": "21042",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銘記於心的約定",
         "zh-CN": "铭记于心的约定",
@@ -1779,8 +1711,7 @@
     {
       "id": "21043",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "兩個人的演唱會",
         "zh-CN": "两个人的演唱会",
@@ -1805,8 +1736,7 @@
     {
       "id": "21044",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "無邊曼舞",
         "zh-CN": "无边曼舞",
@@ -1831,8 +1761,7 @@
     {
       "id": "21045",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "諧樂靜默之後",
         "zh-CN": "谐乐静默之后",
@@ -1857,8 +1786,7 @@
     {
       "id": "21046",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "芳華待灼",
         "zh-CN": "芳华待灼",
@@ -1883,8 +1811,7 @@
     {
       "id": "21047",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "黑夜如影隨行",
         "zh-CN": "黑夜如影随行",
@@ -1909,8 +1836,7 @@
     {
       "id": "21048",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "夢的蒙太奇",
         "zh-CN": "梦的蒙太奇",
@@ -1935,8 +1861,7 @@
     {
       "id": "21050",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "勝利只在朝夕間",
         "zh-CN": "胜利只在朝夕间",
@@ -1961,8 +1886,7 @@
     {
       "id": "21051",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "天才們的問候",
         "zh-CN": "天才们的问候",
@@ -1987,8 +1911,7 @@
     {
       "id": "21052",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "多流汗，少流淚",
         "zh-CN": "多流汗，少流泪",
@@ -2013,8 +1936,7 @@
     {
       "id": "21053",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "願旅途永遠坦然",
         "zh-CN": "愿旅途永远坦然",
@@ -2039,8 +1961,7 @@
     {
       "id": "21054",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "故事的下一頁",
         "zh-CN": "故事的下一页",
@@ -2065,8 +1986,7 @@
     {
       "id": "21055",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "直到明天的明天",
         "zh-CN": "直到明天的明天",
@@ -2091,8 +2011,7 @@
     {
       "id": "21056",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "追逐風的時候",
         "zh-CN": "追逐风的时候",
@@ -2117,8 +2036,7 @@
     {
       "id": "21057",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "花兒不會忘記",
         "zh-CN": "花儿不会忘记",
@@ -2143,8 +2061,7 @@
     {
       "id": "21058",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "一行往日的血",
         "zh-CN": "一行往日的血",
@@ -2169,8 +2086,7 @@
     {
       "id": "21060",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "氤氳麥香的夢",
         "zh-CN": "氤氲麦香的梦",
@@ -2195,8 +2111,7 @@
     {
       "id": "21061",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "假日浴場大冒險",
         "zh-CN": "假日浴场大冒险",
@@ -2221,8 +2136,7 @@
     {
       "id": "21062",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "於那終點再見",
         "zh-CN": "于那终点再见",
@@ -2247,8 +2161,7 @@
     {
       "id": "21064",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "菇菇嘎嘎歷險記",
         "zh-CN": "菇菇嘎嘎历险记",
@@ -2273,8 +2186,7 @@
     {
       "id": "21065",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "今日好手氣",
         "zh-CN": "今日好手气",
@@ -2299,8 +2211,7 @@
     {
       "id": "21066",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "放個小假",
         "zh-CN": "放个短假",
@@ -2325,8 +2236,7 @@
     {
       "id": "22000",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "新手任務開始前",
         "zh-CN": "新手任务开始前",
@@ -2351,8 +2261,7 @@
     {
       "id": "22001",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "嘿，我在這裡",
         "zh-CN": "嘿，我在这儿",
@@ -2377,8 +2286,7 @@
     {
       "id": "22002",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "為了明日的旅途",
         "zh-CN": "为了明日的旅途",
@@ -2403,8 +2311,7 @@
     {
       "id": "22003",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "忍事錄•音律狩獵",
         "zh-CN": "忍事录•音律狩猎",
@@ -2429,8 +2336,7 @@
     {
       "id": "22004",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "宇宙大生意",
         "zh-CN": "宇宙大生意",
@@ -2455,8 +2361,7 @@
     {
       "id": "22005",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "永遠的迷境飯",
         "zh-CN": "永远的迷境饭",
@@ -2481,8 +2386,7 @@
     {
       "id": "22006",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "飛向粉紅色的明天",
         "zh-CN": "飞向粉色的明天",
@@ -2507,8 +2411,7 @@
     {
       "id": "22007",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "未來，有我們一起",
         "zh-CN": "未来，有我们一起",
@@ -2533,8 +2436,7 @@
     {
       "id": "22008",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "向著地平線的終點",
         "zh-CN": "向着地平线的终点",
@@ -2559,8 +2461,7 @@
     {
       "id": "22009",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "在世界盡頭相會吧！",
         "zh-CN": "在世界尽头相会吧！",
@@ -2585,8 +2486,7 @@
     {
       "id": "23000",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銀河鐵道之夜",
         "zh-CN": "银河铁道之夜",
@@ -2611,8 +2511,7 @@
     {
       "id": "23001",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "於夜色中",
         "zh-CN": "于夜色中",
@@ -2637,8 +2536,7 @@
     {
       "id": "23002",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "無可取代的東西",
         "zh-CN": "无可取代的东西",
@@ -2663,8 +2561,7 @@
     {
       "id": "23003",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "但戰鬥還未結束",
         "zh-CN": "但战斗还未结束",
@@ -2689,8 +2586,7 @@
     {
       "id": "23004",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "以世界之名",
         "zh-CN": "以世界之名",
@@ -2715,8 +2611,7 @@
     {
       "id": "23005",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "制勝的瞬間",
         "zh-CN": "制胜的瞬间",
@@ -2741,8 +2636,7 @@
     {
       "id": "23006",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "只需等待",
         "zh-CN": "只需等待",
@@ -2767,8 +2661,7 @@
     {
       "id": "23007",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "雨一直下",
         "zh-CN": "雨一直下",
@@ -2793,8 +2686,7 @@
     {
       "id": "23008",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "棺的迴響",
         "zh-CN": "棺的回响",
@@ -2819,8 +2711,7 @@
     {
       "id": "23009",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "到不了的彼岸",
         "zh-CN": "到不了的彼岸",
@@ -2845,8 +2736,7 @@
     {
       "id": "23010",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "拂曉之前",
         "zh-CN": "拂晓之前",
@@ -2871,8 +2761,7 @@
     {
       "id": "23011",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "她已閉上雙眼",
         "zh-CN": "她已闭上双眼",
@@ -2897,8 +2786,7 @@
     {
       "id": "23012",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "如泥酣眠",
         "zh-CN": "如泥酣眠",
@@ -2923,8 +2811,7 @@
     {
       "id": "23013",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "時節不居",
         "zh-CN": "时节不居",
@@ -2949,8 +2836,7 @@
     {
       "id": "23014",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "此身為劍",
         "zh-CN": "此身为剑",
@@ -2975,8 +2861,7 @@
     {
       "id": "23015",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "比陽光更明亮的",
         "zh-CN": "比阳光更明亮的",
@@ -3001,8 +2886,7 @@
     {
       "id": "23016",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "煩惱著，幸福著",
         "zh-CN": "烦恼着，幸福着",
@@ -3027,8 +2911,7 @@
     {
       "id": "23017",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "驚魂夜",
         "zh-CN": "惊魂夜",
@@ -3053,8 +2936,7 @@
     {
       "id": "23018",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "片刻，留在眼底",
         "zh-CN": "片刻，留在眼底",
@@ -3079,8 +2961,7 @@
     {
       "id": "23019",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "鏡中故我",
         "zh-CN": "镜中故我",
@@ -3105,8 +2986,7 @@
     {
       "id": "23020",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "純粹思維的洗禮",
         "zh-CN": "纯粹思维的洗礼",
@@ -3131,8 +3011,7 @@
     {
       "id": "23021",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "遊戲塵寰",
         "zh-CN": "游戏尘寰",
@@ -3157,8 +3036,7 @@
     {
       "id": "23022",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "重塑時光之憶",
         "zh-CN": "重塑时光之忆",
@@ -3183,8 +3061,7 @@
     {
       "id": "23023",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "命運從未公平",
         "zh-CN": "命运从未公平",
@@ -3209,8 +3086,7 @@
     {
       "id": "23024",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "行於流逝的岸",
         "zh-CN": "行于流逝的岸",
@@ -3235,8 +3111,7 @@
     {
       "id": "23025",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "夢應歸於何處",
         "zh-CN": "梦应归于何处",
@@ -3261,8 +3136,7 @@
     {
       "id": "23026",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "夜色流光溢彩",
         "zh-CN": "夜色流光溢彩",
@@ -3287,8 +3161,7 @@
     {
       "id": "23027",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "駛向第二次生命",
         "zh-CN": "驶向第二次生命",
@@ -3313,8 +3186,7 @@
     {
       "id": "23028",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "偏偏希望無價",
         "zh-CN": "偏偏希望无价",
@@ -3339,8 +3211,7 @@
     {
       "id": "23029",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "那無數個春天",
         "zh-CN": "那无数个春天",
@@ -3365,8 +3236,7 @@
     {
       "id": "23030",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "落日時起舞",
         "zh-CN": "落日时起舞",
@@ -3391,8 +3261,7 @@
     {
       "id": "23031",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "我將，巡徵追獵",
         "zh-CN": "我将，巡征追猎",
@@ -3417,8 +3286,7 @@
     {
       "id": "23032",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "唯有香如故",
         "zh-CN": "唯有香如故",
@@ -3443,8 +3311,7 @@
     {
       "id": "23033",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "忍法帖•繚亂破魔",
         "zh-CN": "忍法帖•缭乱破魔",
@@ -3469,8 +3336,7 @@
     {
       "id": "23034",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "回到大地的飛行",
         "zh-CN": "回到大地的飞行",
@@ -3495,8 +3361,7 @@
     {
       "id": "23035",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "長路終有歸途",
         "zh-CN": "长路终有归途",
@@ -3521,8 +3386,7 @@
     {
       "id": "23036",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "將光陰織成黃金",
         "zh-CN": "将光阴织成黄金",
@@ -3547,8 +3411,7 @@
     {
       "id": "23037",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "向著不可追問處",
         "zh-CN": "向着不可追问处",
@@ -3573,8 +3436,7 @@
     {
       "id": "23038",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "如果時間是一朵花",
         "zh-CN": "如果时间是一朵花",
@@ -3599,8 +3461,7 @@
     {
       "id": "23039",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "血火啊，燃燒前路",
         "zh-CN": "血火啊，燃烧前路",
@@ -3625,8 +3486,7 @@
     {
       "id": "23040",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "讓告別，更美一點",
         "zh-CN": "让告别，更美一些",
@@ -3651,8 +3511,7 @@
     {
       "id": "23041",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "生命當付之一炬",
         "zh-CN": "生命当付之一炬",
@@ -3677,8 +3536,7 @@
     {
       "id": "23042",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "願虹光永駐天空",
         "zh-CN": "愿虹光永驻天空",
@@ -3703,8 +3561,7 @@
     {
       "id": "23043",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "謊言在風中飄揚",
         "zh-CN": "谎言在风中飘扬",
@@ -3729,8 +3586,7 @@
     {
       "id": "23044",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "黎明恰如此燃燒",
         "zh-CN": "黎明恰如此燃烧",
@@ -3755,8 +3611,7 @@
     {
       "id": "23045",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "沒有回報的加冕",
         "zh-CN": "没有回报的加冕",
@@ -3781,8 +3636,7 @@
     {
       "id": "23046",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "理想燃燒的地獄",
         "zh-CN": "理想燃烧的地狱",
@@ -3807,8 +3661,7 @@
     {
       "id": "23047",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "海洋為何而歌",
         "zh-CN": "海洋为何而歌",
@@ -3833,8 +3686,7 @@
     {
       "id": "23048",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "金血銘刻的時代",
         "zh-CN": "金血铭刻的时代",
@@ -3859,8 +3711,7 @@
     {
       "id": "23049",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "致長夜的星光",
         "zh-CN": "致长夜的星光",
@@ -3885,8 +3736,7 @@
     {
       "id": "23050",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "勿忘她的火焰",
         "zh-CN": "勿忘她的火焰",
@@ -3911,8 +3761,7 @@
     {
       "id": "23051",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "縱然山河萬程",
         "zh-CN": "纵然山河万程",
@@ -3937,8 +3786,7 @@
     {
       "id": "23052",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "愛如此刻永恆",
         "zh-CN": "爱如此刻永恒",
@@ -3963,8 +3811,7 @@
     {
       "id": "23053",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "花花世界迷人眼",
         "zh-CN": "花花世界迷人眼",
@@ -3989,8 +3836,7 @@
     {
       "id": "23054",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "當她決定看見",
         "zh-CN": "当她决定看见",
@@ -4015,8 +3861,7 @@
     {
       "id": "23055",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "獻給明日的色彩",
         "zh-CN": "献给明日的色彩",
@@ -4041,8 +3886,7 @@
     {
       "id": "23056",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "一場謊言的終幕",
         "zh-CN": "一场谎言的终幕",
@@ -4067,8 +3911,7 @@
     {
       "id": "23057",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "歡迎來到銀河城",
         "zh-CN": "欢迎来到银河城",
@@ -4093,8 +3936,7 @@
     {
       "id": "23058",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "邂逅於下一個花季",
         "zh-CN": "邂逅于下一个花季",
@@ -4119,8 +3961,7 @@
     {
       "id": "23059",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "灼盡煉獄的新骸",
         "zh-CN": "灼尽炼狱的新骸",
@@ -4145,8 +3986,7 @@
     {
       "id": "23060",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "當一顆星照亮夜空",
         "zh-CN": "当一颗星照亮夜空",
@@ -4171,8 +4011,7 @@
     {
       "id": "23061",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "星火悄然閃耀",
         "zh-CN": "星火悄然闪耀",
@@ -4197,8 +4036,7 @@
     {
       "id": "23062",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "所見即我",
         "zh-CN": "所见即我",
@@ -4223,8 +4061,7 @@
     {
       "id": "23063",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "你將起身歌唱",
         "zh-CN": "你将起身歌唱",
@@ -4249,8 +4086,7 @@
     {
       "id": "23064",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "向浪花擲下盛夏",
         "zh-CN": "向浪花掷下盛夏",
@@ -4275,8 +4111,7 @@
     {
       "id": "23065",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "當第一聲「阿哈」響起",
         "zh-CN": "当第一声「阿哈」响起",
@@ -4301,8 +4136,7 @@
     {
       "id": "23066",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "雨天請勿排班",
         "zh-CN": "雨天请勿排班",
@@ -4327,8 +4161,7 @@
     {
       "id": "23067",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "閃亮如她",
         "zh-CN": "闪亮如她",
@@ -4353,8 +4186,7 @@
     {
       "id": "24000",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "記一位星神的殞落",
         "zh-CN": "记一位星神的陨落",
@@ -4379,8 +4211,7 @@
     {
       "id": "24001",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "星海巡航",
         "zh-CN": "星海巡航",
@@ -4405,8 +4236,7 @@
     {
       "id": "24002",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "記憶的質料",
         "zh-CN": "记忆的质料",
@@ -4431,8 +4261,7 @@
     {
       "id": "24003",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "孤獨的療癒",
         "zh-CN": "孤独的疗愈",
@@ -4457,8 +4286,7 @@
     {
       "id": "24004",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "不息的演算",
         "zh-CN": "不息的演算",
@@ -4483,8 +4311,7 @@
     {
       "id": "24005",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "記憶永不落幕",
         "zh-CN": "记忆永不落幕",
@@ -4509,8 +4336,7 @@
     {
       "id": "24006",
       "category": "light_cone",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "歡愉滿溢祝福",
         "zh-CN": "欢愉满溢祝福",

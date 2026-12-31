@@ -11,8 +11,7 @@
     {
       "id": "1001",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "三月七",
         "zh-CN": "三月七",
@@ -37,8 +36,7 @@
     {
       "id": "1002",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "丹恆",
         "zh-CN": "丹恒",
@@ -63,8 +61,7 @@
     {
       "id": "1003",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "姬子",
         "zh-CN": "姬子",
@@ -89,8 +86,7 @@
     {
       "id": "1004",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "瓦爾特",
         "zh-CN": "瓦尔特",
@@ -115,8 +111,7 @@
     {
       "id": "1005",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "卡芙卡",
         "zh-CN": "卡芙卡",
@@ -141,8 +136,7 @@
     {
       "id": "1006",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銀狼",
         "zh-CN": "银狼",
@@ -167,8 +161,7 @@
     {
       "id": "1008",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "阿蘭",
         "zh-CN": "阿兰",
@@ -193,8 +186,7 @@
     {
       "id": "1009",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "艾絲妲",
         "zh-CN": "艾丝妲",
@@ -219,8 +211,7 @@
     {
       "id": "1013",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "黑塔",
         "zh-CN": "黑塔",
@@ -245,8 +236,7 @@
     {
       "id": "1014",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "Saber",
         "zh-CN": "Saber",
@@ -271,8 +261,7 @@
     {
       "id": "1015",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "Archer",
         "zh-CN": "Archer",
@@ -297,8 +286,7 @@
     {
       "id": "1101",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "布洛妮婭",
         "zh-CN": "布洛妮娅",
@@ -323,8 +311,7 @@
     {
       "id": "1102",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "希兒",
         "zh-CN": "希儿",
@@ -349,8 +336,7 @@
     {
       "id": "1103",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "希露瓦",
         "zh-CN": "希露瓦",
@@ -375,8 +361,7 @@
     {
       "id": "1104",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "傑帕德",
         "zh-CN": "杰帕德",
@@ -401,8 +386,7 @@
     {
       "id": "1105",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "娜塔莎",
         "zh-CN": "娜塔莎",
@@ -427,8 +411,7 @@
     {
       "id": "1106",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "佩拉",
         "zh-CN": "佩拉",
@@ -453,8 +436,7 @@
     {
       "id": "1107",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "克拉拉",
         "zh-CN": "克拉拉",
@@ -479,8 +461,7 @@
     {
       "id": "1108",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "桑博",
         "zh-CN": "桑博",
@@ -505,8 +486,7 @@
     {
       "id": "1109",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "虎克",
         "zh-CN": "虎克",
@@ -531,8 +511,7 @@
     {
       "id": "1110",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "玲可",
         "zh-CN": "玲可",
@@ -557,8 +536,7 @@
     {
       "id": "1111",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "盧卡",
         "zh-CN": "卢卡",
@@ -583,8 +561,7 @@
     {
       "id": "1112",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "托帕&帳帳",
         "zh-CN": "托帕&账账",
@@ -609,8 +586,7 @@
     {
       "id": "1201",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "青雀",
         "zh-CN": "青雀",
@@ -635,8 +611,7 @@
     {
       "id": "1202",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "停雲",
         "zh-CN": "停云",
@@ -661,8 +636,7 @@
     {
       "id": "1203",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "羅剎",
         "zh-CN": "罗刹",
@@ -687,8 +661,7 @@
     {
       "id": "1204",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "景元",
         "zh-CN": "景元",
@@ -713,8 +686,7 @@
     {
       "id": "1205",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "刃",
         "zh-CN": "刃",
@@ -739,8 +711,7 @@
     {
       "id": "1206",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "素裳",
         "zh-CN": "素裳",
@@ -765,8 +736,7 @@
     {
       "id": "1207",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "馭空",
         "zh-CN": "驭空",
@@ -791,8 +761,7 @@
     {
       "id": "1208",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "符玄",
         "zh-CN": "符玄",
@@ -817,8 +786,7 @@
     {
       "id": "1209",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "彥卿",
         "zh-CN": "彦卿",
@@ -843,8 +811,7 @@
     {
       "id": "1210",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "桂乃芬",
         "zh-CN": "桂乃芬",
@@ -869,8 +836,7 @@
     {
       "id": "1211",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "白露",
         "zh-CN": "白露",
@@ -895,8 +861,7 @@
     {
       "id": "1212",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "鏡流",
         "zh-CN": "镜流",
@@ -921,8 +886,7 @@
     {
       "id": "1213",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "丹恆•飲月",
         "zh-CN": "丹恒•饮月",
@@ -947,8 +911,7 @@
     {
       "id": "1214",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "雪衣",
         "zh-CN": "雪衣",
@@ -973,8 +936,7 @@
     {
       "id": "1215",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "寒鴉",
         "zh-CN": "寒鸦",
@@ -999,8 +961,7 @@
     {
       "id": "1217",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "藿藿",
         "zh-CN": "藿藿",
@@ -1025,8 +986,7 @@
     {
       "id": "1218",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "椒丘",
         "zh-CN": "椒丘",
@@ -1051,8 +1011,7 @@
     {
       "id": "1220",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "飛霄",
         "zh-CN": "飞霄",
@@ -1077,8 +1036,7 @@
     {
       "id": "1221",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "雲璃",
         "zh-CN": "云璃",
@@ -1103,8 +1061,7 @@
     {
       "id": "1222",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "靈砂",
         "zh-CN": "灵砂",
@@ -1129,8 +1086,7 @@
     {
       "id": "1223",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "貊澤",
         "zh-CN": "貊泽",
@@ -1155,8 +1111,7 @@
     {
       "id": "1224",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "三月七",
         "zh-CN": "三月七",
@@ -1181,8 +1136,7 @@
     {
       "id": "1225",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "忘歸人",
         "zh-CN": "忘归人",
@@ -1207,8 +1161,7 @@
     {
       "id": "1301",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "加拉赫",
         "zh-CN": "加拉赫",
@@ -1233,8 +1186,7 @@
     {
       "id": "1302",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銀枝",
         "zh-CN": "银枝",
@@ -1259,8 +1211,7 @@
     {
       "id": "1303",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "阮•梅",
         "zh-CN": "阮•梅",
@@ -1285,8 +1236,7 @@
     {
       "id": "1304",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "砂金",
         "zh-CN": "砂金",
@@ -1311,8 +1261,7 @@
     {
       "id": "1305",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "真理醫生",
         "zh-CN": "真理医生",
@@ -1337,8 +1286,7 @@
     {
       "id": "1306",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "花火",
         "zh-CN": "花火",
@@ -1363,8 +1311,7 @@
     {
       "id": "1307",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "黑天鵝",
         "zh-CN": "黑天鹅",
@@ -1389,8 +1336,7 @@
     {
       "id": "1308",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "黃泉",
         "zh-CN": "黄泉",
@@ -1415,8 +1361,7 @@
     {
       "id": "1309",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "知更鳥",
         "zh-CN": "知更鸟",
@@ -1441,8 +1386,7 @@
     {
       "id": "1310",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "流螢",
         "zh-CN": "流萤",
@@ -1467,8 +1411,7 @@
     {
       "id": "1312",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "米沙",
         "zh-CN": "米沙",
@@ -1493,8 +1436,7 @@
     {
       "id": "1313",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "星期日",
         "zh-CN": "星期日",
@@ -1519,8 +1461,7 @@
     {
       "id": "1314",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "翡翠",
         "zh-CN": "翡翠",
@@ -1545,8 +1486,7 @@
     {
       "id": "1315",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "波提歐",
         "zh-CN": "波提欧",
@@ -1571,8 +1511,7 @@
     {
       "id": "1317",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "亂破",
         "zh-CN": "乱破",
@@ -1597,8 +1536,7 @@
     {
       "id": "1321",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "大理花",
         "zh-CN": "大丽花",
@@ -1623,8 +1561,7 @@
     {
       "id": "1401",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "大黑塔",
         "zh-CN": "大黑塔",
@@ -1649,8 +1586,7 @@
     {
       "id": "1402",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "阿格萊雅",
         "zh-CN": "阿格莱雅",
@@ -1675,8 +1611,7 @@
     {
       "id": "1403",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "緹寶",
         "zh-CN": "缇宝",
@@ -1701,8 +1636,7 @@
     {
       "id": "1404",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "萬敵",
         "zh-CN": "万敌",
@@ -1727,8 +1661,7 @@
     {
       "id": "1405",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "那刻夏",
         "zh-CN": "那刻夏",
@@ -1753,8 +1686,7 @@
     {
       "id": "1406",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "賽飛兒",
         "zh-CN": "赛飞儿",
@@ -1779,8 +1711,7 @@
     {
       "id": "1407",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "遐蝶",
         "zh-CN": "遐蝶",
@@ -1805,8 +1736,7 @@
     {
       "id": "1408",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "白厄",
         "zh-CN": "白厄",
@@ -1831,8 +1761,7 @@
     {
       "id": "1409",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "風堇",
         "zh-CN": "风堇",
@@ -1857,8 +1786,7 @@
     {
       "id": "1410",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "海瑟音",
         "zh-CN": "海瑟音",
@@ -1883,8 +1811,7 @@
     {
       "id": "1412",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "刻律德菈",
         "zh-CN": "刻律德菈",
@@ -1909,8 +1836,7 @@
     {
       "id": "1413",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "長夜月",
         "zh-CN": "长夜月",
@@ -1935,8 +1861,7 @@
     {
       "id": "1414",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "丹恆•騰荒",
         "zh-CN": "丹恒•腾荒",
@@ -1961,8 +1886,7 @@
     {
       "id": "1415",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "昔漣",
         "zh-CN": "昔涟",
@@ -1987,8 +1911,7 @@
     {
       "id": "1501",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "火花",
         "zh-CN": "火花",
@@ -2013,8 +1936,7 @@
     {
       "id": "1502",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "爻光",
         "zh-CN": "爻光",
@@ -2039,8 +1961,7 @@
     {
       "id": "1503",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "真珠",
         "zh-CN": "真珠",
@@ -2065,8 +1986,7 @@
     {
       "id": "1504",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "不死途",
         "zh-CN": "不死途",
@@ -2091,8 +2011,7 @@
     {
       "id": "1505",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "緋英",
         "zh-CN": "绯英",
@@ -2117,8 +2036,7 @@
     {
       "id": "1506",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "銀狼LV.999",
         "zh-CN": "银狼LV.999",
@@ -2143,8 +2061,7 @@
     {
       "id": "1507",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "千冶•刃",
         "zh-CN": "千冶•刃",
@@ -2169,8 +2086,7 @@
     {
       "id": "1508",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "遠坂凜",
         "zh-CN": "远坂凛",
@@ -2195,8 +2111,7 @@
     {
       "id": "1509",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "吉爾伽美什",
         "zh-CN": "吉尔伽美什",
@@ -2221,8 +2136,7 @@
     {
       "id": "1510",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "姬子•啟行",
         "zh-CN": "姬子•启行",
@@ -2247,8 +2161,7 @@
     {
       "id": "1511",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "星神★阿哈",
         "zh-CN": "星神★阿哈",
@@ -2273,8 +2186,7 @@
     {
       "id": "1512",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "知更鳥•晴歌",
         "zh-CN": "知更鸟•晴歌",
@@ -2299,8 +2211,7 @@
     {
       "id": "1513",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "砂金•戲浪",
         "zh-CN": "砂金•戏浪",
@@ -2325,8 +2236,7 @@
     {
       "id": "1514",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "艾蓮",
         "zh-CN": "艾莲",
@@ -2351,8 +2261,7 @@
     {
       "id": "1515",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "耀嘉音",
         "zh-CN": "耀嘉音",
@@ -2377,8 +2286,7 @@
     {
       "id": "8001",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2403,8 +2311,7 @@
     {
       "id": "8002",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2429,8 +2336,7 @@
     {
       "id": "8003",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2455,8 +2361,7 @@
     {
       "id": "8004",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2481,8 +2386,7 @@
     {
       "id": "8005",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2507,8 +2411,7 @@
     {
       "id": "8006",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2533,8 +2436,7 @@
     {
       "id": "8007",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2559,8 +2461,7 @@
     {
       "id": "8008",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2585,8 +2486,7 @@
     {
       "id": "8009",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
@@ -2611,8 +2511,7 @@
     {
       "id": "8010",
       "category": "character",
-      "parent_category": null,
-      "parent_id": null,
+      "links": [],
       "name_i18n": {
         "zh-TW": "{NICKNAME}",
         "zh-CN": "{NICKNAME}",
