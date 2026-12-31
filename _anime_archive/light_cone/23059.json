@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23059",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Reforged in Hellfire",
     "vi-VN": "Hình Hài Tái Sinh Từ Hỏa Ngục"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23059.png",
-    "thumbnail_uri": "icon/light_cone/23059.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23059.png",
+      "thumbnail_uri": "icon/light_cone/23059.png"
+    }
+  ],
   "attributes": {}
 }

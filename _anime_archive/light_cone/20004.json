@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "20004",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Void",
     "vi-VN": "Tĩnh Mịch"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/20004.png",
-    "thumbnail_uri": "icon/light_cone/20004.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/20004.png",
+      "thumbnail_uri": "icon/light_cone/20004.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21039",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Destiny's Threads Forewoven",
     "vi-VN": "Dây Thêu Dệt Vận Mệnh"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21039.png",
-    "thumbnail_uri": "icon/light_cone/21039.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21039.png",
+      "thumbnail_uri": "icon/light_cone/21039.png"
+    }
+  ],
   "attributes": {}
 }

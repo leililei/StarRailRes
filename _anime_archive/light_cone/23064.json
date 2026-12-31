@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23064",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Summer Rides the Surf",
     "vi-VN": "Ném Mùa Hè Vào Bọt Sóng"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23064.png",
-    "thumbnail_uri": "icon/light_cone/23064.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23064.png",
+      "thumbnail_uri": "icon/light_cone/23064.png"
+    }
+  ],
   "attributes": {}
 }

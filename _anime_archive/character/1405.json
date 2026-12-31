@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1405",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Anaxa",
     "vi-VN": "Anaxa"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1405.png",
-    "thumbnail_uri": "icon/character/1405.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1405.png",
+      "thumbnail_uri": "icon/character/1405.png"
+    }
+  ],
   "attributes": {}
 }

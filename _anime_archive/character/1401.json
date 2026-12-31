@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1401",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "ท่าน Herta",
     "vi-VN": "Đại Herta"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1401.png",
-    "thumbnail_uri": "icon/character/1401.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1401.png",
+      "thumbnail_uri": "icon/character/1401.png"
+    }
+  ],
   "attributes": {}
 }

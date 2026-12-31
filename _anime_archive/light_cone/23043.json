@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23043",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Lies Dance on the Breeze",
     "vi-VN": "Lời Nói Dối Bay Trong Gió"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23043.png",
-    "thumbnail_uri": "icon/light_cone/23043.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23043.png",
+      "thumbnail_uri": "icon/light_cone/23043.png"
+    }
+  ],
   "attributes": {}
 }

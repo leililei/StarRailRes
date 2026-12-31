@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1321",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "ดอกดาห์เลีย",
     "vi-VN": "Dahlia"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1321.png",
-    "thumbnail_uri": "icon/character/1321.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1321.png",
+      "thumbnail_uri": "icon/character/1321.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "20021",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Shadowburn",
     "vi-VN": "Thiêu Đốt Ảo Ảnh"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/20021.png",
-    "thumbnail_uri": "icon/light_cone/20021.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/20021.png",
+      "thumbnail_uri": "icon/light_cone/20021.png"
+    }
+  ],
   "attributes": {}
 }

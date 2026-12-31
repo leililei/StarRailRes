@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21021",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Quid Pro Quo",
     "vi-VN": "Đổi Ngang Giá"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21021.png",
-    "thumbnail_uri": "icon/light_cone/21021.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21021.png",
+      "thumbnail_uri": "icon/light_cone/21021.png"
+    }
+  ],
   "attributes": {}
 }

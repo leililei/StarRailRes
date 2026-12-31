@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "20008",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Fine Fruit",
     "vi-VN": "Trái Ngọt"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/20008.png",
-    "thumbnail_uri": "icon/light_cone/20008.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/20008.png",
+      "thumbnail_uri": "icon/light_cone/20008.png"
+    }
+  ],
   "attributes": {}
 }

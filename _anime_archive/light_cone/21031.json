@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21031",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Return to Darkness",
     "vi-VN": "U Tối Trở Lại"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21031.png",
-    "thumbnail_uri": "icon/light_cone/21031.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21031.png",
+      "thumbnail_uri": "icon/light_cone/21031.png"
+    }
+  ],
   "attributes": {}
 }

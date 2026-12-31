@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "22002",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "For Tomorrow's Journey",
     "vi-VN": "Vì Hành Trình Ngày Mai"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/22002.png",
-    "thumbnail_uri": "icon/light_cone/22002.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/22002.png",
+      "thumbnail_uri": "icon/light_cone/22002.png"
+    }
+  ],
   "attributes": {}
 }

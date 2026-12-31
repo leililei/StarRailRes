@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1108",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Sampo",
     "vi-VN": "Sampo"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1108.png",
-    "thumbnail_uri": "icon/character/1108.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1108.png",
+      "thumbnail_uri": "icon/character/1108.png"
+    }
+  ],
   "attributes": {}
 }

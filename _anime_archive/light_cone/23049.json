@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23049",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "To Evernight's Stars",
     "vi-VN": "Gửi Ánh Sao Của Đêm Dài"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23049.png",
-    "thumbnail_uri": "icon/light_cone/23049.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23049.png",
+      "thumbnail_uri": "icon/light_cone/23049.png"
+    }
+  ],
   "attributes": {}
 }

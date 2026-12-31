@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21043",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Concert for Two",
     "vi-VN": "Buổi Hòa Nhạc Hai Người"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21043.png",
-    "thumbnail_uri": "icon/light_cone/21043.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21043.png",
+      "thumbnail_uri": "icon/light_cone/21043.png"
+    }
+  ],
   "attributes": {}
 }

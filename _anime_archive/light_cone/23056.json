@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23056",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "The Finale of a Lie",
     "vi-VN": "Màn Kết Của Một Lời Nói Dối"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23056.png",
-    "thumbnail_uri": "icon/light_cone/23056.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23056.png",
+      "thumbnail_uri": "icon/light_cone/23056.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1105",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Natasha",
     "vi-VN": "Natasha"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1105.png",
-    "thumbnail_uri": "icon/character/1105.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1105.png",
+      "thumbnail_uri": "icon/character/1105.png"
+    }
+  ],
   "attributes": {}
 }

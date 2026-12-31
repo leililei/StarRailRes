@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1504",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Ashveil",
     "vi-VN": "Ashveil"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1504.png",
-    "thumbnail_uri": "icon/character/1504.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1504.png",
+      "thumbnail_uri": "icon/character/1504.png"
+    }
+  ],
   "attributes": {}
 }

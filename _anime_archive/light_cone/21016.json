@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21016",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Trend of the Universal Market",
     "vi-VN": "Xu Hướng Thị Trường Vũ Trụ"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21016.png",
-    "thumbnail_uri": "icon/light_cone/21016.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21016.png",
+      "thumbnail_uri": "icon/light_cone/21016.png"
+    }
+  ],
   "attributes": {}
 }

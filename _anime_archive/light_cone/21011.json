@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21011",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Planetary Rendezvous",
     "vi-VN": "Điểm Hẹn Hành Tinh"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21011.png",
-    "thumbnail_uri": "icon/light_cone/21011.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21011.png",
+      "thumbnail_uri": "icon/light_cone/21011.png"
+    }
+  ],
   "attributes": {}
 }

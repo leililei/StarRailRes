@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23061",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Flickering Stars",
     "vi-VN": "Ngọn Lửa Nhỏ Thầm Lặng Tỏa Sáng"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23061.png",
-    "thumbnail_uri": "icon/light_cone/23061.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23061.png",
+      "thumbnail_uri": "icon/light_cone/23061.png"
+    }
+  ],
   "attributes": {}
 }

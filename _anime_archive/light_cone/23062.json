@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23062",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "I Am As You Behold",
     "vi-VN": "Ngươi Thấy Chính Là Ta"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23062.png",
-    "thumbnail_uri": "icon/light_cone/23062.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23062.png",
+      "thumbnail_uri": "icon/light_cone/23062.png"
+    }
+  ],
   "attributes": {}
 }

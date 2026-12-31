@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1106",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Pela",
     "vi-VN": "Pela"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1106.png",
-    "thumbnail_uri": "icon/character/1106.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1106.png",
+      "thumbnail_uri": "icon/character/1106.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21058",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "A Trail of Bygone Blood",
     "vi-VN": "Vệt Máu Ngày Cũ"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21058.png",
-    "thumbnail_uri": "icon/light_cone/21058.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21058.png",
+      "thumbnail_uri": "icon/light_cone/21058.png"
+    }
+  ],
   "attributes": {}
 }

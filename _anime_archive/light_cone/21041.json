@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21041",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "It's Showtime",
     "vi-VN": "Vai Diễn Bắt Đầu"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21041.png",
-    "thumbnail_uri": "icon/light_cone/21041.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21041.png",
+      "thumbnail_uri": "icon/light_cone/21041.png"
+    }
+  ],
   "attributes": {}
 }

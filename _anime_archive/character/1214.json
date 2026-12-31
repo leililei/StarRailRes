@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1214",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Xueyi",
     "vi-VN": "Xueyi"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1214.png",
-    "thumbnail_uri": "icon/character/1214.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1214.png",
+      "thumbnail_uri": "icon/character/1214.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1513",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Aventurine - คลื่นสำราญ",
     "vi-VN": "Aventurine - Waveflair"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1513.png",
-    "thumbnail_uri": "icon/character/1513.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1513.png",
+      "thumbnail_uri": "icon/character/1513.png"
+    }
+  ],
   "attributes": {}
 }

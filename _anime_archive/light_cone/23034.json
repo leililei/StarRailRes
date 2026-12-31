@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23034",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "A Grounded Ascent",
     "vi-VN": "Chuyến Bay Trở Về Mặt Đất"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23034.png",
-    "thumbnail_uri": "icon/light_cone/23034.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23034.png",
+      "thumbnail_uri": "icon/light_cone/23034.png"
+    }
+  ],
   "attributes": {}
 }

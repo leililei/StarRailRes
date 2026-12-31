@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1512",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Robin - คีตะคิมหันต์",
     "vi-VN": "Robin - Summeretto"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1512.png",
-    "thumbnail_uri": "icon/character/1512.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1512.png",
+      "thumbnail_uri": "icon/character/1512.png"
+    }
+  ],
   "attributes": {}
 }

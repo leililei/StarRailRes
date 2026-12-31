@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1005",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Kafka",
     "vi-VN": "Kafka"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1005.png",
-    "thumbnail_uri": "icon/character/1005.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1005.png",
+      "thumbnail_uri": "icon/character/1005.png"
+    }
+  ],
   "attributes": {}
 }

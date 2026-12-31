@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "20001",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Cornucopia",
     "vi-VN": "Dồi Dào"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/20001.png",
-    "thumbnail_uri": "icon/light_cone/20001.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/20001.png",
+      "thumbnail_uri": "icon/light_cone/20001.png"
+    }
+  ],
   "attributes": {}
 }

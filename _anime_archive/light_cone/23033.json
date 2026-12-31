@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23033",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Ninjutsu Inscription: Dazzling Evilbreaker",
     "vi-VN": "Bí Kíp Nhẫn Pháp-Dazzling Phá Ma"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23033.png",
-    "thumbnail_uri": "icon/light_cone/23033.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23033.png",
+      "thumbnail_uri": "icon/light_cone/23033.png"
+    }
+  ],
   "attributes": {}
 }

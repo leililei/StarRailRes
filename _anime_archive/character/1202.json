@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1202",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Tingyun",
     "vi-VN": "Tingyun"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1202.png",
-    "thumbnail_uri": "icon/character/1202.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1202.png",
+      "thumbnail_uri": "icon/character/1202.png"
+    }
+  ],
   "attributes": {}
 }

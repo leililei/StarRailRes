@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "22009",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "See You at the World's End!",
     "vi-VN": "Hẹn Gặp Lại Tại Tận Thế Nhé!"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/22009.png",
-    "thumbnail_uri": "icon/light_cone/22009.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/22009.png",
+      "thumbnail_uri": "icon/light_cone/22009.png"
+    }
+  ],
   "attributes": {}
 }

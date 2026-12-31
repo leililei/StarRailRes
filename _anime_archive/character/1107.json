@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1107",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Clara",
     "vi-VN": "Clara"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1107.png",
-    "thumbnail_uri": "icon/character/1107.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1107.png",
+      "thumbnail_uri": "icon/character/1107.png"
+    }
+  ],
   "attributes": {}
 }

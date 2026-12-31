@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21054",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "The Story's Next Page",
     "vi-VN": "Trang Tiếp Theo Của Câu Chuyện"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21054.png",
-    "thumbnail_uri": "icon/light_cone/21054.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21054.png",
+      "thumbnail_uri": "icon/light_cone/21054.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "24004",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Eternal Calculus",
     "vi-VN": "Ngoại Suy Vô Tận"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/24004.png",
-    "thumbnail_uri": "icon/light_cone/24004.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/24004.png",
+      "thumbnail_uri": "icon/light_cone/24004.png"
+    }
+  ],
   "attributes": {}
 }

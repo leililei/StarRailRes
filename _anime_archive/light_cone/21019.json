@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21019",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Under the Blue Sky",
     "vi-VN": "Dưới Bầu Trời Xanh"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21019.png",
-    "thumbnail_uri": "icon/light_cone/21019.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21019.png",
+      "thumbnail_uri": "icon/light_cone/21019.png"
+    }
+  ],
   "attributes": {}
 }

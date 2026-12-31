@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23041",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Life Should Be Cast to Flames",
     "vi-VN": "Sinh Mệnh Đáng Bị Thiêu Rụi"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23041.png",
-    "thumbnail_uri": "icon/light_cone/23041.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23041.png",
+      "thumbnail_uri": "icon/light_cone/23041.png"
+    }
+  ],
   "attributes": {}
 }

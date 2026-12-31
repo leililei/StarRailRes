@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "22005",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "The Forever Victual",
     "vi-VN": "Món Ăn Vĩnh Hằng"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/22005.png",
-    "thumbnail_uri": "icon/light_cone/22005.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/22005.png",
+      "thumbnail_uri": "icon/light_cone/22005.png"
+    }
+  ],
   "attributes": {}
 }

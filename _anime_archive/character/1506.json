@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1506",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Silver Wolf LV.999",
     "vi-VN": "Sói Bạc LV.999"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1506.png",
-    "thumbnail_uri": "icon/character/1506.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1506.png",
+      "thumbnail_uri": "icon/character/1506.png"
+    }
+  ],
   "attributes": {}
 }

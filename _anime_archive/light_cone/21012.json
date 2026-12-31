@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21012",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "A Secret Vow",
     "vi-VN": "Lời Thề Bí Mật"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21012.png",
-    "thumbnail_uri": "icon/light_cone/21012.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21012.png",
+      "thumbnail_uri": "icon/light_cone/21012.png"
+    }
+  ],
   "attributes": {}
 }

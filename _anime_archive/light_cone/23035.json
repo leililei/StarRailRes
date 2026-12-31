@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23035",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Long Road Leads Home",
     "vi-VN": "Đường Dài Vẫn Có Lối Về"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23035.png",
-    "thumbnail_uri": "icon/light_cone/23035.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23035.png",
+      "thumbnail_uri": "icon/light_cone/23035.png"
+    }
+  ],
   "attributes": {}
 }

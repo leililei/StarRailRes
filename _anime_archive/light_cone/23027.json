@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23027",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Sailing Towards a Second Life",
     "vi-VN": "Hướng Đến Sinh Mệnh Thứ Hai"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23027.png",
-    "thumbnail_uri": "icon/light_cone/23027.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23027.png",
+      "thumbnail_uri": "icon/light_cone/23027.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1225",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "ผู้จากจรลืมหวน",
     "vi-VN": "Fugue"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1225.png",
-    "thumbnail_uri": "icon/character/1225.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1225.png",
+      "thumbnail_uri": "icon/character/1225.png"
+    }
+  ],
   "attributes": {}
 }

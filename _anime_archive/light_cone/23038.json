@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23038",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "If Time Were a Flower",
     "vi-VN": "Nếu Thời Gian Là Một Đóa Hoa"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23038.png",
-    "thumbnail_uri": "icon/light_cone/23038.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23038.png",
+      "thumbnail_uri": "icon/light_cone/23038.png"
+    }
+  ],
   "attributes": {}
 }

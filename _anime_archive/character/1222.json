@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1222",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Lingsha",
     "vi-VN": "Lingsha"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1222.png",
-    "thumbnail_uri": "icon/character/1222.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1222.png",
+      "thumbnail_uri": "icon/character/1222.png"
+    }
+  ],
   "attributes": {}
 }

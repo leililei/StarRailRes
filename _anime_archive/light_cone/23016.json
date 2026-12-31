@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23016",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Worrisome, Blissful",
     "vi-VN": "Phiền Não, Hạnh Phúc"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23016.png",
-    "thumbnail_uri": "icon/light_cone/23016.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23016.png",
+      "thumbnail_uri": "icon/light_cone/23016.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "character",
   "id": "1509",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Gilgamesh",
     "vi-VN": "Gilgamesh"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/character_portrait/1509.png",
-    "thumbnail_uri": "icon/character/1509.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/character_portrait/1509.png",
+      "thumbnail_uri": "icon/character/1509.png"
+    }
+  ],
   "attributes": {}
 }

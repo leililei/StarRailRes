@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23046",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "The Hell Where Ideals Burn",
     "vi-VN": "Địa Ngục Thiêu Đốt Lý Tưởng"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23046.png",
-    "thumbnail_uri": "icon/light_cone/23046.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23046.png",
+      "thumbnail_uri": "icon/light_cone/23046.png"
+    }
+  ],
   "attributes": {}
 }

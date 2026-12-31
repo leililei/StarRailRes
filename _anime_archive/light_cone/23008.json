@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23008",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Echoes of the Coffin",
     "vi-VN": "Tiếng Vọng Của Quan Tài"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23008.png",
-    "thumbnail_uri": "icon/light_cone/23008.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23008.png",
+      "thumbnail_uri": "icon/light_cone/23008.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21035",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "What Is Real?",
     "vi-VN": "Đâu Là Thật?"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21035.png",
-    "thumbnail_uri": "icon/light_cone/21035.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21035.png",
+      "thumbnail_uri": "icon/light_cone/21035.png"
+    }
+  ],
   "attributes": {}
 }

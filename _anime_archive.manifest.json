@@ -1,6 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
   "game_name_i18n": {
     "zh-CN": "崩坏：星穹铁道",
     "en-US": "Honkai: Star Rail"
@@ -21,7 +19,6 @@
     "vi-VN"
   ],
   "base_uri": "./",
-  "updated_at": "2026-12-31T03:20:09.152Z",
   "shards": [
     {
       "category": "character",

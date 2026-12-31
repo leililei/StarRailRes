@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21034",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Today Is Another Peaceful Day",
     "vi-VN": "Hôm Nay Là Ngày Yên Lành"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21034.png",
-    "thumbnail_uri": "icon/light_cone/21034.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21034.png",
+      "thumbnail_uri": "icon/light_cone/21034.png"
+    }
+  ],
   "attributes": {}
 }

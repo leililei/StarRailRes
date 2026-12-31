@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21023",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "We Are Wildfire",
     "vi-VN": "Chúng Ta Là Lửa Ngầm"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21023.png",
-    "thumbnail_uri": "icon/light_cone/21023.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21023.png",
+      "thumbnail_uri": "icon/light_cone/21023.png"
+    }
+  ],
   "attributes": {}
 }

@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23044",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Thus Burns the Dawn",
     "vi-VN": "Bình Minh Rực Cháy"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23044.png",
-    "thumbnail_uri": "icon/light_cone/23044.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23044.png",
+      "thumbnail_uri": "icon/light_cone/23044.png"
+    }
+  ],
   "attributes": {}
 }

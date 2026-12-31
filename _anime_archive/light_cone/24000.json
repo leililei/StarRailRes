@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "24000",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "On the Fall of an Aeon",
     "vi-VN": "Sự Sụp Đổ Của Aeon"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/24000.png",
-    "thumbnail_uri": "icon/light_cone/24000.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/24000.png",
+      "thumbnail_uri": "icon/light_cone/24000.png"
+    }
+  ],
   "attributes": {}
 }

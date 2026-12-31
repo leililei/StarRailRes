@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "21047",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "Shadowed by Night",
     "vi-VN": "Bóng Tối Đồng Hành"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/21047.png",
-    "thumbnail_uri": "icon/light_cone/21047.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/21047.png",
+      "thumbnail_uri": "icon/light_cone/21047.png"
+    }
+  ],
   "attributes": {}
 }

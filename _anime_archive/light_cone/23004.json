@@ -1,7 +1,4 @@
 {
-  "schema_version": 1,
-  "game_id": "honkai-star-rail",
-  "category": "light_cone",
   "id": "23004",
   "links": [],
   "name_i18n": {
@@ -19,10 +16,12 @@
     "th-TH": "In the Name of the World",
     "vi-VN": "Nhân Danh Thế Giới"
   },
-  "asset": {
-    "type": "image",
-    "uri": "image/light_cone_portrait/23004.png",
-    "thumbnail_uri": "icon/light_cone/23004.png"
-  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "image/light_cone_portrait/23004.png",
+      "thumbnail_uri": "icon/light_cone/23004.png"
+    }
+  ],
   "attributes": {}
 }
