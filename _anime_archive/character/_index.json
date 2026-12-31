@@ -6,7 +6,6 @@
     "zh-CN": "角色",
     "en-US": "Character"
   },
-  "count": 101,
   "items": [
     {
       "id": "1001",
@@ -26,7 +25,8 @@
         "th-TH": "March 7th",
         "vi-VN": "March 7th"
       },
-      "thumbnail_uri": "icon/character/1001.png"
+      "thumbnail_uri": "icon/character/1001.png",
+      "attributes": {}
     },
     {
       "id": "1002",
@@ -46,7 +46,8 @@
         "th-TH": "Dan Heng",
         "vi-VN": "Dan Heng"
       },
-      "thumbnail_uri": "icon/character/1002.png"
+      "thumbnail_uri": "icon/character/1002.png",
+      "attributes": {}
     },
     {
       "id": "1003",
@@ -66,7 +67,8 @@
         "th-TH": "Himeko",
         "vi-VN": "Himeko"
       },
-      "thumbnail_uri": "icon/character/1003.png"
+      "thumbnail_uri": "icon/character/1003.png",
+      "attributes": {}
     },
     {
       "id": "1004",
@@ -86,7 +88,8 @@
         "th-TH": "Welt",
         "vi-VN": "Welt"
       },
-      "thumbnail_uri": "icon/character/1004.png"
+      "thumbnail_uri": "icon/character/1004.png",
+      "attributes": {}
     },
     {
       "id": "1005",
@@ -106,7 +109,8 @@
         "th-TH": "Kafka",
         "vi-VN": "Kafka"
       },
-      "thumbnail_uri": "icon/character/1005.png"
+      "thumbnail_uri": "icon/character/1005.png",
+      "attributes": {}
     },
     {
       "id": "1006",
@@ -126,7 +130,8 @@
         "th-TH": "Silver Wolf",
         "vi-VN": "Sói Bạc"
       },
-      "thumbnail_uri": "icon/character/1006.png"
+      "thumbnail_uri": "icon/character/1006.png",
+      "attributes": {}
     },
     {
       "id": "1008",
@@ -146,7 +151,8 @@
         "th-TH": "Arlan",
         "vi-VN": "Arlan"
       },
-      "thumbnail_uri": "icon/character/1008.png"
+      "thumbnail_uri": "icon/character/1008.png",
+      "attributes": {}
     },
     {
       "id": "1009",
@@ -166,7 +172,8 @@
         "th-TH": "Asta",
         "vi-VN": "Asta"
       },
-      "thumbnail_uri": "icon/character/1009.png"
+      "thumbnail_uri": "icon/character/1009.png",
+      "attributes": {}
     },
     {
       "id": "1013",
@@ -186,7 +193,8 @@
         "th-TH": "Herta",
         "vi-VN": "Herta"
       },
-      "thumbnail_uri": "icon/character/1013.png"
+      "thumbnail_uri": "icon/character/1013.png",
+      "attributes": {}
     },
     {
       "id": "1014",
@@ -206,7 +214,8 @@
         "th-TH": "Saber",
         "vi-VN": "Saber"
       },
-      "thumbnail_uri": "icon/character/1014.png"
+      "thumbnail_uri": "icon/character/1014.png",
+      "attributes": {}
     },
     {
       "id": "1015",
@@ -226,7 +235,8 @@
         "th-TH": "Archer",
         "vi-VN": "Archer"
       },
-      "thumbnail_uri": "icon/character/1015.png"
+      "thumbnail_uri": "icon/character/1015.png",
+      "attributes": {}
     },
     {
       "id": "1101",
@@ -246,7 +256,8 @@
         "th-TH": "Bronya",
         "vi-VN": "Bronya"
       },
-      "thumbnail_uri": "icon/character/1101.png"
+      "thumbnail_uri": "icon/character/1101.png",
+      "attributes": {}
     },
     {
       "id": "1102",
@@ -266,7 +277,8 @@
         "th-TH": "Seele",
         "vi-VN": "Seele"
       },
-      "thumbnail_uri": "icon/character/1102.png"
+      "thumbnail_uri": "icon/character/1102.png",
+      "attributes": {}
     },
     {
       "id": "1103",
@@ -286,7 +298,8 @@
         "th-TH": "Serval",
         "vi-VN": "Serval"
       },
-      "thumbnail_uri": "icon/character/1103.png"
+      "thumbnail_uri": "icon/character/1103.png",
+      "attributes": {}
     },
     {
       "id": "1104",
@@ -306,7 +319,8 @@
         "th-TH": "Gepard",
         "vi-VN": "Gepard"
       },
-      "thumbnail_uri": "icon/character/1104.png"
+      "thumbnail_uri": "icon/character/1104.png",
+      "attributes": {}
     },
     {
       "id": "1105",
@@ -326,7 +340,8 @@
         "th-TH": "Natasha",
         "vi-VN": "Natasha"
       },
-      "thumbnail_uri": "icon/character/1105.png"
+      "thumbnail_uri": "icon/character/1105.png",
+      "attributes": {}
     },
     {
       "id": "1106",
@@ -346,7 +361,8 @@
         "th-TH": "Pela",
         "vi-VN": "Pela"
       },
-      "thumbnail_uri": "icon/character/1106.png"
+      "thumbnail_uri": "icon/character/1106.png",
+      "attributes": {}
     },
     {
       "id": "1107",
@@ -366,7 +382,8 @@
         "th-TH": "Clara",
         "vi-VN": "Clara"
       },
-      "thumbnail_uri": "icon/character/1107.png"
+      "thumbnail_uri": "icon/character/1107.png",
+      "attributes": {}
     },
     {
       "id": "1108",
@@ -386,7 +403,8 @@
         "th-TH": "Sampo",
         "vi-VN": "Sampo"
       },
-      "thumbnail_uri": "icon/character/1108.png"
+      "thumbnail_uri": "icon/character/1108.png",
+      "attributes": {}
     },
     {
       "id": "1109",
@@ -406,7 +424,8 @@
         "th-TH": "Hook",
         "vi-VN": "Hook"
       },
-      "thumbnail_uri": "icon/character/1109.png"
+      "thumbnail_uri": "icon/character/1109.png",
+      "attributes": {}
     },
     {
       "id": "1110",
@@ -426,7 +445,8 @@
         "th-TH": "Lynx",
         "vi-VN": "Lynx"
       },
-      "thumbnail_uri": "icon/character/1110.png"
+      "thumbnail_uri": "icon/character/1110.png",
+      "attributes": {}
     },
     {
       "id": "1111",
@@ -446,7 +466,8 @@
         "th-TH": "Luka",
         "vi-VN": "Luka"
       },
-      "thumbnail_uri": "icon/character/1111.png"
+      "thumbnail_uri": "icon/character/1111.png",
+      "attributes": {}
     },
     {
       "id": "1112",
@@ -466,7 +487,8 @@
         "th-TH": "Topaz & Numby",
         "vi-VN": "Topaz & Numby"
       },
-      "thumbnail_uri": "icon/character/1112.png"
+      "thumbnail_uri": "icon/character/1112.png",
+      "attributes": {}
     },
     {
       "id": "1201",
@@ -486,7 +508,8 @@
         "th-TH": "Qingque",
         "vi-VN": "Qingque"
       },
-      "thumbnail_uri": "icon/character/1201.png"
+      "thumbnail_uri": "icon/character/1201.png",
+      "attributes": {}
     },
     {
       "id": "1202",
@@ -506,7 +529,8 @@
         "th-TH": "Tingyun",
         "vi-VN": "Tingyun"
       },
-      "thumbnail_uri": "icon/character/1202.png"
+      "thumbnail_uri": "icon/character/1202.png",
+      "attributes": {}
     },
     {
       "id": "1203",
@@ -526,7 +550,8 @@
         "th-TH": "Luocha",
         "vi-VN": "Luocha"
       },
-      "thumbnail_uri": "icon/character/1203.png"
+      "thumbnail_uri": "icon/character/1203.png",
+      "attributes": {}
     },
     {
       "id": "1204",
@@ -546,7 +571,8 @@
         "th-TH": "Jing Yuan",
         "vi-VN": "Jing Yuan"
       },
-      "thumbnail_uri": "icon/character/1204.png"
+      "thumbnail_uri": "icon/character/1204.png",
+      "attributes": {}
     },
     {
       "id": "1205",
@@ -566,7 +592,8 @@
         "th-TH": "Blade",
         "vi-VN": "Blade"
       },
-      "thumbnail_uri": "icon/character/1205.png"
+      "thumbnail_uri": "icon/character/1205.png",
+      "attributes": {}
     },
     {
       "id": "1206",
@@ -586,7 +613,8 @@
         "th-TH": "Sushang",
         "vi-VN": "Sushang"
       },
-      "thumbnail_uri": "icon/character/1206.png"
+      "thumbnail_uri": "icon/character/1206.png",
+      "attributes": {}
     },
     {
       "id": "1207",
@@ -606,7 +634,8 @@
         "th-TH": "Yukong",
         "vi-VN": "Yukong"
       },
-      "thumbnail_uri": "icon/character/1207.png"
+      "thumbnail_uri": "icon/character/1207.png",
+      "attributes": {}
     },
     {
       "id": "1208",
@@ -626,7 +655,8 @@
         "th-TH": "Fu Xuan",
         "vi-VN": "Fu Xuan"
       },
-      "thumbnail_uri": "icon/character/1208.png"
+      "thumbnail_uri": "icon/character/1208.png",
+      "attributes": {}
     },
     {
       "id": "1209",
@@ -646,7 +676,8 @@
         "th-TH": "Yanqing",
         "vi-VN": "Yanqing"
       },
-      "thumbnail_uri": "icon/character/1209.png"
+      "thumbnail_uri": "icon/character/1209.png",
+      "attributes": {}
     },
     {
       "id": "1210",
@@ -666,7 +697,8 @@
         "th-TH": "Guinaifen",
         "vi-VN": "Guinaifen"
       },
-      "thumbnail_uri": "icon/character/1210.png"
+      "thumbnail_uri": "icon/character/1210.png",
+      "attributes": {}
     },
     {
       "id": "1211",
@@ -686,7 +718,8 @@
         "th-TH": "Bailu",
         "vi-VN": "Bailu"
       },
-      "thumbnail_uri": "icon/character/1211.png"
+      "thumbnail_uri": "icon/character/1211.png",
+      "attributes": {}
     },
     {
       "id": "1212",
@@ -706,7 +739,8 @@
         "th-TH": "Jingliu",
         "vi-VN": "Jingliu"
       },
-      "thumbnail_uri": "icon/character/1212.png"
+      "thumbnail_uri": "icon/character/1212.png",
+      "attributes": {}
     },
     {
       "id": "1213",
@@ -726,7 +760,8 @@
         "th-TH": "Dan Heng - จ้าวยลจันทรา",
         "vi-VN": "Dan Heng - Ẩm Nguyệt"
       },
-      "thumbnail_uri": "icon/character/1213.png"
+      "thumbnail_uri": "icon/character/1213.png",
+      "attributes": {}
     },
     {
       "id": "1214",
@@ -746,7 +781,8 @@
         "th-TH": "Xueyi",
         "vi-VN": "Xueyi"
       },
-      "thumbnail_uri": "icon/character/1214.png"
+      "thumbnail_uri": "icon/character/1214.png",
+      "attributes": {}
     },
     {
       "id": "1215",
@@ -766,7 +802,8 @@
         "th-TH": "Hanya",
         "vi-VN": "Hanya"
       },
-      "thumbnail_uri": "icon/character/1215.png"
+      "thumbnail_uri": "icon/character/1215.png",
+      "attributes": {}
     },
     {
       "id": "1217",
@@ -786,7 +823,8 @@
         "th-TH": "Huohuo",
         "vi-VN": "Huohuo"
       },
-      "thumbnail_uri": "icon/character/1217.png"
+      "thumbnail_uri": "icon/character/1217.png",
+      "attributes": {}
     },
     {
       "id": "1218",
@@ -806,7 +844,8 @@
         "th-TH": "Jiaoqiu",
         "vi-VN": "Jiaoqiu"
       },
-      "thumbnail_uri": "icon/character/1218.png"
+      "thumbnail_uri": "icon/character/1218.png",
+      "attributes": {}
     },
     {
       "id": "1220",
@@ -826,7 +865,8 @@
         "th-TH": "Feixiao",
         "vi-VN": "Feixiao"
       },
-      "thumbnail_uri": "icon/character/1220.png"
+      "thumbnail_uri": "icon/character/1220.png",
+      "attributes": {}
     },
     {
       "id": "1221",
@@ -846,7 +886,8 @@
         "th-TH": "Yunli",
         "vi-VN": "Yunli"
       },
-      "thumbnail_uri": "icon/character/1221.png"
+      "thumbnail_uri": "icon/character/1221.png",
+      "attributes": {}
     },
     {
       "id": "1222",
@@ -866,7 +907,8 @@
         "th-TH": "Lingsha",
         "vi-VN": "Lingsha"
       },
-      "thumbnail_uri": "icon/character/1222.png"
+      "thumbnail_uri": "icon/character/1222.png",
+      "attributes": {}
     },
     {
       "id": "1223",
@@ -886,7 +928,8 @@
         "th-TH": "Moze",
         "vi-VN": "Moze"
       },
-      "thumbnail_uri": "icon/character/1223.png"
+      "thumbnail_uri": "icon/character/1223.png",
+      "attributes": {}
     },
     {
       "id": "1224",
@@ -906,7 +949,8 @@
         "th-TH": "March 7th",
         "vi-VN": "March 7th"
       },
-      "thumbnail_uri": "icon/character/1224.png"
+      "thumbnail_uri": "icon/character/1224.png",
+      "attributes": {}
     },
     {
       "id": "1225",
@@ -926,7 +970,8 @@
         "th-TH": "ผู้จากจรลืมหวน",
         "vi-VN": "Fugue"
       },
-      "thumbnail_uri": "icon/character/1225.png"
+      "thumbnail_uri": "icon/character/1225.png",
+      "attributes": {}
     },
     {
       "id": "1301",
@@ -946,7 +991,8 @@
         "th-TH": "Gallagher",
         "vi-VN": "Gallagher"
       },
-      "thumbnail_uri": "icon/character/1301.png"
+      "thumbnail_uri": "icon/character/1301.png",
+      "attributes": {}
     },
     {
       "id": "1302",
@@ -966,7 +1012,8 @@
         "th-TH": "Argenti",
         "vi-VN": "Argenti"
       },
-      "thumbnail_uri": "icon/character/1302.png"
+      "thumbnail_uri": "icon/character/1302.png",
+      "attributes": {}
     },
     {
       "id": "1303",
@@ -986,7 +1033,8 @@
         "th-TH": "Ruan Mei",
         "vi-VN": "Ruan Mei"
       },
-      "thumbnail_uri": "icon/character/1303.png"
+      "thumbnail_uri": "icon/character/1303.png",
+      "attributes": {}
     },
     {
       "id": "1304",
@@ -1006,7 +1054,8 @@
         "th-TH": "Aventurine",
         "vi-VN": "Aventurine"
       },
-      "thumbnail_uri": "icon/character/1304.png"
+      "thumbnail_uri": "icon/character/1304.png",
+      "attributes": {}
     },
     {
       "id": "1305",
@@ -1026,7 +1075,8 @@
         "th-TH": "Dr. Ratio",
         "vi-VN": "Dr. Ratio"
       },
-      "thumbnail_uri": "icon/character/1305.png"
+      "thumbnail_uri": "icon/character/1305.png",
+      "attributes": {}
     },
     {
       "id": "1306",
@@ -1046,7 +1096,8 @@
         "th-TH": "Sparkle",
         "vi-VN": "Sparkle"
       },
-      "thumbnail_uri": "icon/character/1306.png"
+      "thumbnail_uri": "icon/character/1306.png",
+      "attributes": {}
     },
     {
       "id": "1307",
@@ -1066,7 +1117,8 @@
         "th-TH": "Black Swan",
         "vi-VN": "Black Swan"
       },
-      "thumbnail_uri": "icon/character/1307.png"
+      "thumbnail_uri": "icon/character/1307.png",
+      "attributes": {}
     },
     {
       "id": "1308",
@@ -1086,7 +1138,8 @@
         "th-TH": "Acheron",
         "vi-VN": "Acheron"
       },
-      "thumbnail_uri": "icon/character/1308.png"
+      "thumbnail_uri": "icon/character/1308.png",
+      "attributes": {}
     },
     {
       "id": "1309",
@@ -1106,7 +1159,8 @@
         "th-TH": "Robin",
         "vi-VN": "Robin"
       },
-      "thumbnail_uri": "icon/character/1309.png"
+      "thumbnail_uri": "icon/character/1309.png",
+      "attributes": {}
     },
     {
       "id": "1310",
@@ -1126,7 +1180,8 @@
         "th-TH": "Firefly",
         "vi-VN": "Firefly"
       },
-      "thumbnail_uri": "icon/character/1310.png"
+      "thumbnail_uri": "icon/character/1310.png",
+      "attributes": {}
     },
     {
       "id": "1312",
@@ -1146,7 +1201,8 @@
         "th-TH": "Misha",
         "vi-VN": "Misha"
       },
-      "thumbnail_uri": "icon/character/1312.png"
+      "thumbnail_uri": "icon/character/1312.png",
+      "attributes": {}
     },
     {
       "id": "1313",
@@ -1166,7 +1222,8 @@
         "th-TH": "Sunday",
         "vi-VN": "Sunday"
       },
-      "thumbnail_uri": "icon/character/1313.png"
+      "thumbnail_uri": "icon/character/1313.png",
+      "attributes": {}
     },
     {
       "id": "1314",
@@ -1186,7 +1243,8 @@
         "th-TH": "Jade",
         "vi-VN": "Jade"
       },
-      "thumbnail_uri": "icon/character/1314.png"
+      "thumbnail_uri": "icon/character/1314.png",
+      "attributes": {}
     },
     {
       "id": "1315",
@@ -1206,7 +1264,8 @@
         "th-TH": "Boothill",
         "vi-VN": "Boothill"
       },
-      "thumbnail_uri": "icon/character/1315.png"
+      "thumbnail_uri": "icon/character/1315.png",
+      "attributes": {}
     },
     {
       "id": "1317",
@@ -1226,7 +1285,8 @@
         "th-TH": "Rappa",
         "vi-VN": "Rappa"
       },
-      "thumbnail_uri": "icon/character/1317.png"
+      "thumbnail_uri": "icon/character/1317.png",
+      "attributes": {}
     },
     {
       "id": "1321",
@@ -1246,7 +1306,8 @@
         "th-TH": "ดอกดาห์เลีย",
         "vi-VN": "Dahlia"
       },
-      "thumbnail_uri": "icon/character/1321.png"
+      "thumbnail_uri": "icon/character/1321.png",
+      "attributes": {}
     },
     {
       "id": "1401",
@@ -1266,7 +1327,8 @@
         "th-TH": "ท่าน Herta",
         "vi-VN": "Đại Herta"
       },
-      "thumbnail_uri": "icon/character/1401.png"
+      "thumbnail_uri": "icon/character/1401.png",
+      "attributes": {}
     },
     {
       "id": "1402",
@@ -1286,7 +1348,8 @@
         "th-TH": "Aglaea",
         "vi-VN": "Aglaea"
       },
-      "thumbnail_uri": "icon/character/1402.png"
+      "thumbnail_uri": "icon/character/1402.png",
+      "attributes": {}
     },
     {
       "id": "1403",
@@ -1306,7 +1369,8 @@
         "th-TH": "Tribbie",
         "vi-VN": "Tribbie"
       },
-      "thumbnail_uri": "icon/character/1403.png"
+      "thumbnail_uri": "icon/character/1403.png",
+      "attributes": {}
     },
     {
       "id": "1404",
@@ -1326,7 +1390,8 @@
         "th-TH": "Mydei",
         "vi-VN": "Mydei"
       },
-      "thumbnail_uri": "icon/character/1404.png"
+      "thumbnail_uri": "icon/character/1404.png",
+      "attributes": {}
     },
     {
       "id": "1405",
@@ -1346,7 +1411,8 @@
         "th-TH": "Anaxa",
         "vi-VN": "Anaxa"
       },
-      "thumbnail_uri": "icon/character/1405.png"
+      "thumbnail_uri": "icon/character/1405.png",
+      "attributes": {}
     },
     {
       "id": "1406",
@@ -1366,7 +1432,8 @@
         "th-TH": "Cipher",
         "vi-VN": "Cipher"
       },
-      "thumbnail_uri": "icon/character/1406.png"
+      "thumbnail_uri": "icon/character/1406.png",
+      "attributes": {}
     },
     {
       "id": "1407",
@@ -1386,7 +1453,8 @@
         "th-TH": "Castorice",
         "vi-VN": "Castorice"
       },
-      "thumbnail_uri": "icon/character/1407.png"
+      "thumbnail_uri": "icon/character/1407.png",
+      "attributes": {}
     },
     {
       "id": "1408",
@@ -1406,7 +1474,8 @@
         "th-TH": "Phainon",
         "vi-VN": "Phainon"
       },
-      "thumbnail_uri": "icon/character/1408.png"
+      "thumbnail_uri": "icon/character/1408.png",
+      "attributes": {}
     },
     {
       "id": "1409",
@@ -1426,7 +1495,8 @@
         "th-TH": "Hyacine",
         "vi-VN": "Hyacine"
       },
-      "thumbnail_uri": "icon/character/1409.png"
+      "thumbnail_uri": "icon/character/1409.png",
+      "attributes": {}
     },
     {
       "id": "1410",
@@ -1446,7 +1516,8 @@
         "th-TH": "Hysilens",
         "vi-VN": "Hysilens"
       },
-      "thumbnail_uri": "icon/character/1410.png"
+      "thumbnail_uri": "icon/character/1410.png",
+      "attributes": {}
     },
     {
       "id": "1412",
@@ -1466,7 +1537,8 @@
         "th-TH": "Cerydra",
         "vi-VN": "Cerydra"
       },
-      "thumbnail_uri": "icon/character/1412.png"
+      "thumbnail_uri": "icon/character/1412.png",
+      "attributes": {}
     },
     {
       "id": "1413",
@@ -1486,7 +1558,8 @@
         "th-TH": "Evernight",
         "vi-VN": "Evernight"
       },
-      "thumbnail_uri": "icon/character/1413.png"
+      "thumbnail_uri": "icon/character/1413.png",
+      "attributes": {}
     },
     {
       "id": "1414",
@@ -1506,7 +1579,8 @@
         "th-TH": "Dan Heng - จ้าวทระนงคงปฐพี",
         "vi-VN": "Dan Heng - Permansor Terrae"
       },
-      "thumbnail_uri": "icon/character/1414.png"
+      "thumbnail_uri": "icon/character/1414.png",
+      "attributes": {}
     },
     {
       "id": "1415",
@@ -1526,7 +1600,8 @@
         "th-TH": "Cyrene",
         "vi-VN": "Cyrene"
       },
-      "thumbnail_uri": "icon/character/1415.png"
+      "thumbnail_uri": "icon/character/1415.png",
+      "attributes": {}
     },
     {
       "id": "1501",
@@ -1546,7 +1621,8 @@
         "th-TH": "Sparxie",
         "vi-VN": "Sparxie"
       },
-      "thumbnail_uri": "icon/character/1501.png"
+      "thumbnail_uri": "icon/character/1501.png",
+      "attributes": {}
     },
     {
       "id": "1502",
@@ -1566,7 +1642,8 @@
         "th-TH": "Yao Guang",
         "vi-VN": "Yao Guang"
       },
-      "thumbnail_uri": "icon/character/1502.png"
+      "thumbnail_uri": "icon/character/1502.png",
+      "attributes": {}
     },
     {
       "id": "1503",
@@ -1586,7 +1663,8 @@
         "th-TH": "Pearl",
         "vi-VN": "Pearl"
       },
-      "thumbnail_uri": "icon/character/1503.png"
+      "thumbnail_uri": "icon/character/1503.png",
+      "attributes": {}
     },
     {
       "id": "1504",
@@ -1606,7 +1684,8 @@
         "th-TH": "Ashveil",
         "vi-VN": "Ashveil"
       },
-      "thumbnail_uri": "icon/character/1504.png"
+      "thumbnail_uri": "icon/character/1504.png",
+      "attributes": {}
     },
     {
       "id": "1505",
@@ -1626,7 +1705,8 @@
         "th-TH": "Evanescia",
         "vi-VN": "Evanescia"
       },
-      "thumbnail_uri": "icon/character/1505.png"
+      "thumbnail_uri": "icon/character/1505.png",
+      "attributes": {}
     },
     {
       "id": "1506",
@@ -1646,7 +1726,8 @@
         "th-TH": "Silver Wolf LV.999",
         "vi-VN": "Sói Bạc LV.999"
       },
-      "thumbnail_uri": "icon/character/1506.png"
+      "thumbnail_uri": "icon/character/1506.png",
+      "attributes": {}
     },
     {
       "id": "1507",
@@ -1666,7 +1747,8 @@
         "th-TH": "ผู้ฝ่าบ่วงมฤตยู Blade",
         "vi-VN": "Mortenax Blade"
       },
-      "thumbnail_uri": "icon/character/1507.png"
+      "thumbnail_uri": "icon/character/1507.png",
+      "attributes": {}
     },
     {
       "id": "1508",
@@ -1686,7 +1768,8 @@
         "th-TH": "Rin Tohsaka",
         "vi-VN": "Rin Tohsaka"
       },
-      "thumbnail_uri": "icon/character/1508.png"
+      "thumbnail_uri": "icon/character/1508.png",
+      "attributes": {}
     },
     {
       "id": "1509",
@@ -1706,7 +1789,8 @@
         "th-TH": "Gilgamesh",
         "vi-VN": "Gilgamesh"
       },
-      "thumbnail_uri": "icon/character/1509.png"
+      "thumbnail_uri": "icon/character/1509.png",
+      "attributes": {}
     },
     {
       "id": "1510",
@@ -1726,7 +1810,8 @@
         "th-TH": "Himeko - นวดารา",
         "vi-VN": "Himeko - Nova"
       },
-      "thumbnail_uri": "icon/character/1510.png"
+      "thumbnail_uri": "icon/character/1510.png",
+      "attributes": {}
     },
     {
       "id": "1511",
@@ -1746,7 +1831,8 @@
         "th-TH": "เทพดารา ★ Aha",
         "vi-VN": "Aeon ★ Aha"
       },
-      "thumbnail_uri": "icon/character/1511.png"
+      "thumbnail_uri": "icon/character/1511.png",
+      "attributes": {}
     },
     {
       "id": "1512",
@@ -1766,7 +1852,8 @@
         "th-TH": "Robin - คีตะคิมหันต์",
         "vi-VN": "Robin - Summeretto"
       },
-      "thumbnail_uri": "icon/character/1512.png"
+      "thumbnail_uri": "icon/character/1512.png",
+      "attributes": {}
     },
     {
       "id": "1513",
@@ -1786,7 +1873,8 @@
         "th-TH": "Aventurine - คลื่นสำราญ",
         "vi-VN": "Aventurine - Waveflair"
       },
-      "thumbnail_uri": "icon/character/1513.png"
+      "thumbnail_uri": "icon/character/1513.png",
+      "attributes": {}
     },
     {
       "id": "1514",
@@ -1806,7 +1894,8 @@
         "th-TH": "Ellen",
         "vi-VN": "Ellen"
       },
-      "thumbnail_uri": "icon/character/1514.png"
+      "thumbnail_uri": "icon/character/1514.png",
+      "attributes": {}
     },
     {
       "id": "1515",
@@ -1826,7 +1915,8 @@
         "th-TH": "Astra Yao",
         "vi-VN": "Astra Yao"
       },
-      "thumbnail_uri": "icon/character/1515.png"
+      "thumbnail_uri": "icon/character/1515.png",
+      "attributes": {}
     },
     {
       "id": "8001",
@@ -1846,7 +1936,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8001.png"
+      "thumbnail_uri": "icon/character/8001.png",
+      "attributes": {}
     },
     {
       "id": "8002",
@@ -1866,7 +1957,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8002.png"
+      "thumbnail_uri": "icon/character/8002.png",
+      "attributes": {}
     },
     {
       "id": "8003",
@@ -1886,7 +1978,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8003.png"
+      "thumbnail_uri": "icon/character/8003.png",
+      "attributes": {}
     },
     {
       "id": "8004",
@@ -1906,7 +1999,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8004.png"
+      "thumbnail_uri": "icon/character/8004.png",
+      "attributes": {}
     },
     {
       "id": "8005",
@@ -1926,7 +2020,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8005.png"
+      "thumbnail_uri": "icon/character/8005.png",
+      "attributes": {}
     },
     {
       "id": "8006",
@@ -1946,7 +2041,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8006.png"
+      "thumbnail_uri": "icon/character/8006.png",
+      "attributes": {}
     },
     {
       "id": "8007",
@@ -1966,7 +2062,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8007.png"
+      "thumbnail_uri": "icon/character/8007.png",
+      "attributes": {}
     },
     {
       "id": "8008",
@@ -1986,7 +2083,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8008.png"
+      "thumbnail_uri": "icon/character/8008.png",
+      "attributes": {}
     },
     {
       "id": "8009",
@@ -2006,7 +2104,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8009.png"
+      "thumbnail_uri": "icon/character/8009.png",
+      "attributes": {}
     },
     {
       "id": "8010",
@@ -2026,7 +2125,8 @@
         "th-TH": "{NICKNAME}",
         "vi-VN": "{NICKNAME}"
       },
-      "thumbnail_uri": "icon/character/8010.png"
+      "thumbnail_uri": "icon/character/8010.png",
+      "attributes": {}
     }
   ]
 }

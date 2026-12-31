@@ -142,6 +142,7 @@ function buildShard(def, languages) {
       links: [],
       name_i18n: nameI18n,
       asset: { type: 'image', uri, thumbnail_uri: thumbnailUri },
+      attributes: {},
     };
   });
 
@@ -156,13 +157,13 @@ function buildShard(def, languages) {
     category: def.category,
     name_i18n: item.name_i18n,
     thumbnail_uri: item.asset.thumbnail_uri,
+    attributes: item.attributes,
   }));
   const shard = {
     schema_version: SCHEMA_VERSION,
     game_id: GAME_ID,
     category: def.category,
     category_name_i18n: def.category_name_i18n,
-    count: items.length,
     items,
   };
   return { def, shard, details };
@@ -205,7 +206,6 @@ try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catc
 const shardEntries = shards.map(({ def, shard }) => ({
   category: def.category,
   category_name_i18n: def.category_name_i18n,
-  count: shard.count,
 }));
 const manifestWithoutTime = {
   schema_version: SCHEMA_VERSION,
@@ -260,7 +260,7 @@ if (checkOnly) {
     console.error('Stale generated files: ' + staleReasons.slice(0, 20).join(', ') + (staleReasons.length > 20 ? `, … ${staleReasons.length} total` : ''));
     process.exit(1);
   }
-  const summary = shards.map(({ def, shard }) => `${def.category} ${shard.count}`).join(', ');
+  const summary = shards.map(({ def, shard }) => `${def.category} ${shard.items.length}`).join(', ');
   console.log(`OK: ${MANIFEST_REL}, ${shards.length} shards and ${expectedItemFiles.size} item files are up to date (${summary}; ${languages.length} locales).`);
   process.exit(0);
 }
@@ -277,5 +277,5 @@ for (const { rel, text } of targets) {
 for (const rel of staleItemFiles) {
   fs.unlinkSync(path.join(repoRoot, rel));
 }
-const summary = shards.map(({ def, shard }) => `${def.category} ${shard.count}`).join(', ');
+const summary = shards.map(({ def, shard }) => `${def.category} ${shard.items.length}`).join(', ');
 console.log(`wrote ${wrote} files (${contentTargets.length - shards.length} items, ${shards.length} shards, 1 metadata); ${summary}; ${languages.length} locales; removed ${staleItemFiles.length} stale item files; metadata updated_at=${updatedAt}`);

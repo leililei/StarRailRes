@@ -21,23 +21,21 @@
     "vi-VN"
   ],
   "base_uri": "./",
-  "updated_at": "2026-12-31T03:07:58.248Z",
+  "updated_at": "2026-12-31T03:20:09.152Z",
   "shards": [
     {
       "category": "character",
       "category_name_i18n": {
         "zh-CN": "角色",
         "en-US": "Character"
-      },
-      "count": 101
+      }
     },
     {
       "category": "light_cone",
       "category_name_i18n": {
         "zh-CN": "光锥",
         "en-US": "Light Cone"
-      },
-      "count": 174
+      }
     }
   ]
 }

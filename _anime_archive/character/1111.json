@@ -23,5 +23,6 @@
     "type": "image",
     "uri": "image/character_portrait/1111.png",
     "thumbnail_uri": "icon/character/1111.png"
-  }
+  },
+  "attributes": {}
 }

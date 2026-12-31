@@ -6,7 +6,6 @@
     "zh-CN": "光锥",
     "en-US": "Light Cone"
   },
-  "count": 174,
   "items": [
     {
       "id": "20000",
@@ -26,7 +25,8 @@
         "th-TH": "Arrows",
         "vi-VN": "Mũi Tên"
       },
-      "thumbnail_uri": "icon/light_cone/20000.png"
+      "thumbnail_uri": "icon/light_cone/20000.png",
+      "attributes": {}
     },
     {
       "id": "20001",
@@ -46,7 +46,8 @@
         "th-TH": "Cornucopia",
         "vi-VN": "Dồi Dào"
       },
-      "thumbnail_uri": "icon/light_cone/20001.png"
+      "thumbnail_uri": "icon/light_cone/20001.png",
+      "attributes": {}
     },
     {
       "id": "20002",
@@ -66,7 +67,8 @@
         "th-TH": "Collapsing Sky",
         "vi-VN": "Trời Sập"
       },
-      "thumbnail_uri": "icon/light_cone/20002.png"
+      "thumbnail_uri": "icon/light_cone/20002.png",
+      "attributes": {}
     },
     {
       "id": "20003",
@@ -86,7 +88,8 @@
         "th-TH": "Amber",
         "vi-VN": "Hổ Phách"
       },
-      "thumbnail_uri": "icon/light_cone/20003.png"
+      "thumbnail_uri": "icon/light_cone/20003.png",
+      "attributes": {}
     },
     {
       "id": "20004",
@@ -106,7 +109,8 @@
         "th-TH": "Void",
         "vi-VN": "Tĩnh Mịch"
       },
-      "thumbnail_uri": "icon/light_cone/20004.png"
+      "thumbnail_uri": "icon/light_cone/20004.png",
+      "attributes": {}
     },
     {
       "id": "20005",
@@ -126,7 +130,8 @@
         "th-TH": "Chorus",
         "vi-VN": "Điệp Khúc"
       },
-      "thumbnail_uri": "icon/light_cone/20005.png"
+      "thumbnail_uri": "icon/light_cone/20005.png",
+      "attributes": {}
     },
     {
       "id": "20006",
@@ -146,7 +151,8 @@
         "th-TH": "Data Bank",
         "vi-VN": "Kho Lưu Trữ"
       },
-      "thumbnail_uri": "icon/light_cone/20006.png"
+      "thumbnail_uri": "icon/light_cone/20006.png",
+      "attributes": {}
     },
     {
       "id": "20007",
@@ -166,7 +172,8 @@
         "th-TH": "Darting Arrow",
         "vi-VN": "Tên Bắn"
       },
-      "thumbnail_uri": "icon/light_cone/20007.png"
+      "thumbnail_uri": "icon/light_cone/20007.png",
+      "attributes": {}
     },
     {
       "id": "20008",
@@ -186,7 +193,8 @@
         "th-TH": "Fine Fruit",
         "vi-VN": "Trái Ngọt"
       },
-      "thumbnail_uri": "icon/light_cone/20008.png"
+      "thumbnail_uri": "icon/light_cone/20008.png",
+      "attributes": {}
     },
     {
       "id": "20009",
@@ -206,7 +214,8 @@
         "th-TH": "Shattered Home",
         "vi-VN": "Đổ Nát"
       },
-      "thumbnail_uri": "icon/light_cone/20009.png"
+      "thumbnail_uri": "icon/light_cone/20009.png",
+      "attributes": {}
     },
     {
       "id": "20010",
@@ -226,7 +235,8 @@
         "th-TH": "Defense",
         "vi-VN": "Phòng Thủ"
       },
-      "thumbnail_uri": "icon/light_cone/20010.png"
+      "thumbnail_uri": "icon/light_cone/20010.png",
+      "attributes": {}
     },
     {
       "id": "20011",
@@ -246,7 +256,8 @@
         "th-TH": "Loop",
         "vi-VN": "Xoáy Ốc"
       },
-      "thumbnail_uri": "icon/light_cone/20011.png"
+      "thumbnail_uri": "icon/light_cone/20011.png",
+      "attributes": {}
     },
     {
       "id": "20012",
@@ -266,7 +277,8 @@
         "th-TH": "Meshing Cogs",
         "vi-VN": "Luân Hồi"
       },
-      "thumbnail_uri": "icon/light_cone/20012.png"
+      "thumbnail_uri": "icon/light_cone/20012.png",
+      "attributes": {}
     },
     {
       "id": "20013",
@@ -286,7 +298,8 @@
         "th-TH": "Passkey",
         "vi-VN": "Chìa Khóa Linh Hồn"
       },
-      "thumbnail_uri": "icon/light_cone/20013.png"
+      "thumbnail_uri": "icon/light_cone/20013.png",
+      "attributes": {}
     },
     {
       "id": "20014",
@@ -306,7 +319,8 @@
         "th-TH": "Adversarial",
         "vi-VN": "Đối Kháng"
       },
-      "thumbnail_uri": "icon/light_cone/20014.png"
+      "thumbnail_uri": "icon/light_cone/20014.png",
+      "attributes": {}
     },
     {
       "id": "20015",
@@ -326,7 +340,8 @@
         "th-TH": "Multiplication",
         "vi-VN": "Sinh Sôi"
       },
-      "thumbnail_uri": "icon/light_cone/20015.png"
+      "thumbnail_uri": "icon/light_cone/20015.png",
+      "attributes": {}
     },
     {
       "id": "20016",
@@ -346,7 +361,8 @@
         "th-TH": "Mutual Demise",
         "vi-VN": "Hủy Diệt Tất Cả"
       },
-      "thumbnail_uri": "icon/light_cone/20016.png"
+      "thumbnail_uri": "icon/light_cone/20016.png",
+      "attributes": {}
     },
     {
       "id": "20017",
@@ -366,7 +382,8 @@
         "th-TH": "Pioneering",
         "vi-VN": "Mở Rộng"
       },
-      "thumbnail_uri": "icon/light_cone/20017.png"
+      "thumbnail_uri": "icon/light_cone/20017.png",
+      "attributes": {}
     },
     {
       "id": "20018",
@@ -386,7 +403,8 @@
         "th-TH": "Hidden Shadow",
         "vi-VN": "Bóng Ẩn"
       },
-      "thumbnail_uri": "icon/light_cone/20018.png"
+      "thumbnail_uri": "icon/light_cone/20018.png",
+      "attributes": {}
     },
     {
       "id": "20019",
@@ -406,7 +424,8 @@
         "th-TH": "Mediation",
         "vi-VN": "Hài Hòa"
       },
-      "thumbnail_uri": "icon/light_cone/20019.png"
+      "thumbnail_uri": "icon/light_cone/20019.png",
+      "attributes": {}
     },
     {
       "id": "20020",
@@ -426,7 +445,8 @@
         "th-TH": "Sagacity",
         "vi-VN": "Thông Tuệ"
       },
-      "thumbnail_uri": "icon/light_cone/20020.png"
+      "thumbnail_uri": "icon/light_cone/20020.png",
+      "attributes": {}
     },
     {
       "id": "20021",
@@ -446,7 +466,8 @@
         "th-TH": "Shadowburn",
         "vi-VN": "Thiêu Đốt Ảo Ảnh"
       },
-      "thumbnail_uri": "icon/light_cone/20021.png"
+      "thumbnail_uri": "icon/light_cone/20021.png",
+      "attributes": {}
     },
     {
       "id": "20022",
@@ -466,7 +487,8 @@
         "th-TH": "Reminiscence",
         "vi-VN": "Tìm Về Ký Ức"
       },
-      "thumbnail_uri": "icon/light_cone/20022.png"
+      "thumbnail_uri": "icon/light_cone/20022.png",
+      "attributes": {}
     },
     {
       "id": "20023",
@@ -486,7 +508,8 @@
         "th-TH": "Sneering",
         "vi-VN": "Cười Nhạo"
       },
-      "thumbnail_uri": "icon/light_cone/20023.png"
+      "thumbnail_uri": "icon/light_cone/20023.png",
+      "attributes": {}
     },
     {
       "id": "20024",
@@ -506,7 +529,8 @@
         "th-TH": "Lingering Tear",
         "vi-VN": "Lệ Tàn"
       },
-      "thumbnail_uri": "icon/light_cone/20024.png"
+      "thumbnail_uri": "icon/light_cone/20024.png",
+      "attributes": {}
     },
     {
       "id": "21000",
@@ -526,7 +550,8 @@
         "th-TH": "Post-Op Conversation",
         "vi-VN": "Buổi Trò Chuyện Hậu Phẫu"
       },
-      "thumbnail_uri": "icon/light_cone/21000.png"
+      "thumbnail_uri": "icon/light_cone/21000.png",
+      "attributes": {}
     },
     {
       "id": "21001",
@@ -546,7 +571,8 @@
         "th-TH": "Good Night and Sleep Well",
         "vi-VN": "Chúc Ngủ Ngon"
       },
-      "thumbnail_uri": "icon/light_cone/21001.png"
+      "thumbnail_uri": "icon/light_cone/21001.png",
+      "attributes": {}
     },
     {
       "id": "21002",
@@ -566,7 +592,8 @@
         "th-TH": "Day One of My New Life",
         "vi-VN": "Ngày Đầu Tiên"
       },
-      "thumbnail_uri": "icon/light_cone/21002.png"
+      "thumbnail_uri": "icon/light_cone/21002.png",
+      "attributes": {}
     },
     {
       "id": "21003",
@@ -586,7 +613,8 @@
         "th-TH": "Only Silence Remains",
         "vi-VN": "Sự Trầm Mặc Duy Nhất"
       },
-      "thumbnail_uri": "icon/light_cone/21003.png"
+      "thumbnail_uri": "icon/light_cone/21003.png",
+      "attributes": {}
     },
     {
       "id": "21004",
@@ -606,7 +634,8 @@
         "th-TH": "Memories of the Past",
         "vi-VN": "Dáng Hình Trong Ký Ức"
       },
-      "thumbnail_uri": "icon/light_cone/21004.png"
+      "thumbnail_uri": "icon/light_cone/21004.png",
+      "attributes": {}
     },
     {
       "id": "21005",
@@ -626,7 +655,8 @@
         "th-TH": "The Moles Welcome You",
         "vi-VN": "Băng Chuột Chũi Hoan Nghênh"
       },
-      "thumbnail_uri": "icon/light_cone/21005.png"
+      "thumbnail_uri": "icon/light_cone/21005.png",
+      "attributes": {}
     },
     {
       "id": "21006",
@@ -646,7 +676,8 @@
         "th-TH": "The Birth of the Self",
         "vi-VN": "Sự Ra Đời Của \"Tôi\""
       },
-      "thumbnail_uri": "icon/light_cone/21006.png"
+      "thumbnail_uri": "icon/light_cone/21006.png",
+      "attributes": {}
     },
     {
       "id": "21007",
@@ -666,7 +697,8 @@
         "th-TH": "Shared Feeling",
         "vi-VN": "Cùng Một Tâm Trạng"
       },
-      "thumbnail_uri": "icon/light_cone/21007.png"
+      "thumbnail_uri": "icon/light_cone/21007.png",
+      "attributes": {}
     },
     {
       "id": "21008",
@@ -686,7 +718,8 @@
         "th-TH": "Eyes of the Prey",
         "vi-VN": "Tầm Mắt Của Con Mồi"
       },
-      "thumbnail_uri": "icon/light_cone/21008.png"
+      "thumbnail_uri": "icon/light_cone/21008.png",
+      "attributes": {}
     },
     {
       "id": "21009",
@@ -706,7 +739,8 @@
         "th-TH": "Landau's Choice",
         "vi-VN": "Sự Lựa Chọn Của Landau"
       },
-      "thumbnail_uri": "icon/light_cone/21009.png"
+      "thumbnail_uri": "icon/light_cone/21009.png",
+      "attributes": {}
     },
     {
       "id": "21010",
@@ -726,7 +760,8 @@
         "th-TH": "Swordplay",
         "vi-VN": "Luận Kiếm"
       },
-      "thumbnail_uri": "icon/light_cone/21010.png"
+      "thumbnail_uri": "icon/light_cone/21010.png",
+      "attributes": {}
     },
     {
       "id": "21011",
@@ -746,7 +781,8 @@
         "th-TH": "Planetary Rendezvous",
         "vi-VN": "Điểm Hẹn Hành Tinh"
       },
-      "thumbnail_uri": "icon/light_cone/21011.png"
+      "thumbnail_uri": "icon/light_cone/21011.png",
+      "attributes": {}
     },
     {
       "id": "21012",
@@ -766,7 +802,8 @@
         "th-TH": "A Secret Vow",
         "vi-VN": "Lời Thề Bí Mật"
       },
-      "thumbnail_uri": "icon/light_cone/21012.png"
+      "thumbnail_uri": "icon/light_cone/21012.png",
+      "attributes": {}
     },
     {
       "id": "21013",
@@ -786,7 +823,8 @@
         "th-TH": "Make the World Clamor",
         "vi-VN": "Đừng Để Thế Giới Lạnh Lẽo"
       },
-      "thumbnail_uri": "icon/light_cone/21013.png"
+      "thumbnail_uri": "icon/light_cone/21013.png",
+      "attributes": {}
     },
     {
       "id": "21014",
@@ -806,7 +844,8 @@
         "th-TH": "Perfect Timing",
         "vi-VN": "Vừa Đúng Lúc"
       },
-      "thumbnail_uri": "icon/light_cone/21014.png"
+      "thumbnail_uri": "icon/light_cone/21014.png",
+      "attributes": {}
     },
     {
       "id": "21015",
@@ -826,7 +865,8 @@
         "th-TH": "Resolution Shines As Pearls of Sweat",
         "vi-VN": "Sự Quyết Tâm Như Giọt Mồ Hôi Lấp Lánh"
       },
-      "thumbnail_uri": "icon/light_cone/21015.png"
+      "thumbnail_uri": "icon/light_cone/21015.png",
+      "attributes": {}
     },
     {
       "id": "21016",
@@ -846,7 +886,8 @@
         "th-TH": "Trend of the Universal Market",
         "vi-VN": "Xu Hướng Thị Trường Vũ Trụ"
       },
-      "thumbnail_uri": "icon/light_cone/21016.png"
+      "thumbnail_uri": "icon/light_cone/21016.png",
+      "attributes": {}
     },
     {
       "id": "21017",
@@ -866,7 +907,8 @@
         "th-TH": "Subscribe for More!",
         "vi-VN": "Hãy Theo Dõi Nào!"
       },
-      "thumbnail_uri": "icon/light_cone/21017.png"
+      "thumbnail_uri": "icon/light_cone/21017.png",
+      "attributes": {}
     },
     {
       "id": "21018",
@@ -886,7 +928,8 @@
         "th-TH": "Dance! Dance! Dance!",
         "vi-VN": "Múa! Múa! Múa!"
       },
-      "thumbnail_uri": "icon/light_cone/21018.png"
+      "thumbnail_uri": "icon/light_cone/21018.png",
+      "attributes": {}
     },
     {
       "id": "21019",
@@ -906,7 +949,8 @@
         "th-TH": "Under the Blue Sky",
         "vi-VN": "Dưới Bầu Trời Xanh"
       },
-      "thumbnail_uri": "icon/light_cone/21019.png"
+      "thumbnail_uri": "icon/light_cone/21019.png",
+      "attributes": {}
     },
     {
       "id": "21020",
@@ -926,7 +970,8 @@
         "th-TH": "Geniuses' Repose",
         "vi-VN": "Sự Nghỉ Ngơi Của Thiên Tài"
       },
-      "thumbnail_uri": "icon/light_cone/21020.png"
+      "thumbnail_uri": "icon/light_cone/21020.png",
+      "attributes": {}
     },
     {
       "id": "21021",
@@ -946,7 +991,8 @@
         "th-TH": "Quid Pro Quo",
         "vi-VN": "Đổi Ngang Giá"
       },
-      "thumbnail_uri": "icon/light_cone/21021.png"
+      "thumbnail_uri": "icon/light_cone/21021.png",
+      "attributes": {}
     },
     {
       "id": "21022",
@@ -966,7 +1012,8 @@
         "th-TH": "Fermata",
         "vi-VN": "Ký Hiệu Kéo Dài"
       },
-      "thumbnail_uri": "icon/light_cone/21022.png"
+      "thumbnail_uri": "icon/light_cone/21022.png",
+      "attributes": {}
     },
     {
       "id": "21023",
@@ -986,7 +1033,8 @@
         "th-TH": "We Are Wildfire",
         "vi-VN": "Chúng Ta Là Lửa Ngầm"
       },
-      "thumbnail_uri": "icon/light_cone/21023.png"
+      "thumbnail_uri": "icon/light_cone/21023.png",
+      "attributes": {}
     },
     {
       "id": "21024",
@@ -1006,7 +1054,8 @@
         "th-TH": "River Flows in Spring",
         "vi-VN": "Làn Nước Xuân Xuất Hiện"
       },
-      "thumbnail_uri": "icon/light_cone/21024.png"
+      "thumbnail_uri": "icon/light_cone/21024.png",
+      "attributes": {}
     },
     {
       "id": "21025",
@@ -1026,7 +1075,8 @@
         "th-TH": "Past and Future",
         "vi-VN": "Quá Khứ Tương Lai"
       },
-      "thumbnail_uri": "icon/light_cone/21025.png"
+      "thumbnail_uri": "icon/light_cone/21025.png",
+      "attributes": {}
     },
     {
       "id": "21026",
@@ -1046,7 +1096,8 @@
         "th-TH": "Woof! Walk Time!",
         "vi-VN": "Gâu! Thời Gian Tản Bộ"
       },
-      "thumbnail_uri": "icon/light_cone/21026.png"
+      "thumbnail_uri": "icon/light_cone/21026.png",
+      "attributes": {}
     },
     {
       "id": "21027",
@@ -1066,7 +1117,8 @@
         "th-TH": "The Seriousness of Breakfast",
         "vi-VN": "Bữa Sáng Đúng Điệu"
       },
-      "thumbnail_uri": "icon/light_cone/21027.png"
+      "thumbnail_uri": "icon/light_cone/21027.png",
+      "attributes": {}
     },
     {
       "id": "21028",
@@ -1086,7 +1138,8 @@
         "th-TH": "Warmth Shortens Cold Nights",
         "vi-VN": "Đêm Ấm Sẽ Chóng Qua"
       },
-      "thumbnail_uri": "icon/light_cone/21028.png"
+      "thumbnail_uri": "icon/light_cone/21028.png",
+      "attributes": {}
     },
     {
       "id": "21029",
@@ -1106,7 +1159,8 @@
         "th-TH": "We Will Meet Again",
         "vi-VN": "Hẹn Gặp Lại"
       },
-      "thumbnail_uri": "icon/light_cone/21029.png"
+      "thumbnail_uri": "icon/light_cone/21029.png",
+      "attributes": {}
     },
     {
       "id": "21030",
@@ -1126,7 +1180,8 @@
         "th-TH": "This Is Me!",
         "vi-VN": "Đó Chính Là Tôi!"
       },
-      "thumbnail_uri": "icon/light_cone/21030.png"
+      "thumbnail_uri": "icon/light_cone/21030.png",
+      "attributes": {}
     },
     {
       "id": "21031",
@@ -1146,7 +1201,8 @@
         "th-TH": "Return to Darkness",
         "vi-VN": "U Tối Trở Lại"
       },
-      "thumbnail_uri": "icon/light_cone/21031.png"
+      "thumbnail_uri": "icon/light_cone/21031.png",
+      "attributes": {}
     },
     {
       "id": "21032",
@@ -1166,7 +1222,8 @@
         "th-TH": "Carve the Moon, Weave the Clouds",
         "vi-VN": "Khắc Lên Ánh Trăng"
       },
-      "thumbnail_uri": "icon/light_cone/21032.png"
+      "thumbnail_uri": "icon/light_cone/21032.png",
+      "attributes": {}
     },
     {
       "id": "21033",
@@ -1186,7 +1243,8 @@
         "th-TH": "Nowhere to Run",
         "vi-VN": "Không Nơi Ẩn Náu"
       },
-      "thumbnail_uri": "icon/light_cone/21033.png"
+      "thumbnail_uri": "icon/light_cone/21033.png",
+      "attributes": {}
     },
     {
       "id": "21034",
@@ -1206,7 +1264,8 @@
         "th-TH": "Today Is Another Peaceful Day",
         "vi-VN": "Hôm Nay Là Ngày Yên Lành"
       },
-      "thumbnail_uri": "icon/light_cone/21034.png"
+      "thumbnail_uri": "icon/light_cone/21034.png",
+      "attributes": {}
     },
     {
       "id": "21035",
@@ -1226,7 +1285,8 @@
         "th-TH": "What Is Real?",
         "vi-VN": "Đâu Là Thật?"
       },
-      "thumbnail_uri": "icon/light_cone/21035.png"
+      "thumbnail_uri": "icon/light_cone/21035.png",
+      "attributes": {}
     },
     {
       "id": "21036",
@@ -1246,7 +1306,8 @@
         "th-TH": "Dreamville Adventure",
         "vi-VN": "Chuyến Thám Hiểm Thị Trấn Mộng Đẹp"
       },
-      "thumbnail_uri": "icon/light_cone/21036.png"
+      "thumbnail_uri": "icon/light_cone/21036.png",
+      "attributes": {}
     },
     {
       "id": "21037",
@@ -1266,7 +1327,8 @@
         "th-TH": "Final Victor",
         "vi-VN": "Người Chiến Thắng Cuối Cùng"
       },
-      "thumbnail_uri": "icon/light_cone/21037.png"
+      "thumbnail_uri": "icon/light_cone/21037.png",
+      "attributes": {}
     },
     {
       "id": "21038",
@@ -1286,7 +1348,8 @@
         "th-TH": "Flames Afar",
         "vi-VN": "Ở Nơi Xa Ngọn Lửa"
       },
-      "thumbnail_uri": "icon/light_cone/21038.png"
+      "thumbnail_uri": "icon/light_cone/21038.png",
+      "attributes": {}
     },
     {
       "id": "21039",
@@ -1306,7 +1369,8 @@
         "th-TH": "Destiny's Threads Forewoven",
         "vi-VN": "Dây Thêu Dệt Vận Mệnh"
       },
-      "thumbnail_uri": "icon/light_cone/21039.png"
+      "thumbnail_uri": "icon/light_cone/21039.png",
+      "attributes": {}
     },
     {
       "id": "21040",
@@ -1326,7 +1390,8 @@
         "th-TH": "The Day The Cosmos Fell",
         "vi-VN": "Ngày Ngân Hà Sụp Đổ"
       },
-      "thumbnail_uri": "icon/light_cone/21040.png"
+      "thumbnail_uri": "icon/light_cone/21040.png",
+      "attributes": {}
     },
     {
       "id": "21041",
@@ -1346,7 +1411,8 @@
         "th-TH": "It's Showtime",
         "vi-VN": "Vai Diễn Bắt Đầu"
       },
-      "thumbnail_uri": "icon/light_cone/21041.png"
+      "thumbnail_uri": "icon/light_cone/21041.png",
+      "attributes": {}
     },
     {
       "id": "21042",
@@ -1366,7 +1432,8 @@
         "th-TH": "Indelible Promise",
         "vi-VN": "Ước Hẹn Khắc Ghi"
       },
-      "thumbnail_uri": "icon/light_cone/21042.png"
+      "thumbnail_uri": "icon/light_cone/21042.png",
+      "attributes": {}
     },
     {
       "id": "21043",
@@ -1386,7 +1453,8 @@
         "th-TH": "Concert for Two",
         "vi-VN": "Buổi Hòa Nhạc Hai Người"
       },
-      "thumbnail_uri": "icon/light_cone/21043.png"
+      "thumbnail_uri": "icon/light_cone/21043.png",
+      "attributes": {}
     },
     {
       "id": "21044",
@@ -1406,7 +1474,8 @@
         "th-TH": "Boundless Choreo",
         "vi-VN": "Vũ Điệu Vô Biên"
       },
-      "thumbnail_uri": "icon/light_cone/21044.png"
+      "thumbnail_uri": "icon/light_cone/21044.png",
+      "attributes": {}
     },
     {
       "id": "21045",
@@ -1426,7 +1495,8 @@
         "th-TH": "After the Charmony Fall",
         "vi-VN": "Sau Sự Im Lặng Hài Hòa"
       },
-      "thumbnail_uri": "icon/light_cone/21045.png"
+      "thumbnail_uri": "icon/light_cone/21045.png",
+      "attributes": {}
     },
     {
       "id": "21046",
@@ -1446,7 +1516,8 @@
         "th-TH": "Poised to Bloom",
         "vi-VN": "Tuổi Hoa Chờ Nở Rộ"
       },
-      "thumbnail_uri": "icon/light_cone/21046.png"
+      "thumbnail_uri": "icon/light_cone/21046.png",
+      "attributes": {}
     },
     {
       "id": "21047",
@@ -1466,7 +1537,8 @@
         "th-TH": "Shadowed by Night",
         "vi-VN": "Bóng Tối Đồng Hành"
       },
-      "thumbnail_uri": "icon/light_cone/21047.png"
+      "thumbnail_uri": "icon/light_cone/21047.png",
+      "attributes": {}
     },
     {
       "id": "21048",
@@ -1486,7 +1558,8 @@
         "th-TH": "Dream's Montage",
         "vi-VN": "Dựng Phim Trong Mơ"
       },
-      "thumbnail_uri": "icon/light_cone/21048.png"
+      "thumbnail_uri": "icon/light_cone/21048.png",
+      "attributes": {}
     },
     {
       "id": "21050",
@@ -1506,7 +1579,8 @@
         "th-TH": "Victory In a Blink",
         "vi-VN": "Chiến Thắng Trong Chớp Mắt"
       },
-      "thumbnail_uri": "icon/light_cone/21050.png"
+      "thumbnail_uri": "icon/light_cone/21050.png",
+      "attributes": {}
     },
     {
       "id": "21051",
@@ -1526,7 +1600,8 @@
         "th-TH": "Geniuses' Greetings",
         "vi-VN": "Lời Chào Hỏi Của Thiên Tài"
       },
-      "thumbnail_uri": "icon/light_cone/21051.png"
+      "thumbnail_uri": "icon/light_cone/21051.png",
+      "attributes": {}
     },
     {
       "id": "21052",
@@ -1546,7 +1621,8 @@
         "th-TH": "Sweat Now, Cry Less",
         "vi-VN": "Đổ Mồ Hôi Nhiều, Rơi Nước Mắt Ít"
       },
-      "thumbnail_uri": "icon/light_cone/21052.png"
+      "thumbnail_uri": "icon/light_cone/21052.png",
+      "attributes": {}
     },
     {
       "id": "21053",
@@ -1566,7 +1642,8 @@
         "th-TH": "Journey, Forever Peaceful",
         "vi-VN": "Mong Hành Trình Mãi Mãi Bình An"
       },
-      "thumbnail_uri": "icon/light_cone/21053.png"
+      "thumbnail_uri": "icon/light_cone/21053.png",
+      "attributes": {}
     },
     {
       "id": "21054",
@@ -1586,7 +1663,8 @@
         "th-TH": "The Story's Next Page",
         "vi-VN": "Trang Tiếp Theo Của Câu Chuyện"
       },
-      "thumbnail_uri": "icon/light_cone/21054.png"
+      "thumbnail_uri": "icon/light_cone/21054.png",
+      "attributes": {}
     },
     {
       "id": "21055",
@@ -1606,7 +1684,8 @@
         "th-TH": "Unto Tomorrow's Morrow",
         "vi-VN": "Cho Đến Ngày Mai Của Ngày Mai"
       },
-      "thumbnail_uri": "icon/light_cone/21055.png"
+      "thumbnail_uri": "icon/light_cone/21055.png",
+      "attributes": {}
     },
     {
       "id": "21056",
@@ -1626,7 +1705,8 @@
         "th-TH": "In Pursuit of the Wind",
         "vi-VN": "Khi Đuổi Theo Gió"
       },
-      "thumbnail_uri": "icon/light_cone/21056.png"
+      "thumbnail_uri": "icon/light_cone/21056.png",
+      "attributes": {}
     },
     {
       "id": "21057",
@@ -1646,7 +1726,8 @@
         "th-TH": "The Flower Remembers",
         "vi-VN": "Hoa Sẽ Không Quên"
       },
-      "thumbnail_uri": "icon/light_cone/21057.png"
+      "thumbnail_uri": "icon/light_cone/21057.png",
+      "attributes": {}
     },
     {
       "id": "21058",
@@ -1666,7 +1747,8 @@
         "th-TH": "A Trail of Bygone Blood",
         "vi-VN": "Vệt Máu Ngày Cũ"
       },
-      "thumbnail_uri": "icon/light_cone/21058.png"
+      "thumbnail_uri": "icon/light_cone/21058.png",
+      "attributes": {}
     },
     {
       "id": "21060",
@@ -1686,7 +1768,8 @@
         "th-TH": "A Dream Scented in Wheat",
         "vi-VN": "Giấc Mơ Vấn Vương Hương Lúa"
       },
-      "thumbnail_uri": "icon/light_cone/21060.png"
+      "thumbnail_uri": "icon/light_cone/21060.png",
+      "attributes": {}
     },
     {
       "id": "21061",
@@ -1706,7 +1789,8 @@
         "th-TH": "Holiday Thermae Escapade",
         "vi-VN": "Kỳ Nghỉ Phiêu Lưu Nhà Tắm Hơi"
       },
-      "thumbnail_uri": "icon/light_cone/21061.png"
+      "thumbnail_uri": "icon/light_cone/21061.png",
+      "attributes": {}
     },
     {
       "id": "21062",
@@ -1726,7 +1810,8 @@
         "th-TH": "See You at the End",
         "vi-VN": "Gặp Lại Ở Điểm Cuối Cùng"
       },
-      "thumbnail_uri": "icon/light_cone/21062.png"
+      "thumbnail_uri": "icon/light_cone/21062.png",
+      "attributes": {}
     },
     {
       "id": "21064",
@@ -1746,7 +1831,8 @@
         "th-TH": "Mushy Shroomy's Adventures",
         "vi-VN": "Cuộc Phiêu Lưu Của Nấm Núng Nính"
       },
-      "thumbnail_uri": "icon/light_cone/21064.png"
+      "thumbnail_uri": "icon/light_cone/21064.png",
+      "attributes": {}
     },
     {
       "id": "21065",
@@ -1766,7 +1852,8 @@
         "th-TH": "Today's Good Luck",
         "vi-VN": "Hôm Nay May Mắn Đấy"
       },
-      "thumbnail_uri": "icon/light_cone/21065.png"
+      "thumbnail_uri": "icon/light_cone/21065.png",
+      "attributes": {}
     },
     {
       "id": "21066",
@@ -1786,7 +1873,8 @@
         "th-TH": "A Little Getaway",
         "vi-VN": "Kỳ Nghỉ Ngắn Ngủi"
       },
-      "thumbnail_uri": "icon/light_cone/21066.png"
+      "thumbnail_uri": "icon/light_cone/21066.png",
+      "attributes": {}
     },
     {
       "id": "22000",
@@ -1806,7 +1894,8 @@
         "th-TH": "Before the Tutorial Mission Starts",
         "vi-VN": "Trước Khi Bắt Đầu Nhiệm Vụ Tân Thủ"
       },
-      "thumbnail_uri": "icon/light_cone/22000.png"
+      "thumbnail_uri": "icon/light_cone/22000.png",
+      "attributes": {}
     },
     {
       "id": "22001",
@@ -1826,7 +1915,8 @@
         "th-TH": "Hey, Over Here",
         "vi-VN": "Hi, Tôi Ở Đây"
       },
-      "thumbnail_uri": "icon/light_cone/22001.png"
+      "thumbnail_uri": "icon/light_cone/22001.png",
+      "attributes": {}
     },
     {
       "id": "22002",
@@ -1846,7 +1936,8 @@
         "th-TH": "For Tomorrow's Journey",
         "vi-VN": "Vì Hành Trình Ngày Mai"
       },
-      "thumbnail_uri": "icon/light_cone/22002.png"
+      "thumbnail_uri": "icon/light_cone/22002.png",
+      "attributes": {}
     },
     {
       "id": "22003",
@@ -1866,7 +1957,8 @@
         "th-TH": "Ninja Record: Sound Hunt",
         "vi-VN": "Nhẫn Sự Lục-Săn Bắn Âm Luật"
       },
-      "thumbnail_uri": "icon/light_cone/22003.png"
+      "thumbnail_uri": "icon/light_cone/22003.png",
+      "attributes": {}
     },
     {
       "id": "22004",
@@ -1886,7 +1978,8 @@
         "th-TH": "The Great Cosmic Enterprise",
         "vi-VN": "Kinh Doanh Tầm Cỡ Vũ Trụ"
       },
-      "thumbnail_uri": "icon/light_cone/22004.png"
+      "thumbnail_uri": "icon/light_cone/22004.png",
+      "attributes": {}
     },
     {
       "id": "22005",
@@ -1906,7 +1999,8 @@
         "th-TH": "The Forever Victual",
         "vi-VN": "Món Ăn Vĩnh Hằng"
       },
-      "thumbnail_uri": "icon/light_cone/22005.png"
+      "thumbnail_uri": "icon/light_cone/22005.png",
+      "attributes": {}
     },
     {
       "id": "22006",
@@ -1926,7 +2020,8 @@
         "th-TH": "Fly Into a Pink Tomorrow",
         "vi-VN": "Bay Đến Ngày Mai Màu Hồng"
       },
-      "thumbnail_uri": "icon/light_cone/22006.png"
+      "thumbnail_uri": "icon/light_cone/22006.png",
+      "attributes": {}
     },
     {
       "id": "22007",
@@ -1946,7 +2041,8 @@
         "th-TH": "Tomorrow, Together",
         "vi-VN": "Tương Lai, Có Chúng Ta Cùng Nhau"
       },
-      "thumbnail_uri": "icon/light_cone/22007.png"
+      "thumbnail_uri": "icon/light_cone/22007.png",
+      "attributes": {}
     },
     {
       "id": "22008",
@@ -1966,7 +2062,8 @@
         "th-TH": "Race to the Horizon",
         "vi-VN": "Hướng Tới Tận Cùng Đường Chân Trời"
       },
-      "thumbnail_uri": "icon/light_cone/22008.png"
+      "thumbnail_uri": "icon/light_cone/22008.png",
+      "attributes": {}
     },
     {
       "id": "22009",
@@ -1986,7 +2083,8 @@
         "th-TH": "See You at the World's End!",
         "vi-VN": "Hẹn Gặp Lại Tại Tận Thế Nhé!"
       },
-      "thumbnail_uri": "icon/light_cone/22009.png"
+      "thumbnail_uri": "icon/light_cone/22009.png",
+      "attributes": {}
     },
     {
       "id": "23000",
@@ -2006,7 +2104,8 @@
         "th-TH": "Night on the Milky Way",
         "vi-VN": "Chuyến Tàu Đêm Trên Dải Ngân Hà"
       },
-      "thumbnail_uri": "icon/light_cone/23000.png"
+      "thumbnail_uri": "icon/light_cone/23000.png",
+      "attributes": {}
     },
     {
       "id": "23001",
@@ -2026,7 +2125,8 @@
         "th-TH": "In the Night",
         "vi-VN": "Trong Đêm Tối"
       },
-      "thumbnail_uri": "icon/light_cone/23001.png"
+      "thumbnail_uri": "icon/light_cone/23001.png",
+      "attributes": {}
     },
     {
       "id": "23002",
@@ -2046,7 +2146,8 @@
         "th-TH": "Something Irreplaceable",
         "vi-VN": "Vật Không Thể Thay Thế"
       },
-      "thumbnail_uri": "icon/light_cone/23002.png"
+      "thumbnail_uri": "icon/light_cone/23002.png",
+      "attributes": {}
     },
     {
       "id": "23003",
@@ -2066,7 +2167,8 @@
         "th-TH": "But the Battle Isn't Over",
         "vi-VN": "Cuộc Chiến Chưa Nguôi"
       },
-      "thumbnail_uri": "icon/light_cone/23003.png"
+      "thumbnail_uri": "icon/light_cone/23003.png",
+      "attributes": {}
     },
     {
       "id": "23004",
@@ -2086,7 +2188,8 @@
         "th-TH": "In the Name of the World",
         "vi-VN": "Nhân Danh Thế Giới"
       },
-      "thumbnail_uri": "icon/light_cone/23004.png"
+      "thumbnail_uri": "icon/light_cone/23004.png",
+      "attributes": {}
     },
     {
       "id": "23005",
@@ -2106,7 +2209,8 @@
         "th-TH": "Moment of Victory",
         "vi-VN": "Giây Phút Thắng Lợi"
       },
-      "thumbnail_uri": "icon/light_cone/23005.png"
+      "thumbnail_uri": "icon/light_cone/23005.png",
+      "attributes": {}
     },
     {
       "id": "23006",
@@ -2126,7 +2230,8 @@
         "th-TH": "Patience Is All You Need",
         "vi-VN": "Chỉ Cần Chờ Đợi"
       },
-      "thumbnail_uri": "icon/light_cone/23006.png"
+      "thumbnail_uri": "icon/light_cone/23006.png",
+      "attributes": {}
     },
     {
       "id": "23007",
@@ -2146,7 +2251,8 @@
         "th-TH": "Incessant Rain",
         "vi-VN": "Cơn Mưa Tầm Tã"
       },
-      "thumbnail_uri": "icon/light_cone/23007.png"
+      "thumbnail_uri": "icon/light_cone/23007.png",
+      "attributes": {}
     },
     {
       "id": "23008",
@@ -2166,7 +2272,8 @@
         "th-TH": "Echoes of the Coffin",
         "vi-VN": "Tiếng Vọng Của Quan Tài"
       },
-      "thumbnail_uri": "icon/light_cone/23008.png"
+      "thumbnail_uri": "icon/light_cone/23008.png",
+      "attributes": {}
     },
     {
       "id": "23009",
@@ -2186,7 +2293,8 @@
         "th-TH": "The Unreachable Side",
         "vi-VN": "Bến Bờ Xa Diệu Vợi"
       },
-      "thumbnail_uri": "icon/light_cone/23009.png"
+      "thumbnail_uri": "icon/light_cone/23009.png",
+      "attributes": {}
     },
     {
       "id": "23010",
@@ -2206,7 +2314,8 @@
         "th-TH": "Before Dawn",
         "vi-VN": "Trước Buổi Bình Minh"
       },
-      "thumbnail_uri": "icon/light_cone/23010.png"
+      "thumbnail_uri": "icon/light_cone/23010.png",
+      "attributes": {}
     },
     {
       "id": "23011",
@@ -2226,7 +2335,8 @@
         "th-TH": "She Already Shut Her Eyes",
         "vi-VN": "Đôi Mắt Đã Nhắm Lại"
       },
-      "thumbnail_uri": "icon/light_cone/23011.png"
+      "thumbnail_uri": "icon/light_cone/23011.png",
+      "attributes": {}
     },
     {
       "id": "23012",
@@ -2246,7 +2356,8 @@
         "th-TH": "Sleep Like the Dead",
         "vi-VN": "Giấc Ngủ Say Mềm"
       },
-      "thumbnail_uri": "icon/light_cone/23012.png"
+      "thumbnail_uri": "icon/light_cone/23012.png",
+      "attributes": {}
     },
     {
       "id": "23013",
@@ -2266,7 +2377,8 @@
         "th-TH": "Time Waits for No One",
         "vi-VN": "Thời Gian Không Ngừng Lại"
       },
-      "thumbnail_uri": "icon/light_cone/23013.png"
+      "thumbnail_uri": "icon/light_cone/23013.png",
+      "attributes": {}
     },
     {
       "id": "23014",
@@ -2286,7 +2398,8 @@
         "th-TH": "I Shall Be My Own Sword",
         "vi-VN": "Thân Này Là Kiếm"
       },
-      "thumbnail_uri": "icon/light_cone/23014.png"
+      "thumbnail_uri": "icon/light_cone/23014.png",
+      "attributes": {}
     },
     {
       "id": "23015",
@@ -2306,7 +2419,8 @@
         "th-TH": "Brighter Than the Sun",
         "vi-VN": "Rực Rỡ Hơn Mặt Trời"
       },
-      "thumbnail_uri": "icon/light_cone/23015.png"
+      "thumbnail_uri": "icon/light_cone/23015.png",
+      "attributes": {}
     },
     {
       "id": "23016",
@@ -2326,7 +2440,8 @@
         "th-TH": "Worrisome, Blissful",
         "vi-VN": "Phiền Não, Hạnh Phúc"
       },
-      "thumbnail_uri": "icon/light_cone/23016.png"
+      "thumbnail_uri": "icon/light_cone/23016.png",
+      "attributes": {}
     },
     {
       "id": "23017",
@@ -2346,7 +2461,8 @@
         "th-TH": "Night of Fright",
         "vi-VN": "Đêm Kinh Hoàng"
       },
-      "thumbnail_uri": "icon/light_cone/23017.png"
+      "thumbnail_uri": "icon/light_cone/23017.png",
+      "attributes": {}
     },
     {
       "id": "23018",
@@ -2366,7 +2482,8 @@
         "th-TH": "An Instant Before A Gaze",
         "vi-VN": "Khoảnh Khắc Nơi Đáy Mắt"
       },
-      "thumbnail_uri": "icon/light_cone/23018.png"
+      "thumbnail_uri": "icon/light_cone/23018.png",
+      "attributes": {}
     },
     {
       "id": "23019",
@@ -2386,7 +2503,8 @@
         "th-TH": "Past Self in Mirror",
         "vi-VN": "Tôi Trong Gương Ngày Ấy"
       },
-      "thumbnail_uri": "icon/light_cone/23019.png"
+      "thumbnail_uri": "icon/light_cone/23019.png",
+      "attributes": {}
     },
     {
       "id": "23020",
@@ -2406,7 +2524,8 @@
         "th-TH": "Baptism of Pure Thought",
         "vi-VN": "Lễ Rửa Tội Thuần Khiết"
       },
-      "thumbnail_uri": "icon/light_cone/23020.png"
+      "thumbnail_uri": "icon/light_cone/23020.png",
+      "attributes": {}
     },
     {
       "id": "23021",
@@ -2426,7 +2545,8 @@
         "th-TH": "Earthly Escapade",
         "vi-VN": "Trò Đùa Trần Thế"
       },
-      "thumbnail_uri": "icon/light_cone/23021.png"
+      "thumbnail_uri": "icon/light_cone/23021.png",
+      "attributes": {}
     },
     {
       "id": "23022",
@@ -2446,7 +2566,8 @@
         "th-TH": "Reforged Remembrance",
         "vi-VN": "Hun Đúc Ký Ức Thời Gian"
       },
-      "thumbnail_uri": "icon/light_cone/23022.png"
+      "thumbnail_uri": "icon/light_cone/23022.png",
+      "attributes": {}
     },
     {
       "id": "23023",
@@ -2466,7 +2587,8 @@
         "th-TH": "Inherently Unjust Destiny",
         "vi-VN": "Vận Mệnh Chưa Từng Công Bằng"
       },
-      "thumbnail_uri": "icon/light_cone/23023.png"
+      "thumbnail_uri": "icon/light_cone/23023.png",
+      "attributes": {}
     },
     {
       "id": "23024",
@@ -2486,7 +2608,8 @@
         "th-TH": "Along the Passing Shore",
         "vi-VN": "Bước Theo Bến Bờ Thời Gian"
       },
-      "thumbnail_uri": "icon/light_cone/23024.png"
+      "thumbnail_uri": "icon/light_cone/23024.png",
+      "attributes": {}
     },
     {
       "id": "23025",
@@ -2506,7 +2629,8 @@
         "th-TH": "Whereabouts Should Dreams Rest",
         "vi-VN": "Giấc Mộng Sẽ Đi Về Đâu"
       },
-      "thumbnail_uri": "icon/light_cone/23025.png"
+      "thumbnail_uri": "icon/light_cone/23025.png",
+      "attributes": {}
     },
     {
       "id": "23026",
@@ -2526,7 +2650,8 @@
         "th-TH": "Flowing Nightglow",
         "vi-VN": "Sắc Đêm Rực Sáng"
       },
-      "thumbnail_uri": "icon/light_cone/23026.png"
+      "thumbnail_uri": "icon/light_cone/23026.png",
+      "attributes": {}
     },
     {
       "id": "23027",
@@ -2546,7 +2671,8 @@
         "th-TH": "Sailing Towards a Second Life",
         "vi-VN": "Hướng Đến Sinh Mệnh Thứ Hai"
       },
-      "thumbnail_uri": "icon/light_cone/23027.png"
+      "thumbnail_uri": "icon/light_cone/23027.png",
+      "attributes": {}
     },
     {
       "id": "23028",
@@ -2566,7 +2692,8 @@
         "th-TH": "Yet Hope Is Priceless",
         "vi-VN": "Hi Vọng Là Vô Giá"
       },
-      "thumbnail_uri": "icon/light_cone/23028.png"
+      "thumbnail_uri": "icon/light_cone/23028.png",
+      "attributes": {}
     },
     {
       "id": "23029",
@@ -2586,7 +2713,8 @@
         "th-TH": "Those Many Springs",
         "vi-VN": "Vô Số Mùa Xuân Ấy"
       },
-      "thumbnail_uri": "icon/light_cone/23029.png"
+      "thumbnail_uri": "icon/light_cone/23029.png",
+      "attributes": {}
     },
     {
       "id": "23030",
@@ -2606,7 +2734,8 @@
         "th-TH": "Dance at Sunset",
         "vi-VN": "Điệu Múa Dưới Hoàng Hôn"
       },
-      "thumbnail_uri": "icon/light_cone/23030.png"
+      "thumbnail_uri": "icon/light_cone/23030.png",
+      "attributes": {}
     },
     {
       "id": "23031",
@@ -2626,7 +2755,8 @@
         "th-TH": "I Venture Forth to Hunt",
         "vi-VN": "Ta Sẽ, Tuần Tra Săn Bắn"
       },
-      "thumbnail_uri": "icon/light_cone/23031.png"
+      "thumbnail_uri": "icon/light_cone/23031.png",
+      "attributes": {}
     },
     {
       "id": "23032",
@@ -2646,7 +2776,8 @@
         "th-TH": "Scent Alone Stays True",
         "vi-VN": "Mùi Hương Vẹn Nguyên"
       },
-      "thumbnail_uri": "icon/light_cone/23032.png"
+      "thumbnail_uri": "icon/light_cone/23032.png",
+      "attributes": {}
     },
     {
       "id": "23033",
@@ -2666,7 +2797,8 @@
         "th-TH": "Ninjutsu Inscription: Dazzling Evilbreaker",
         "vi-VN": "Bí Kíp Nhẫn Pháp-Dazzling Phá Ma"
       },
-      "thumbnail_uri": "icon/light_cone/23033.png"
+      "thumbnail_uri": "icon/light_cone/23033.png",
+      "attributes": {}
     },
     {
       "id": "23034",
@@ -2686,7 +2818,8 @@
         "th-TH": "A Grounded Ascent",
         "vi-VN": "Chuyến Bay Trở Về Mặt Đất"
       },
-      "thumbnail_uri": "icon/light_cone/23034.png"
+      "thumbnail_uri": "icon/light_cone/23034.png",
+      "attributes": {}
     },
     {
       "id": "23035",
@@ -2706,7 +2839,8 @@
         "th-TH": "Long Road Leads Home",
         "vi-VN": "Đường Dài Vẫn Có Lối Về"
       },
-      "thumbnail_uri": "icon/light_cone/23035.png"
+      "thumbnail_uri": "icon/light_cone/23035.png",
+      "attributes": {}
     },
     {
       "id": "23036",
@@ -2726,7 +2860,8 @@
         "th-TH": "Time Woven Into Gold",
         "vi-VN": "Dệt Thời Gian Thành Vàng"
       },
-      "thumbnail_uri": "icon/light_cone/23036.png"
+      "thumbnail_uri": "icon/light_cone/23036.png",
+      "attributes": {}
     },
     {
       "id": "23037",
@@ -2746,7 +2881,8 @@
         "th-TH": "Into the Unreachable Veil",
         "vi-VN": "Hướng Về Điều Không Thể Truy Hỏi"
       },
-      "thumbnail_uri": "icon/light_cone/23037.png"
+      "thumbnail_uri": "icon/light_cone/23037.png",
+      "attributes": {}
     },
     {
       "id": "23038",
@@ -2766,7 +2902,8 @@
         "th-TH": "If Time Were a Flower",
         "vi-VN": "Nếu Thời Gian Là Một Đóa Hoa"
       },
-      "thumbnail_uri": "icon/light_cone/23038.png"
+      "thumbnail_uri": "icon/light_cone/23038.png",
+      "attributes": {}
     },
     {
       "id": "23039",
@@ -2786,7 +2923,8 @@
         "th-TH": "Flame of Blood, Blaze My Path",
         "vi-VN": "Huyết Hỏa, Hãy Thiêu Đốt Con Đường Phía Trước"
       },
-      "thumbnail_uri": "icon/light_cone/23039.png"
+      "thumbnail_uri": "icon/light_cone/23039.png",
+      "attributes": {}
     },
     {
       "id": "23040",
@@ -2806,7 +2944,8 @@
         "th-TH": "Make Farewells More Beautiful",
         "vi-VN": "Để Lời Từ Biệt Đẹp Đẽ Hơn"
       },
-      "thumbnail_uri": "icon/light_cone/23040.png"
+      "thumbnail_uri": "icon/light_cone/23040.png",
+      "attributes": {}
     },
     {
       "id": "23041",
@@ -2826,7 +2965,8 @@
         "th-TH": "Life Should Be Cast to Flames",
         "vi-VN": "Sinh Mệnh Đáng Bị Thiêu Rụi"
       },
-      "thumbnail_uri": "icon/light_cone/23041.png"
+      "thumbnail_uri": "icon/light_cone/23041.png",
+      "attributes": {}
     },
     {
       "id": "23042",
@@ -2846,7 +2986,8 @@
         "th-TH": "Long May Rainbows Adorn the Sky",
         "vi-VN": "Mong Cầu Vồng Mãi Ở Trên Bầu Trời"
       },
-      "thumbnail_uri": "icon/light_cone/23042.png"
+      "thumbnail_uri": "icon/light_cone/23042.png",
+      "attributes": {}
     },
     {
       "id": "23043",
@@ -2866,7 +3007,8 @@
         "th-TH": "Lies Dance on the Breeze",
         "vi-VN": "Lời Nói Dối Bay Trong Gió"
       },
-      "thumbnail_uri": "icon/light_cone/23043.png"
+      "thumbnail_uri": "icon/light_cone/23043.png",
+      "attributes": {}
     },
     {
       "id": "23044",
@@ -2886,7 +3028,8 @@
         "th-TH": "Thus Burns the Dawn",
         "vi-VN": "Bình Minh Rực Cháy"
       },
-      "thumbnail_uri": "icon/light_cone/23044.png"
+      "thumbnail_uri": "icon/light_cone/23044.png",
+      "attributes": {}
     },
     {
       "id": "23045",
@@ -2906,7 +3049,8 @@
         "th-TH": "A Thankless Coronation",
         "vi-VN": "Lễ Đăng Quang Không Hồi Đáp"
       },
-      "thumbnail_uri": "icon/light_cone/23045.png"
+      "thumbnail_uri": "icon/light_cone/23045.png",
+      "attributes": {}
     },
     {
       "id": "23046",
@@ -2926,7 +3070,8 @@
         "th-TH": "The Hell Where Ideals Burn",
         "vi-VN": "Địa Ngục Thiêu Đốt Lý Tưởng"
       },
-      "thumbnail_uri": "icon/light_cone/23046.png"
+      "thumbnail_uri": "icon/light_cone/23046.png",
+      "attributes": {}
     },
     {
       "id": "23047",
@@ -2946,7 +3091,8 @@
         "th-TH": "Why Does the Ocean Sing",
         "vi-VN": "Vì Sao Biển Cả Ca Vang"
       },
-      "thumbnail_uri": "icon/light_cone/23047.png"
+      "thumbnail_uri": "icon/light_cone/23047.png",
+      "attributes": {}
     },
     {
       "id": "23048",
@@ -2966,7 +3112,8 @@
         "th-TH": "Epoch Etched in Golden Blood",
         "vi-VN": "Thời Đại Máu Vàng Khắc Ghi"
       },
-      "thumbnail_uri": "icon/light_cone/23048.png"
+      "thumbnail_uri": "icon/light_cone/23048.png",
+      "attributes": {}
     },
     {
       "id": "23049",
@@ -2986,7 +3133,8 @@
         "th-TH": "To Evernight's Stars",
         "vi-VN": "Gửi Ánh Sao Của Đêm Dài"
       },
-      "thumbnail_uri": "icon/light_cone/23049.png"
+      "thumbnail_uri": "icon/light_cone/23049.png",
+      "attributes": {}
     },
     {
       "id": "23050",
@@ -3006,7 +3154,8 @@
         "th-TH": "Never Forget Her Flame",
         "vi-VN": "Đừng Quên Ngọn Lửa Của Cô Ấy"
       },
-      "thumbnail_uri": "icon/light_cone/23050.png"
+      "thumbnail_uri": "icon/light_cone/23050.png",
+      "attributes": {}
     },
     {
       "id": "23051",
@@ -3026,7 +3175,8 @@
         "th-TH": "Though Worlds Apart",
         "vi-VN": "Dù Núi Sông Vạn Dặm"
       },
-      "thumbnail_uri": "icon/light_cone/23051.png"
+      "thumbnail_uri": "icon/light_cone/23051.png",
+      "attributes": {}
     },
     {
       "id": "23052",
@@ -3046,7 +3196,8 @@
         "th-TH": "This Love, Forever",
         "vi-VN": "Nguyện Yêu Như Lúc Này, Mãi Mãi"
       },
-      "thumbnail_uri": "icon/light_cone/23052.png"
+      "thumbnail_uri": "icon/light_cone/23052.png",
+      "attributes": {}
     },
     {
       "id": "23053",
@@ -3066,7 +3217,8 @@
         "th-TH": "Dazzled by a Flowery World",
         "vi-VN": "Thế Giới Hoa Lệ Choáng Ngợp"
       },
-      "thumbnail_uri": "icon/light_cone/23053.png"
+      "thumbnail_uri": "icon/light_cone/23053.png",
+      "attributes": {}
     },
     {
       "id": "23054",
@@ -3086,7 +3238,8 @@
         "th-TH": "When She Decided to See",
         "vi-VN": "Khi Cô Ấy Quyết Định Nhìn Thấy"
       },
-      "thumbnail_uri": "icon/light_cone/23054.png"
+      "thumbnail_uri": "icon/light_cone/23054.png",
+      "attributes": {}
     },
     {
       "id": "23055",
@@ -3106,7 +3259,8 @@
         "th-TH": "Colors for Tomorrow",
         "vi-VN": "Sắc Màu Dành Tặng Cho Ngày Mai"
       },
-      "thumbnail_uri": "icon/light_cone/23055.png"
+      "thumbnail_uri": "icon/light_cone/23055.png",
+      "attributes": {}
     },
     {
       "id": "23056",
@@ -3126,7 +3280,8 @@
         "th-TH": "The Finale of a Lie",
         "vi-VN": "Màn Kết Của Một Lời Nói Dối"
       },
-      "thumbnail_uri": "icon/light_cone/23056.png"
+      "thumbnail_uri": "icon/light_cone/23056.png",
+      "attributes": {}
     },
     {
       "id": "23057",
@@ -3146,7 +3301,8 @@
         "th-TH": "Welcome to the Cosmic City",
         "vi-VN": "Chào Mừng Đến Với Thành Phố Vũ Trụ"
       },
-      "thumbnail_uri": "icon/light_cone/23057.png"
+      "thumbnail_uri": "icon/light_cone/23057.png",
+      "attributes": {}
     },
     {
       "id": "23058",
@@ -3166,7 +3322,8 @@
         "th-TH": "Until the Flowers Bloom Again",
         "vi-VN": "Hẹn Gặp Mùa Hoa Tới"
       },
-      "thumbnail_uri": "icon/light_cone/23058.png"
+      "thumbnail_uri": "icon/light_cone/23058.png",
+      "attributes": {}
     },
     {
       "id": "23059",
@@ -3186,7 +3343,8 @@
         "th-TH": "Reforged in Hellfire",
         "vi-VN": "Hình Hài Tái Sinh Từ Hỏa Ngục"
       },
-      "thumbnail_uri": "icon/light_cone/23059.png"
+      "thumbnail_uri": "icon/light_cone/23059.png",
+      "attributes": {}
     },
     {
       "id": "23060",
@@ -3206,7 +3364,8 @@
         "th-TH": "A Star That Lights the Night",
         "vi-VN": "Khi Một Vì Sao Chiếu Sáng Trời Đêm"
       },
-      "thumbnail_uri": "icon/light_cone/23060.png"
+      "thumbnail_uri": "icon/light_cone/23060.png",
+      "attributes": {}
     },
     {
       "id": "23061",
@@ -3226,7 +3385,8 @@
         "th-TH": "Flickering Stars",
         "vi-VN": "Ngọn Lửa Nhỏ Thầm Lặng Tỏa Sáng"
       },
-      "thumbnail_uri": "icon/light_cone/23061.png"
+      "thumbnail_uri": "icon/light_cone/23061.png",
+      "attributes": {}
     },
     {
       "id": "23062",
@@ -3246,7 +3406,8 @@
         "th-TH": "I Am As You Behold",
         "vi-VN": "Ngươi Thấy Chính Là Ta"
       },
-      "thumbnail_uri": "icon/light_cone/23062.png"
+      "thumbnail_uri": "icon/light_cone/23062.png",
+      "attributes": {}
     },
     {
       "id": "23063",
@@ -3266,7 +3427,8 @@
         "th-TH": "Rise and Sing",
         "vi-VN": "Bạn Sẽ Đứng Dậy Cất Tiếng Hát"
       },
-      "thumbnail_uri": "icon/light_cone/23063.png"
+      "thumbnail_uri": "icon/light_cone/23063.png",
+      "attributes": {}
     },
     {
       "id": "23064",
@@ -3286,7 +3448,8 @@
         "th-TH": "Summer Rides the Surf",
         "vi-VN": "Ném Mùa Hè Vào Bọt Sóng"
       },
-      "thumbnail_uri": "icon/light_cone/23064.png"
+      "thumbnail_uri": "icon/light_cone/23064.png",
+      "attributes": {}
     },
     {
       "id": "23065",
@@ -3306,7 +3469,8 @@
         "th-TH": "Upon the First Echo of \"Aha\"",
         "vi-VN": "Khi Tiếng \"Aha\" Đầu Tiên Vang Lên"
       },
-      "thumbnail_uri": "icon/light_cone/23065.png"
+      "thumbnail_uri": "icon/light_cone/23065.png",
+      "attributes": {}
     },
     {
       "id": "23066",
@@ -3326,7 +3490,8 @@
         "th-TH": "No Shifts on Rainy Days",
         "vi-VN": "Vui Lòng Không Xếp Lịch Vào Ngày Mưa"
       },
-      "thumbnail_uri": "icon/light_cone/23066.png"
+      "thumbnail_uri": "icon/light_cone/23066.png",
+      "attributes": {}
     },
     {
       "id": "23067",
@@ -3346,7 +3511,8 @@
         "th-TH": "Shine Bright Like Her",
         "vi-VN": "Tỏa Sáng Như Cô Ấy"
       },
-      "thumbnail_uri": "icon/light_cone/23067.png"
+      "thumbnail_uri": "icon/light_cone/23067.png",
+      "attributes": {}
     },
     {
       "id": "24000",
@@ -3366,7 +3532,8 @@
         "th-TH": "On the Fall of an Aeon",
         "vi-VN": "Sự Sụp Đổ Của Aeon"
       },
-      "thumbnail_uri": "icon/light_cone/24000.png"
+      "thumbnail_uri": "icon/light_cone/24000.png",
+      "attributes": {}
     },
     {
       "id": "24001",
@@ -3386,7 +3553,8 @@
         "th-TH": "Cruising in the Stellar Sea",
         "vi-VN": "Du Hành Trên Biển Sao"
       },
-      "thumbnail_uri": "icon/light_cone/24001.png"
+      "thumbnail_uri": "icon/light_cone/24001.png",
+      "attributes": {}
     },
     {
       "id": "24002",
@@ -3406,7 +3574,8 @@
         "th-TH": "Texture of Memories",
         "vi-VN": "Chất Liệu Ký Ức"
       },
-      "thumbnail_uri": "icon/light_cone/24002.png"
+      "thumbnail_uri": "icon/light_cone/24002.png",
+      "attributes": {}
     },
     {
       "id": "24003",
@@ -3426,7 +3595,8 @@
         "th-TH": "Solitary Healing",
         "vi-VN": "Một Mình Chữa Trị"
       },
-      "thumbnail_uri": "icon/light_cone/24003.png"
+      "thumbnail_uri": "icon/light_cone/24003.png",
+      "attributes": {}
     },
     {
       "id": "24004",
@@ -3446,7 +3616,8 @@
         "th-TH": "Eternal Calculus",
         "vi-VN": "Ngoại Suy Vô Tận"
       },
-      "thumbnail_uri": "icon/light_cone/24004.png"
+      "thumbnail_uri": "icon/light_cone/24004.png",
+      "attributes": {}
     },
     {
       "id": "24005",
@@ -3466,7 +3637,8 @@
         "th-TH": "Memory's Curtain Never Falls",
         "vi-VN": "Ký Ức Không Bao Giờ Hạ Màn"
       },
-      "thumbnail_uri": "icon/light_cone/24005.png"
+      "thumbnail_uri": "icon/light_cone/24005.png",
+      "attributes": {}
     },
     {
       "id": "24006",
@@ -3486,7 +3658,8 @@
         "th-TH": "Elation Brimming With Blessings",
         "vi-VN": "Chúc Phúc Tràn Đầy Vui Vẻ"
       },
-      "thumbnail_uri": "icon/light_cone/24006.png"
+      "thumbnail_uri": "icon/light_cone/24006.png",
+      "attributes": {}
     }
   ]
 }
