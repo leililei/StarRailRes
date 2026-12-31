@@ -51,12 +51,12 @@ Game data source: [Dimbreath/StarRailData](https://github.com/Dimbreath/StarRail
 
 ## 发布索引
 
-根目录的 `_anime_archive.manifest.json` 是给 GitHub Pages 聚合站读取的元数据入口；`_anime_archive/<category>/_index.json` 是分片摘要，`<category>/<id>.json` 是逐条详情。当前发布两个分类：
+根目录的 `_anime_archive.manifest.json` 是给 GitHub Pages 聚合站读取的元数据入口；`_anime_archive/<category>/_index.json` 是分片摘要，`_anime_archive/<category>/<id>.json` 是逐条详情。当前发布两个分类：
 
 | 分类 | 分片摘要 | 逐条详情 | 条数 |
 | --- | --- | --- | --- |
-| 角色 | `_anime_archive/character/_index.json` | `character/<id>.json` | 101 |
-| 光锥 | `_anime_archive/light_cone/_index.json` | `light_cone/<id>.json` | 174 |
+| 角色 | `_anime_archive/character/_index.json` | `_anime_archive/character/<id>.json` | 101 |
+| 光锥 | `_anime_archive/light_cone/_index.json` | `_anime_archive/light_cone/<id>.json` | 174 |
 
 分片由仓库内已有的索引文件生成，不依赖仓库外的临时文件：
 
@@ -104,5 +104,5 @@ node _anime_archive.build.mjs --check
 ```
 
 第一条命令更新元数据、分片与逐条详情；`--check` 只校验文件是否最新，不写入，可用于 CI。
-`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，每个分片带有 `category`、`category_name_i18n`、`uri` 和 `count`。
+`_anime_archive.manifest.json` 声明 `locales`、`base_uri`，每个分片带有 `category`、`category_name_i18n` 和 `count`；分片与条目固定从 `_anime_archive/` 下按约定路径加载。
 根目录的 `.nojekyll` 让 GitHub Pages 原样发布这些静态文件。

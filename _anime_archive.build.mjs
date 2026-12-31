@@ -31,7 +31,7 @@ const INDEX_DIR = 'index_min';
 const SHARD_DIR = '_anime_archive';
 const MANIFEST_REL = '_anime_archive.manifest.json';
 const shardRel = (category) => `${SHARD_DIR}/${category}/_index.json`;
-const itemRel = (category, id) => `${category}/${id}.json`;
+const itemRel = (category, id) => `${SHARD_DIR}/${category}/${id}.json`;
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 // <language directory> -> BCP 47 locale tag. New directories are picked up
 // automatically; an unknown directory is used as its own key.
@@ -176,7 +176,7 @@ function listJsonFiles(relativeDir) {
   const dir = path.join(repoRoot, relativeDir);
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir, { withFileTypes: true })
-    .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+    .filter((entry) => entry.isFile() && entry.name.endsWith('.json') && entry.name !== '_index.json')
     .map((entry) => `${relativeDir}/${entry.name}`);
 }
 
@@ -205,7 +205,6 @@ try { oldManifest = oldManifestText ? JSON.parse(oldManifestText) : null; } catc
 const shardEntries = shards.map(({ def, shard }) => ({
   category: def.category,
   category_name_i18n: def.category_name_i18n,
-  uri: shardRel(def.category),
   count: shard.count,
 }));
 const manifestWithoutTime = {
@@ -219,7 +218,7 @@ const manifestWithoutTime = {
 const oldWithoutTime = oldManifest ? (({ updated_at, ...rest }) => rest)(oldManifest) : null;
 const staleItemFiles = [];
 for (const { def } of shards) {
-  for (const rel of listJsonFiles(def.category)) {
+  for (const rel of listJsonFiles(`${SHARD_DIR}/${def.category}`)) {
     if (!expectedItemFiles.has(rel)) staleItemFiles.push(rel);
   }
 }

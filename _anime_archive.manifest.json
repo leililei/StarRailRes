@@ -21,7 +21,7 @@
     "vi-VN"
   ],
   "base_uri": "./",
-  "updated_at": "2026-12-31T02:46:38.123Z",
+  "updated_at": "2026-12-31T03:07:58.248Z",
   "shards": [
     {
       "category": "character",
@@ -29,7 +29,6 @@
         "zh-CN": "角色",
         "en-US": "Character"
       },
-      "uri": "_anime_archive/character/_index.json",
       "count": 101
     },
     {
@@ -38,7 +37,6 @@
         "zh-CN": "光锥",
         "en-US": "Light Cone"
       },
-      "uri": "_anime_archive/light_cone/_index.json",
       "count": 174
     }
   ]
