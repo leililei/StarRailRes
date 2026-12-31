@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21043",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "兩個人的演唱會",
+    "zh-CN": "两个人的演唱会",
+    "de-DE": "Konzert für zwei",
+    "en-US": "Concert for Two",
+    "es-419": "Concierto para dos",
+    "fr-FR": "Concert pour deux",
+    "id-ID": "Concert for Two",
+    "ja-JP": "二人だけのコンサート",
+    "ko-KR": "두 사람의 콘서트",
+    "pt-BR": "Concerto para Dois",
+    "ru-RU": "Концерт для двоих",
+    "th-TH": "Concert for Two",
+    "vi-VN": "Buổi Hòa Nhạc Hai Người"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21043.png",
+    "thumbnail_uri": "icon/light_cone/21043.png"
+  }
+}

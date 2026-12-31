@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1306",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "花火",
+    "zh-CN": "花火",
+    "de-DE": "Sparkle",
+    "en-US": "Sparkle",
+    "es-419": "Sparkle",
+    "fr-FR": "Sparkle",
+    "id-ID": "Sparkle",
+    "ja-JP": "花火",
+    "ko-KR": "스파클",
+    "pt-BR": "Sparkle",
+    "ru-RU": "Искорка",
+    "th-TH": "Sparkle",
+    "vi-VN": "Sparkle"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1306.png",
+    "thumbnail_uri": "icon/character/1306.png"
+  }
+}

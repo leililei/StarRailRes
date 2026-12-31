@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21050",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "勝利只在朝夕間",
+    "zh-CN": "胜利只在朝夕间",
+    "de-DE": "Sieg im Handumdrehen",
+    "en-US": "Victory In a Blink",
+    "es-419": "Victoria disputada",
+    "fr-FR": "Victoire éclair",
+    "id-ID": "Victory In a Blink",
+    "ja-JP": "瞬刻の勝機",
+    "ko-KR": "찰나에 결정되는 승리",
+    "pt-BR": "Vitória em Um Piscar de Olhos",
+    "ru-RU": "Скорая победа",
+    "th-TH": "Victory In a Blink",
+    "vi-VN": "Chiến Thắng Trong Chớp Mắt"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21050.png",
+    "thumbnail_uri": "icon/light_cone/21050.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21001",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "晚安與睡顏",
+    "zh-CN": "晚安与睡颜",
+    "de-DE": "Gute Nacht, schlaf schön",
+    "en-US": "Good Night and Sleep Well",
+    "es-419": "Buenas noches, que duermas bien",
+    "fr-FR": "Bonne nuit et dors bien",
+    "id-ID": "Good Night and Sleep Well",
+    "ja-JP": "おやすみなさいと寝顔",
+    "ko-KR": "밤 인사와 잠든 얼굴",
+    "pt-BR": "Boa Noite e Durma Bem",
+    "ru-RU": "Спокойной ночи и мирного сна",
+    "th-TH": "Good Night and Sleep Well",
+    "vi-VN": "Chúc Ngủ Ngon"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21001.png",
+    "thumbnail_uri": "icon/light_cone/21001.png"
+  }
+}

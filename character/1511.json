@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1511",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "星神★阿哈",
+    "zh-CN": "星神★阿哈",
+    "de-DE": "Äonin ★ Aha",
+    "en-US": "Aeon ★ Aha",
+    "es-419": "Eón ★ Aha",
+    "fr-FR": "Aiôn ★ Aha",
+    "id-ID": "Aeon ★ Aha",
+    "ja-JP": "星神★アッハ",
+    "ko-KR": "에이언즈★아하",
+    "pt-BR": "Aeon ★ Aha",
+    "ru-RU": "Эон ★ Аха",
+    "th-TH": "เทพดารา ★ Aha",
+    "vi-VN": "Aeon ★ Aha"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1511.png",
+    "thumbnail_uri": "icon/character/1511.png"
+  }
+}

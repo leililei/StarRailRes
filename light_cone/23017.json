@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23017",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "驚魂夜",
+    "zh-CN": "惊魂夜",
+    "de-DE": "Nacht der Angst",
+    "en-US": "Night of Fright",
+    "es-419": "Noche terrorífica",
+    "fr-FR": "Nuit de l'épouvante",
+    "id-ID": "Night of Fright",
+    "ja-JP": "驚魂の夜",
+    "ko-KR": "섬뜩한 밤",
+    "pt-BR": "Noite Aterrorizante",
+    "ru-RU": "Ночь страха",
+    "th-TH": "Night of Fright",
+    "vi-VN": "Đêm Kinh Hoàng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23017.png",
+    "thumbnail_uri": "icon/light_cone/23017.png"
+  }
+}

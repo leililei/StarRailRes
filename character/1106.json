@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1106",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "佩拉",
+    "zh-CN": "佩拉",
+    "de-DE": "Pela",
+    "en-US": "Pela",
+    "es-419": "Pela",
+    "fr-FR": "Pela",
+    "id-ID": "Pela",
+    "ja-JP": "ペラ",
+    "ko-KR": "페라",
+    "pt-BR": "Pela",
+    "ru-RU": "Пела",
+    "th-TH": "Pela",
+    "vi-VN": "Pela"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1106.png",
+    "thumbnail_uri": "icon/character/1106.png"
+  }
+}

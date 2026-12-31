@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1112",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "托帕&帳帳",
+    "zh-CN": "托帕&账账",
+    "de-DE": "Topaz & Kontie",
+    "en-US": "Topaz & Numby",
+    "es-419": "Topaz y Conti",
+    "fr-FR": "Topaz et Compti",
+    "id-ID": "Topaz & Numby",
+    "ja-JP": "トパーズ&カブ",
+    "ko-KR": "토파즈&복순이",
+    "pt-BR": "Topaz e Dinheirinho",
+    "ru-RU": "Топаз и Счетовод",
+    "th-TH": "Topaz & Numby",
+    "vi-VN": "Topaz & Numby"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1112.png",
+    "thumbnail_uri": "icon/character/1112.png"
+  }
+}

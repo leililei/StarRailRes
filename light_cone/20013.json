@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20013",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "靈鑰",
+    "zh-CN": "灵钥",
+    "de-DE": "Generalschlüssel",
+    "en-US": "Passkey",
+    "es-419": "Llave maestra",
+    "fr-FR": "Clé du savoir",
+    "id-ID": "Passkey",
+    "ja-JP": "霊鍵",
+    "ko-KR": "영험한 열쇠",
+    "pt-BR": "Chave Mestra",
+    "ru-RU": "Ключ от всех дверей",
+    "th-TH": "Passkey",
+    "vi-VN": "Chìa Khóa Linh Hồn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20013.png",
+    "thumbnail_uri": "icon/light_cone/20013.png"
+  }
+}

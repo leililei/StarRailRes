@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1404",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "萬敵",
+    "zh-CN": "万敌",
+    "de-DE": "Mydei",
+    "en-US": "Mydei",
+    "es-419": "Midei",
+    "fr-FR": "Mydei",
+    "id-ID": "Mydei",
+    "ja-JP": "モーディス",
+    "ko-KR": "마이데이",
+    "pt-BR": "Mydei",
+    "ru-RU": "Мидей",
+    "th-TH": "Mydei",
+    "vi-VN": "Mydei"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1404.png",
+    "thumbnail_uri": "icon/character/1404.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1103",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "希露瓦",
+    "zh-CN": "希露瓦",
+    "de-DE": "Serval",
+    "en-US": "Serval",
+    "es-419": "Serval",
+    "fr-FR": "Serval",
+    "id-ID": "Serval",
+    "ja-JP": "セーバル",
+    "ko-KR": "서벌",
+    "pt-BR": "Serval",
+    "ru-RU": "Сервал",
+    "th-TH": "Serval",
+    "vi-VN": "Serval"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1103.png",
+    "thumbnail_uri": "icon/character/1103.png"
+  }
+}

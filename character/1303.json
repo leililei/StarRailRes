@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1303",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "阮•梅",
+    "zh-CN": "阮•梅",
+    "de-DE": "Ruan Mei",
+    "en-US": "Ruan Mei",
+    "es-419": "Ruan Mei",
+    "fr-FR": "Ruan Mei",
+    "id-ID": "Ruan Mei",
+    "ja-JP": "ルアン・メェイ",
+    "ko-KR": "완•매",
+    "pt-BR": "Ruan Mei",
+    "ru-RU": "Жуань Мэй",
+    "th-TH": "Ruan Mei",
+    "vi-VN": "Ruan Mei"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1303.png",
+    "thumbnail_uri": "icon/character/1303.png"
+  }
+}

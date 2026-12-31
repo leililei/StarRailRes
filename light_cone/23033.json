@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23033",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "忍法帖•繚亂破魔",
+    "zh-CN": "忍法帖•缭乱破魔",
+    "de-DE": "Ninja-Kodex: Blendender Schattenbrecher",
+    "en-US": "Ninjutsu Inscription: Dazzling Evilbreaker",
+    "es-419": "Pergamino ninja: Azote deslumbrante del mal",
+    "fr-FR": "Écritures ninjutsu : Justice éblouissante",
+    "id-ID": "Ninjutsu Inscription: Dazzling Evilbreaker",
+    "ja-JP": "忍法帖・繚乱破魔",
+    "ko-KR": "인법첩•요란 파마",
+    "pt-BR": "Inscrição do Ninjutsu: Destruição Deslumbrante do Mal",
+    "ru-RU": "Свиток ниндзя: Очищение хаосом",
+    "th-TH": "Ninjutsu Inscription: Dazzling Evilbreaker",
+    "vi-VN": "Bí Kíp Nhẫn Pháp-Dazzling Phá Ma"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23033.png",
+    "thumbnail_uri": "icon/light_cone/23033.png"
+  }
+}

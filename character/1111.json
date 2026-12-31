@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1111",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "盧卡",
+    "zh-CN": "卢卡",
+    "de-DE": "Luka",
+    "en-US": "Luka",
+    "es-419": "Luka",
+    "fr-FR": "Luka",
+    "id-ID": "Luka",
+    "ja-JP": "ルカ",
+    "ko-KR": "루카",
+    "pt-BR": "Luka",
+    "ru-RU": "Лука",
+    "th-TH": "Luka",
+    "vi-VN": "Luka"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1111.png",
+    "thumbnail_uri": "icon/character/1111.png"
+  }
+}

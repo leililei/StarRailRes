@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22005",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "永遠的迷境飯",
+    "zh-CN": "永远的迷境饭",
+    "de-DE": "Wirrgarten-Restaurant für immer",
+    "en-US": "The Forever Victual",
+    "es-419": "Viandas sin fin",
+    "fr-FR": "Un goût d'éternité",
+    "id-ID": "The Forever Victual",
+    "ja-JP": "永遠の迷境ごはん",
+    "ko-KR": "영원한 미궁의 식사",
+    "pt-BR": "O Víveres Eterno",
+    "ru-RU": "Вечный ресторан лабиринта",
+    "th-TH": "The Forever Victual",
+    "vi-VN": "Món Ăn Vĩnh Hằng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22005.png",
+    "thumbnail_uri": "icon/light_cone/22005.png"
+  }
+}

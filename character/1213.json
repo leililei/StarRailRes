@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1213",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "丹恆•飲月",
+    "zh-CN": "丹恒•饮月",
+    "de-DE": "Dan Heng – Imbibitor Lunae",
+    "en-US": "Dan Heng • Imbibitor Lunae",
+    "es-419": "Dan Heng - Imbibitor Lunae",
+    "fr-FR": "Dan Heng • Imbibitor Lunae",
+    "id-ID": "Dan Heng · Imbibitor Lunae",
+    "ja-JP": "丹恒・飲月",
+    "ko-KR": "단항•음월",
+    "pt-BR": "Dan Heng - Embebidor Lunae",
+    "ru-RU": "Дань Хэн: Пожиратель Луны",
+    "th-TH": "Dan Heng - จ้าวยลจันทรา",
+    "vi-VN": "Dan Heng - Ẩm Nguyệt"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1213.png",
+    "thumbnail_uri": "icon/character/1213.png"
+  }
+}

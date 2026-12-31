@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23021",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "遊戲塵寰",
+    "zh-CN": "游戏尘寰",
+    "de-DE": "Eskapade auf Erden",
+    "en-US": "Earthly Escapade",
+    "es-419": "Mundo de juegos",
+    "fr-FR": "Escapade terrestre",
+    "id-ID": "Earthly Escapade",
+    "ja-JP": "人生は遊び",
+    "ko-KR": "속세에서의 유희",
+    "pt-BR": "Fuga Terrena",
+    "ru-RU": "Мирские шалости",
+    "th-TH": "Earthly Escapade",
+    "vi-VN": "Trò Đùa Trần Thế"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23021.png",
+    "thumbnail_uri": "icon/light_cone/23021.png"
+  }
+}

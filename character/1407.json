@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1407",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "遐蝶",
+    "zh-CN": "遐蝶",
+    "de-DE": "Castorice",
+    "en-US": "Castorice",
+    "es-419": "Castorice",
+    "fr-FR": "Castorice",
+    "id-ID": "Castorice",
+    "ja-JP": "キャストリス",
+    "ko-KR": "카스토리스",
+    "pt-BR": "Castorice",
+    "ru-RU": "Кастория",
+    "th-TH": "Castorice",
+    "vi-VN": "Castorice"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1407.png",
+    "thumbnail_uri": "icon/character/1407.png"
+  }
+}

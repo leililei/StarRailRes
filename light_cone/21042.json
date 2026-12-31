@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21042",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "銘記於心的約定",
+    "zh-CN": "铭记于心的约定",
+    "de-DE": "Verewigtes Versprechen",
+    "en-US": "Indelible Promise",
+    "es-419": "Promesa grabada",
+    "fr-FR": "Promesse indélébile",
+    "id-ID": "Indelible Promise",
+    "ja-JP": "心に刻まれた約束",
+    "ko-KR": "마음에 새긴 약속",
+    "pt-BR": "Promessa Indelével",
+    "ru-RU": "Хранящееся в сердце обещание",
+    "th-TH": "Indelible Promise",
+    "vi-VN": "Ước Hẹn Khắc Ghi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21042.png",
+    "thumbnail_uri": "icon/light_cone/21042.png"
+  }
+}

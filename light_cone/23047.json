@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23047",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "海洋為何而歌",
+    "zh-CN": "海洋为何而歌",
+    "de-DE": "Warum singt der Ozean",
+    "en-US": "Why Does the Ocean Sing",
+    "es-419": "Por qué canta el océano",
+    "fr-FR": "Ce pourquoi chantent les océans",
+    "id-ID": "Why Does the Ocean Sing",
+    "ja-JP": "海の歌は何がため",
+    "ko-KR": "바다는 왜 노래하는가",
+    "pt-BR": "Por que o Oceano Canta?",
+    "ru-RU": "Почему поёт океан",
+    "th-TH": "Why Does the Ocean Sing",
+    "vi-VN": "Vì Sao Biển Cả Ca Vang"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23047.png",
+    "thumbnail_uri": "icon/light_cone/23047.png"
+  }
+}

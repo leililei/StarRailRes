@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1504",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "不死途",
+    "zh-CN": "不死途",
+    "de-DE": "Ashveil",
+    "en-US": "Ashveil",
+    "es-419": "Ashveil",
+    "fr-FR": "Ashveil",
+    "id-ID": "Ashveil",
+    "ja-JP": "不死途",
+    "ko-KR": "애쉬베일",
+    "pt-BR": "Ashveil",
+    "ru-RU": "Эшвейл",
+    "th-TH": "Ashveil",
+    "vi-VN": "Ashveil"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1504.png",
+    "thumbnail_uri": "icon/character/1504.png"
+  }
+}

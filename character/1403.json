@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1403",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "緹寶",
+    "zh-CN": "缇宝",
+    "de-DE": "Tribbie",
+    "en-US": "Tribbie",
+    "es-419": "Tribbie",
+    "fr-FR": "Tribbie",
+    "id-ID": "Tribbie",
+    "ja-JP": "トリビー",
+    "ko-KR": "트리비",
+    "pt-BR": "Tribbie",
+    "ru-RU": "Трибби",
+    "th-TH": "Tribbie",
+    "vi-VN": "Tribbie"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1403.png",
+    "thumbnail_uri": "icon/character/1403.png"
+  }
+}

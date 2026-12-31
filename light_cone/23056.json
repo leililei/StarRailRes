@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23056",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "一場謊言的終幕",
+    "zh-CN": "一场谎言的终幕",
+    "de-DE": "Das Finale einer Lüge",
+    "en-US": "The Finale of a Lie",
+    "es-419": "El final de una mentira",
+    "fr-FR": "Bas les masques",
+    "id-ID": "The Finale of a Lie",
+    "ja-JP": "或る嘘の終幕",
+    "ko-KR": "거짓말의 종막",
+    "pt-BR": "O Fim de uma Mentira",
+    "ru-RU": "Эпилог лжи",
+    "th-TH": "The Finale of a Lie",
+    "vi-VN": "Màn Kết Của Một Lời Nói Dối"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23056.png",
+    "thumbnail_uri": "icon/light_cone/23056.png"
+  }
+}

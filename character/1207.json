@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1207",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "馭空",
+    "zh-CN": "驭空",
+    "de-DE": "Yukong",
+    "en-US": "Yukong",
+    "es-419": "Yukong",
+    "fr-FR": "Yukong",
+    "id-ID": "Yukong",
+    "ja-JP": "御空",
+    "ko-KR": "어공",
+    "pt-BR": "Yukong",
+    "ru-RU": "Юйкун",
+    "th-TH": "Yukong",
+    "vi-VN": "Yukong"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1207.png",
+    "thumbnail_uri": "icon/character/1207.png"
+  }
+}

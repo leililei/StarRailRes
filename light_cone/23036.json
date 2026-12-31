@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23036",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "將光陰織成黃金",
+    "zh-CN": "将光阴织成黄金",
+    "de-DE": "In Gold gewebte Zeit",
+    "en-US": "Time Woven Into Gold",
+    "es-419": "Tiempo urdido en oro",
+    "fr-FR": "Doré est le fil du temps",
+    "id-ID": "Time Woven Into Gold",
+    "ja-JP": "光陰を織り黄金と成す",
+    "ko-KR": "시간을 황금으로 엮어",
+    "pt-BR": "Tempo Tecido em Ouro",
+    "ru-RU": "Вплетённое в золото время",
+    "th-TH": "Time Woven Into Gold",
+    "vi-VN": "Dệt Thời Gian Thành Vàng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23036.png",
+    "thumbnail_uri": "icon/light_cone/23036.png"
+  }
+}

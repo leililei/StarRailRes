@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21054",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "故事的下一頁",
+    "zh-CN": "故事的下一页",
+    "de-DE": "Die nächste Seite der Geschichte",
+    "en-US": "The Story's Next Page",
+    "es-419": "La siguiente página de la historia",
+    "fr-FR": "Le prochain chapitre",
+    "id-ID": "The Story's Next Page",
+    "ja-JP": "物語をめくって",
+    "ko-KR": "이야기의 다음 페이지",
+    "pt-BR": "A Próxima Página da História",
+    "ru-RU": "Следующая страница истории",
+    "th-TH": "The Story's Next Page",
+    "vi-VN": "Trang Tiếp Theo Của Câu Chuyện"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21054.png",
+    "thumbnail_uri": "icon/light_cone/21054.png"
+  }
+}

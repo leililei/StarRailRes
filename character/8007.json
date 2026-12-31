@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "8007",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "{NICKNAME}",
+    "zh-CN": "{NICKNAME}",
+    "de-DE": "{NICKNAME}",
+    "en-US": "{NICKNAME}",
+    "es-419": "{NICKNAME}",
+    "fr-FR": "{NICKNAME}",
+    "id-ID": "{NICKNAME}",
+    "ja-JP": "{NICKNAME}",
+    "ko-KR": "{NICKNAME}",
+    "pt-BR": "{NICKNAME}",
+    "ru-RU": "{NICKNAME}",
+    "th-TH": "{NICKNAME}",
+    "vi-VN": "{NICKNAME}"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/8007.png",
+    "thumbnail_uri": "icon/character/8007.png"
+  }
+}

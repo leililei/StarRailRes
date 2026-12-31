@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1206",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "素裳",
+    "zh-CN": "素裳",
+    "de-DE": "Sushang",
+    "en-US": "Sushang",
+    "es-419": "Sushang",
+    "fr-FR": "Sushang",
+    "id-ID": "Sushang",
+    "ja-JP": "素裳",
+    "ko-KR": "소상",
+    "pt-BR": "Sushang",
+    "ru-RU": "Сушан",
+    "th-TH": "Sushang",
+    "vi-VN": "Sushang"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1206.png",
+    "thumbnail_uri": "icon/character/1206.png"
+  }
+}

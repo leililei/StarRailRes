@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1015",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "Archer",
+    "zh-CN": "Archer",
+    "de-DE": "Archer",
+    "en-US": "Archer",
+    "es-419": "Archer",
+    "fr-FR": "Archer",
+    "id-ID": "Archer",
+    "ja-JP": "アーチャー",
+    "ko-KR": "아처",
+    "pt-BR": "Archer",
+    "ru-RU": "Арчер",
+    "th-TH": "Archer",
+    "vi-VN": "Archer"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1015.png",
+    "thumbnail_uri": "icon/character/1015.png"
+  }
+}

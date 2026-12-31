@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1509",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "吉爾伽美什",
+    "zh-CN": "吉尔伽美什",
+    "de-DE": "Gilgamesh",
+    "en-US": "Gilgamesh",
+    "es-419": "Gilgamesh",
+    "fr-FR": "Gilgamesh",
+    "id-ID": "Gilgamesh",
+    "ja-JP": "ギルガメッシュ",
+    "ko-KR": "길가메시",
+    "pt-BR": "Gilgamesh",
+    "ru-RU": "Гильгамеш",
+    "th-TH": "Gilgamesh",
+    "vi-VN": "Gilgamesh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1509.png",
+    "thumbnail_uri": "icon/character/1509.png"
+  }
+}

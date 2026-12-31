@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22002",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "為了明日的旅途",
+    "zh-CN": "为了明日的旅途",
+    "de-DE": "Für die Reise von morgen",
+    "en-US": "For Tomorrow's Journey",
+    "es-419": "Para el viaje de mañana",
+    "fr-FR": "Au nom du voyage de demain",
+    "id-ID": "For Tomorrow's Journey",
+    "ja-JP": "明日のための旅",
+    "ko-KR": "내일을 위한 여정",
+    "pt-BR": "Pela Jornada do Amanhã",
+    "ru-RU": "За завтрашнее путешествие",
+    "th-TH": "For Tomorrow's Journey",
+    "vi-VN": "Vì Hành Trình Ngày Mai"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22002.png",
+    "thumbnail_uri": "icon/light_cone/22002.png"
+  }
+}

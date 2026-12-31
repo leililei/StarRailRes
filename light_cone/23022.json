@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23022",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "重塑時光之憶",
+    "zh-CN": "重塑时光之忆",
+    "de-DE": "Restaurierte Erinnerung",
+    "en-US": "Reforged Remembrance",
+    "es-419": "Recuerdos reconstruidos",
+    "fr-FR": "Souvenirs refaçonnés",
+    "id-ID": "Reforged Remembrance",
+    "ja-JP": "時間の記憶を再構築して",
+    "ko-KR": "시간의 기억에 대한 재구성",
+    "pt-BR": "Recordação Reforjada",
+    "ru-RU": "Изменённые воспоминания",
+    "th-TH": "Reforged Remembrance",
+    "vi-VN": "Hun Đúc Ký Ức Thời Gian"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23022.png",
+    "thumbnail_uri": "icon/light_cone/23022.png"
+  }
+}

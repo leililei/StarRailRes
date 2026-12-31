@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1211",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "白露",
+    "zh-CN": "白露",
+    "de-DE": "Bailu",
+    "en-US": "Bailu",
+    "es-419": "Bailu",
+    "fr-FR": "Bailu",
+    "id-ID": "Bailu",
+    "ja-JP": "白露",
+    "ko-KR": "백로",
+    "pt-BR": "Bailu",
+    "ru-RU": "Байлу",
+    "th-TH": "Bailu",
+    "vi-VN": "Bailu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1211.png",
+    "thumbnail_uri": "icon/character/1211.png"
+  }
+}

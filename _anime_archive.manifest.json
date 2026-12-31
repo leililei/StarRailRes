@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "game_name_i18n": {
+    "zh-CN": "崩坏：星穹铁道",
+    "en-US": "Honkai: Star Rail"
+  },
+  "locales": [
+    "zh-TW",
+    "zh-CN",
+    "de-DE",
+    "en-US",
+    "es-419",
+    "fr-FR",
+    "id-ID",
+    "ja-JP",
+    "ko-KR",
+    "pt-BR",
+    "ru-RU",
+    "th-TH",
+    "vi-VN"
+  ],
+  "base_uri": "./",
+  "updated_at": "2026-12-31T02:46:38.123Z",
+  "shards": [
+    {
+      "category": "character",
+      "category_name_i18n": {
+        "zh-CN": "角色",
+        "en-US": "Character"
+      },
+      "uri": "_anime_archive/character/_index.json",
+      "count": 101
+    },
+    {
+      "category": "light_cone",
+      "category_name_i18n": {
+        "zh-CN": "光锥",
+        "en-US": "Light Cone"
+      },
+      "uri": "_anime_archive/light_cone/_index.json",
+      "count": 174
+    }
+  ]
+}

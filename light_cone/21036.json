@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21036",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "美夢小鎮大冒險",
+    "zh-CN": "美梦小镇大冒险",
+    "de-DE": "Abenteuer in Traumstadt",
+    "en-US": "Dreamville Adventure",
+    "es-419": "Aventuras en Villa Ensueño",
+    "fr-FR": "Aventure à Rêvopolis",
+    "id-ID": "Dreamville Adventure",
+    "ja-JP": "ドリームタウンの大冒険",
+    "ko-KR": "좋은꿈 마을 대모험",
+    "pt-BR": "Aventura de Sonhópolis",
+    "ru-RU": "Приключения Грёзавиля",
+    "th-TH": "Dreamville Adventure",
+    "vi-VN": "Chuyến Thám Hiểm Thị Trấn Mộng Đẹp"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21036.png",
+    "thumbnail_uri": "icon/light_cone/21036.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1208",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "符玄",
+    "zh-CN": "符玄",
+    "de-DE": "Fu Xuan",
+    "en-US": "Fu Xuan",
+    "es-419": "Fu Xuan",
+    "fr-FR": "Fu Xuan",
+    "id-ID": "Fu Xuan",
+    "ja-JP": "符玄",
+    "ko-KR": "부현",
+    "pt-BR": "Fu Xuan",
+    "ru-RU": "Фу Сюань",
+    "th-TH": "Fu Xuan",
+    "vi-VN": "Fu Xuan"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1208.png",
+    "thumbnail_uri": "icon/character/1208.png"
+  }
+}

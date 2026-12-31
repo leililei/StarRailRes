@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23062",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "所見即我",
+    "zh-CN": "所见即我",
+    "de-DE": "Ich bin, wie du mich siehst",
+    "en-US": "I Am As You Behold",
+    "es-419": "Soy lo que ves",
+    "fr-FR": "Je suis tel que tu me vois",
+    "id-ID": "I Am As You Behold",
+    "ja-JP": "在るがままの我",
+    "ko-KR": "보이는 것이 곧 나",
+    "pt-BR": "Eu Sou Como Tu Me Vês",
+    "ru-RU": "Я - всё, что пред взором",
+    "th-TH": "I Am As You Behold",
+    "vi-VN": "Ngươi Thấy Chính Là Ta"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23062.png",
+    "thumbnail_uri": "icon/light_cone/23062.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21024",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "春水初生",
+    "zh-CN": "春水初生",
+    "de-DE": "Flüsse plätschern im Frühling",
+    "en-US": "River Flows in Spring",
+    "es-419": "El río nace en primavera",
+    "fr-FR": "Une rivière au printemps",
+    "id-ID": "River Flows in Spring",
+    "ja-JP": "春水に初生する",
+    "ko-KR": "움트는 봄물",
+    "pt-BR": "O Rio Corre na Primavera",
+    "ru-RU": "Весенние потоки рек",
+    "th-TH": "River Flows in Spring",
+    "vi-VN": "Làn Nước Xuân Xuất Hiện"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21024.png",
+    "thumbnail_uri": "icon/light_cone/21024.png"
+  }
+}

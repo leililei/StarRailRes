@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1507",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "千冶•刃",
+    "zh-CN": "千冶•刃",
+    "de-DE": "Mortenax Blade",
+    "en-US": "Mortenax Blade",
+    "es-419": "Mortenax Blade",
+    "fr-FR": "Blade Mortenax",
+    "id-ID": "Mortenax Blade",
+    "ja-JP": "千冶・刃",
+    "ko-KR": "천야•블레이드",
+    "pt-BR": "Mortenax Blade",
+    "ru-RU": "Мортенакс Блэйд",
+    "th-TH": "ผู้ฝ่าบ่วงมฤตยู Blade",
+    "vi-VN": "Mortenax Blade"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1507.png",
+    "thumbnail_uri": "icon/character/1507.png"
+  }
+}

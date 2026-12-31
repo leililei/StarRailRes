@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23045",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "沒有回報的加冕",
+    "zh-CN": "没有回报的加冕",
+    "de-DE": "Eine Krönung ohne Dank",
+    "en-US": "A Thankless Coronation",
+    "es-419": "Coronación sin agradecimiento",
+    "fr-FR": "Un couronnement sans joie",
+    "id-ID": "A Thankless Coronation",
+    "ja-JP": "報われぬ戴冠",
+    "ko-KR": "보답 없는 왕관",
+    "pt-BR": "Uma Coroação Sem Gratidão",
+    "ru-RU": "Коронация без воздаяния",
+    "th-TH": "A Thankless Coronation",
+    "vi-VN": "Lễ Đăng Quang Không Hồi Đáp"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23045.png",
+    "thumbnail_uri": "icon/light_cone/23045.png"
+  }
+}

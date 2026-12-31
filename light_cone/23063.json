@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23063",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "你將起身歌唱",
+    "zh-CN": "你将起身歌唱",
+    "de-DE": "Steh auf und sing",
+    "en-US": "Rise and Sing",
+    "es-419": "Levántate y canta",
+    "fr-FR": "À vous !",
+    "id-ID": "Rise and Sing",
+    "ja-JP": "立ち上がり高らかな歌を",
+    "ko-KR": "그대는 나아가 노래하리니",
+    "pt-BR": "Levanta e Canta",
+    "ru-RU": "Встань и пой",
+    "th-TH": "Rise and Sing",
+    "vi-VN": "Bạn Sẽ Đứng Dậy Cất Tiếng Hát"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23063.png",
+    "thumbnail_uri": "icon/light_cone/23063.png"
+  }
+}

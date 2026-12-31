@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1008",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "阿蘭",
+    "zh-CN": "阿兰",
+    "de-DE": "Arlan",
+    "en-US": "Arlan",
+    "es-419": "Arlan",
+    "fr-FR": "Arlan",
+    "id-ID": "Arlan",
+    "ja-JP": "アーラン",
+    "ko-KR": "아를란",
+    "pt-BR": "Arlan",
+    "ru-RU": "Арлан",
+    "th-TH": "Arlan",
+    "vi-VN": "Arlan"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1008.png",
+    "thumbnail_uri": "icon/character/1008.png"
+  }
+}

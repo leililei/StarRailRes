@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23065",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "當第一聲「阿哈」響起",
+    "zh-CN": "当第一声「阿哈」响起",
+    "de-DE": "Beim ersten Echo von Aha",
+    "en-US": "Upon the First Echo of \"Aha\"",
+    "es-419": "Al primer eco de Aha",
+    "fr-FR": "Au premier écho d'Aha",
+    "id-ID": "Upon the First Echo of \"Aha\"",
+    "ja-JP": "はじめの「アッハ」が響く時",
+    "ko-KR": "「아하」가 처음 울리는 순간",
+    "pt-BR": "Sobre o Primeiro Eco de \"Aha\"",
+    "ru-RU": "Когда раздаётся первое «аха»",
+    "th-TH": "Upon the First Echo of \"Aha\"",
+    "vi-VN": "Khi Tiếng \"Aha\" Đầu Tiên Vang Lên"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23065.png",
+    "thumbnail_uri": "icon/light_cone/23065.png"
+  }
+}

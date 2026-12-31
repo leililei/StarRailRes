@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20011",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "淵環",
+    "zh-CN": "渊环",
+    "de-DE": "Schleife",
+    "en-US": "Loop",
+    "es-419": "Bucle",
+    "fr-FR": "Boucle",
+    "id-ID": "Loop",
+    "ja-JP": "淵環",
+    "ko-KR": "심연의 고리",
+    "pt-BR": "Loop",
+    "ru-RU": "Петля",
+    "th-TH": "Loop",
+    "vi-VN": "Xoáy Ốc"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20011.png",
+    "thumbnail_uri": "icon/light_cone/20011.png"
+  }
+}

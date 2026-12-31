@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23032",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "唯有香如故",
+    "zh-CN": "唯有香如故",
+    "de-DE": "Nur ein Duft bleibt zurück",
+    "en-US": "Scent Alone Stays True",
+    "es-419": "Solo la fragancia perdura",
+    "fr-FR": "Essence de l'encens",
+    "id-ID": "Scent Alone Stays True",
+    "ja-JP": "昔日の香りは今も猶",
+    "ko-KR": "오직 향만이 변함없이",
+    "pt-BR": "Só a Fragrância Permanece",
+    "ru-RU": "Останется лишь аромат",
+    "th-TH": "Scent Alone Stays True",
+    "vi-VN": "Mùi Hương Vẹn Nguyên"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23032.png",
+    "thumbnail_uri": "icon/light_cone/23032.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1508",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "遠坂凜",
+    "zh-CN": "远坂凛",
+    "de-DE": "Rin Tohsaka",
+    "en-US": "Rin Tohsaka",
+    "es-419": "Rin Tohsaka",
+    "fr-FR": "Rin Tohsaka",
+    "id-ID": "Rin Tohsaka",
+    "ja-JP": "遠坂凛",
+    "ko-KR": "토오사카 린",
+    "pt-BR": "Rin Tohsaka",
+    "ru-RU": "Рин Тосака",
+    "th-TH": "Rin Tohsaka",
+    "vi-VN": "Rin Tohsaka"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1508.png",
+    "thumbnail_uri": "icon/character/1508.png"
+  }
+}

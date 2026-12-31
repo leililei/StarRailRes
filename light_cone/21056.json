@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21056",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "追逐風的時候",
+    "zh-CN": "追逐风的时候",
+    "de-DE": "Bei der Jagd nach dem Wind",
+    "en-US": "In Pursuit of the Wind",
+    "es-419": "Al perseguir el viento",
+    "fr-FR": "Poursuite du vent",
+    "id-ID": "In Pursuit of the Wind",
+    "ja-JP": "風を追う時",
+    "ko-KR": "바람을 쫓을 때",
+    "pt-BR": "Em Busca do Vento",
+    "ru-RU": "Гоняясь за ветром",
+    "th-TH": "In Pursuit of the Wind",
+    "vi-VN": "Khi Đuổi Theo Gió"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21056.png",
+    "thumbnail_uri": "icon/light_cone/21056.png"
+  }
+}

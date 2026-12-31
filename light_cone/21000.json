@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21000",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "一場術後對話",
+    "zh-CN": "一场术后对话",
+    "de-DE": "Ein Gespräch nach der OP",
+    "en-US": "Post-Op Conversation",
+    "es-419": "Conversación en el postoperatorio",
+    "fr-FR": "Conversation post-opératoire",
+    "id-ID": "Post-Op Conversation",
+    "ja-JP": "手術後の会話",
+    "ko-KR": "수술 후의 대화",
+    "pt-BR": "Conversa Pós-Operatória",
+    "ru-RU": "Беседа после операции",
+    "th-TH": "Post-Op Conversation",
+    "vi-VN": "Buổi Trò Chuyện Hậu Phẫu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21000.png",
+    "thumbnail_uri": "icon/light_cone/21000.png"
+  }
+}

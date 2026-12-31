@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1005",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "卡芙卡",
+    "zh-CN": "卡芙卡",
+    "de-DE": "Kafka",
+    "en-US": "Kafka",
+    "es-419": "Kafka",
+    "fr-FR": "Kafka",
+    "id-ID": "Kafka",
+    "ja-JP": "カフカ",
+    "ko-KR": "카프카",
+    "pt-BR": "Kafka",
+    "ru-RU": "Кафка",
+    "th-TH": "Kafka",
+    "vi-VN": "Kafka"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1005.png",
+    "thumbnail_uri": "icon/character/1005.png"
+  }
+}

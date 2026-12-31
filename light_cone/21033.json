@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21033",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "無處可逃",
+    "zh-CN": "无处可逃",
+    "de-DE": "Nirgends zu fliehen",
+    "en-US": "Nowhere to Run",
+    "es-419": "Sin escapatoria",
+    "fr-FR": "Sans échappatoire",
+    "id-ID": "Nowhere to Run",
+    "ja-JP": "逃げ場なし",
+    "ko-KR": "도망칠 곳은 없다",
+    "pt-BR": "Sem Escapatória",
+    "ru-RU": "Бежать некуда",
+    "th-TH": "Nowhere to Run",
+    "vi-VN": "Không Nơi Ẩn Náu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21033.png",
+    "thumbnail_uri": "icon/light_cone/21033.png"
+  }
+}

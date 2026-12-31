@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23013",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "時節不居",
+    "zh-CN": "时节不居",
+    "de-DE": "Die Zeit wartet auf niemanden",
+    "en-US": "Time Waits for No One",
+    "es-419": "El tiempo no espera",
+    "fr-FR": "Le temps n'attend pas",
+    "id-ID": "Time Waits for No One",
+    "ja-JP": "時節は居らず",
+    "ko-KR": "세월은 흐를 뿐",
+    "pt-BR": "O Tempo Não Espera por Ninguém",
+    "ru-RU": "Время никого не ждёт",
+    "th-TH": "Time Waits for No One",
+    "vi-VN": "Thời Gian Không Ngừng Lại"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23013.png",
+    "thumbnail_uri": "icon/light_cone/23013.png"
+  }
+}

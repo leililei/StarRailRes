@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21010",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "論劍",
+    "zh-CN": "论剑",
+    "de-DE": "Schwertkampf",
+    "en-US": "Swordplay",
+    "es-419": "Juego de espadas",
+    "fr-FR": "Jeu d'épée",
+    "id-ID": "Swordplay",
+    "ja-JP": "論剣",
+    "ko-KR": "논검",
+    "pt-BR": "Jogo de Espadas",
+    "ru-RU": "Фехтование",
+    "th-TH": "Swordplay",
+    "vi-VN": "Luận Kiếm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21010.png",
+    "thumbnail_uri": "icon/light_cone/21010.png"
+  }
+}

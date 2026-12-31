@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1101",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "布洛妮婭",
+    "zh-CN": "布洛妮娅",
+    "de-DE": "Bronya",
+    "en-US": "Bronya",
+    "es-419": "Bronya",
+    "fr-FR": "Bronya",
+    "id-ID": "Bronya",
+    "ja-JP": "ブローニャ",
+    "ko-KR": "브로냐",
+    "pt-BR": "Bronya",
+    "ru-RU": "Броня",
+    "th-TH": "Bronya",
+    "vi-VN": "Bronya"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1101.png",
+    "thumbnail_uri": "icon/character/1101.png"
+  }
+}

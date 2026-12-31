@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23020",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "純粹思維的洗禮",
+    "zh-CN": "纯粹思维的洗礼",
+    "de-DE": "Taufe des reinen Denkens",
+    "en-US": "Baptism of Pure Thought",
+    "es-419": "El bautismo del pensamiento puro",
+    "fr-FR": "Baptême de pure réflexion",
+    "id-ID": "Baptism of Pure Thought",
+    "ja-JP": "純粋なる思惟の洗礼",
+    "ko-KR": "순수 사유의 세례",
+    "pt-BR": "O Batismo de Pensamento Puro",
+    "ru-RU": "Крещение чистой мысли",
+    "th-TH": "Baptism of Pure Thought",
+    "vi-VN": "Lễ Rửa Tội Thuần Khiết"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23020.png",
+    "thumbnail_uri": "icon/light_cone/23020.png"
+  }
+}

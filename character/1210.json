@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1210",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "桂乃芬",
+    "zh-CN": "桂乃芬",
+    "de-DE": "Guinaifen",
+    "en-US": "Guinaifen",
+    "es-419": "Guinaifen",
+    "fr-FR": "Guinaifen",
+    "id-ID": "Guinaifen",
+    "ja-JP": "桂乃芬",
+    "ko-KR": "계네빈",
+    "pt-BR": "Guinaifen",
+    "ru-RU": "Гуйнайфэнь",
+    "th-TH": "Guinaifen",
+    "vi-VN": "Guinaifen"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1210.png",
+    "thumbnail_uri": "icon/character/1210.png"
+  }
+}

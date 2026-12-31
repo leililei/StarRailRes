@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23034",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "回到大地的飛行",
+    "zh-CN": "回到大地的飞行",
+    "de-DE": "Flug zurück zur Erde",
+    "en-US": "A Grounded Ascent",
+    "es-419": "De vuelta a la tierra",
+    "fr-FR": "Ascension terrestre",
+    "id-ID": "A Grounded Ascent",
+    "ja-JP": "大地より天を目指して",
+    "ko-KR": "대지로 돌아온 비행",
+    "pt-BR": "Uma Ascensão Aterrada",
+    "ru-RU": "Приземлённый полёт",
+    "th-TH": "A Grounded Ascent",
+    "vi-VN": "Chuyến Bay Trở Về Mặt Đất"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23034.png",
+    "thumbnail_uri": "icon/light_cone/23034.png"
+  }
+}

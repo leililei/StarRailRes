@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21041",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "好戲開演",
+    "zh-CN": "好戏开演",
+    "de-DE": "Vorhang auf",
+    "en-US": "It's Showtime",
+    "es-419": "Arriba el telón",
+    "fr-FR": "Que le spectacle commence",
+    "id-ID": "It's Showtime",
+    "ja-JP": "ショーの始まり",
+    "ko-KR": "쇼타임",
+    "pt-BR": "É Hora do Show",
+    "ru-RU": "Шоу начинается",
+    "th-TH": "It's Showtime",
+    "vi-VN": "Vai Diễn Bắt Đầu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21041.png",
+    "thumbnail_uri": "icon/light_cone/21041.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1310",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "流螢",
+    "zh-CN": "流萤",
+    "de-DE": "Glühwürmchen",
+    "en-US": "Firefly",
+    "es-419": "Luciérnaga",
+    "fr-FR": "Luciole",
+    "id-ID": "Firefly",
+    "ja-JP": "ホタル",
+    "ko-KR": "반디",
+    "pt-BR": "Vaga-lume",
+    "ru-RU": "Светлячок",
+    "th-TH": "Firefly",
+    "vi-VN": "Firefly"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1310.png",
+    "thumbnail_uri": "icon/character/1310.png"
+  }
+}

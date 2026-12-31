@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1004",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "瓦爾特",
+    "zh-CN": "瓦尔特",
+    "de-DE": "Welt",
+    "en-US": "Welt",
+    "es-419": "Welt",
+    "fr-FR": "Welt",
+    "id-ID": "Welt",
+    "ja-JP": "ヴェルト",
+    "ko-KR": "웰트",
+    "pt-BR": "Welt",
+    "ru-RU": "Вельт",
+    "th-TH": "Welt",
+    "vi-VN": "Welt"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1004.png",
+    "thumbnail_uri": "icon/character/1004.png"
+  }
+}

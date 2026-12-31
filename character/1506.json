@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1506",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "銀狼LV.999",
+    "zh-CN": "银狼LV.999",
+    "de-DE": "Silberwolf St. 999",
+    "en-US": "Silver Wolf LV.999",
+    "es-419": "Silver Wolf Niv. 999",
+    "fr-FR": "Louve d'argent Niv. 999",
+    "id-ID": "Silver Wolf LV.999",
+    "ja-JP": "銀狼LV.999",
+    "ko-KR": "은랑 LV.999",
+    "pt-BR": "Loba Prateada Nv. 999",
+    "ru-RU": "Серебряный Волк ур. 999",
+    "th-TH": "Silver Wolf LV.999",
+    "vi-VN": "Sói Bạc LV.999"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1506.png",
+    "thumbnail_uri": "icon/character/1506.png"
+  }
+}

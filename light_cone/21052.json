@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21052",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "多流汗，少流淚",
+    "zh-CN": "多流汗，少流泪",
+    "de-DE": "Mehr Schwitzen, weniger Weinen",
+    "en-US": "Sweat Now, Cry Less",
+    "es-419": "Más sudor y menos lágrimas",
+    "fr-FR": "Transpire, tu pleureras moins",
+    "id-ID": "Sweat Now, Cry Less",
+    "ja-JP": "流すなら涙より汗",
+    "ko-KR": "땀은 많이, 눈물은 적게",
+    "pt-BR": "Suar Para Não Chorar",
+    "ru-RU": "Больше пота, меньше слёз",
+    "th-TH": "Sweat Now, Cry Less",
+    "vi-VN": "Đổ Mồ Hôi Nhiều, Rơi Nước Mắt Ít"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21052.png",
+    "thumbnail_uri": "icon/light_cone/21052.png"
+  }
+}

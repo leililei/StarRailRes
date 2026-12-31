@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23006",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "只需等待",
+    "zh-CN": "只需等待",
+    "de-DE": "Nur Geduld",
+    "en-US": "Patience Is All You Need",
+    "es-419": "Solo hay que esperar",
+    "fr-FR": "Juste de la patience",
+    "id-ID": "Patience Is All You Need",
+    "ja-JP": "待つのみ",
+    "ko-KR": "필요한 건 기다림뿐",
+    "pt-BR": "Você Só Precisa de Paciência",
+    "ru-RU": "Просто надо подождать",
+    "th-TH": "Patience Is All You Need",
+    "vi-VN": "Chỉ Cần Chờ Đợi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23006.png",
+    "thumbnail_uri": "icon/light_cone/23006.png"
+  }
+}

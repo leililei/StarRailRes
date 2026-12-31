@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21005",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "鼴鼠黨歡迎你",
+    "zh-CN": "鼹鼠党欢迎你",
+    "de-DE": "Die Maulwürfe heißen dich willkommen",
+    "en-US": "The Moles Welcome You",
+    "es-419": "Los Topos te dan la bienvenida",
+    "fr-FR": "Bienvenue chez les Taupes",
+    "id-ID": "The Moles Welcome You",
+    "ja-JP": "モグラ党へようこそ",
+    "ko-KR": "두더지파가 환영해",
+    "pt-BR": "As Toupeiras Te Dão Boas-vindas",
+    "ru-RU": "Кроты приветствуют тебя",
+    "th-TH": "The Moles Welcome You",
+    "vi-VN": "Băng Chuột Chũi Hoan Nghênh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21005.png",
+    "thumbnail_uri": "icon/light_cone/21005.png"
+  }
+}

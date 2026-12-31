@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1501",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "火花",
+    "zh-CN": "火花",
+    "de-DE": "Sparxie",
+    "en-US": "Sparxie",
+    "es-419": "Chispa",
+    "fr-FR": "Sparxie",
+    "id-ID": "Sparxie",
+    "ja-JP": "火花",
+    "ko-KR": "스파키",
+    "pt-BR": "Sparxie",
+    "ru-RU": "Искра",
+    "th-TH": "Sparxie",
+    "vi-VN": "Sparxie"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1501.png",
+    "thumbnail_uri": "icon/character/1501.png"
+  }
+}

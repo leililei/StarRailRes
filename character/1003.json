@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "姬子",
+    "zh-CN": "姬子",
+    "de-DE": "Himeko",
+    "en-US": "Himeko",
+    "es-419": "Himeko",
+    "fr-FR": "Himeko",
+    "id-ID": "Himeko",
+    "ja-JP": "姫子",
+    "ko-KR": "히메코",
+    "pt-BR": "Himeko",
+    "ru-RU": "Химеко",
+    "th-TH": "Himeko",
+    "vi-VN": "Himeko"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1003.png",
+    "thumbnail_uri": "icon/character/1003.png"
+  }
+}

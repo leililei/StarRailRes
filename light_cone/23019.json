@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23019",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "鏡中故我",
+    "zh-CN": "镜中故我",
+    "de-DE": "Das Ich im Spiegel",
+    "en-US": "Past Self in Mirror",
+    "es-419": "Mi pasado en el espejo",
+    "fr-FR": "Reflet du passé",
+    "id-ID": "Past Self in Mirror",
+    "ja-JP": "鏡の中の私",
+    "ko-KR": "거울 속 지난날의 나",
+    "pt-BR": "Meu Passado no Espelho",
+    "ru-RU": "Отражение прошлой меня",
+    "th-TH": "Past Self in Mirror",
+    "vi-VN": "Tôi Trong Gương Ngày Ấy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23019.png",
+    "thumbnail_uri": "icon/light_cone/23019.png"
+  }
+}

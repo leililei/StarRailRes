@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1314",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "翡翠",
+    "zh-CN": "翡翠",
+    "de-DE": "Jade",
+    "en-US": "Jade",
+    "es-419": "Jade",
+    "fr-FR": "Jade",
+    "id-ID": "Jade",
+    "ja-JP": "ジェイド",
+    "ko-KR": "제이드",
+    "pt-BR": "Jade",
+    "ru-RU": "Яшма",
+    "th-TH": "Jade",
+    "vi-VN": "Jade"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1314.png",
+    "thumbnail_uri": "icon/character/1314.png"
+  }
+}

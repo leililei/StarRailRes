@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1512",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "知更鳥•晴歌",
+    "zh-CN": "知更鸟•晴歌",
+    "de-DE": "Robin – Summeretto",
+    "en-US": "Robin • Summeretto",
+    "es-419": "Robin Estival",
+    "fr-FR": "Robin • Estivaria",
+    "id-ID": "Robin • Summeretto",
+    "ja-JP": "ロビン・夏空の歌",
+    "ko-KR": "로빈•서머레토",
+    "pt-BR": "Robin - Summeretto",
+    "ru-RU": "Зарянка: Яснопея",
+    "th-TH": "Robin - คีตะคิมหันต์",
+    "vi-VN": "Robin - Summeretto"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1512.png",
+    "thumbnail_uri": "icon/character/1512.png"
+  }
+}

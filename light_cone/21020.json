@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21020",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "天才們的休憩",
+    "zh-CN": "天才们的休憩",
+    "de-DE": "Die Rast der Genies",
+    "en-US": "Geniuses' Repose",
+    "es-419": "El reposo de los genios",
+    "fr-FR": "Repos des génies",
+    "id-ID": "Geniuses' Repose",
+    "ja-JP": "天才たちの休息",
+    "ko-KR": "천재들의 휴식",
+    "pt-BR": "Repouso dos Gênios",
+    "ru-RU": "Отдых гениев",
+    "th-TH": "Geniuses' Repose",
+    "vi-VN": "Sự Nghỉ Ngơi Của Thiên Tài"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21020.png",
+    "thumbnail_uri": "icon/light_cone/21020.png"
+  }
+}

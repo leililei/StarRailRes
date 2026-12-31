@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "24001",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "星海巡航",
+    "zh-CN": "星海巡航",
+    "de-DE": "Fahrt durch das Sternenmeer",
+    "en-US": "Cruising in the Stellar Sea",
+    "es-419": "Crucero estelar",
+    "fr-FR": "Exploration de la mer stellaire",
+    "id-ID": "Cruising in the Stellar Sea",
+    "ja-JP": "星海巡航",
+    "ko-KR": "별바다 순항",
+    "pt-BR": "Percorrendo o Mar Estelar",
+    "ru-RU": "Круиз по галактике",
+    "th-TH": "Cruising in the Stellar Sea",
+    "vi-VN": "Du Hành Trên Biển Sao"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/24001.png",
+    "thumbnail_uri": "icon/light_cone/24001.png"
+  }
+}

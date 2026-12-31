@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1505",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "緋英",
+    "zh-CN": "绯英",
+    "de-DE": "Evanescia",
+    "en-US": "Evanescia",
+    "es-419": "Evanescia",
+    "fr-FR": "Evanescia",
+    "id-ID": "Evanescia",
+    "ja-JP": "緋英",
+    "ko-KR": "에바네시아",
+    "pt-BR": "Evanescia",
+    "ru-RU": "Эванесса",
+    "th-TH": "Evanescia",
+    "vi-VN": "Evanescia"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1505.png",
+    "thumbnail_uri": "icon/character/1505.png"
+  }
+}

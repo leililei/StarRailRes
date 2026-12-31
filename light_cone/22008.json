@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22008",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "向著地平線的終點",
+    "zh-CN": "向着地平线的终点",
+    "de-DE": "Wettrennen zum Horizont",
+    "en-US": "Race to the Horizon",
+    "es-419": "Hacia el final del horizonte",
+    "fr-FR": "Course vers l'horizon",
+    "id-ID": "Race to the Horizon",
+    "ja-JP": "地平線のゴールへ",
+    "ko-KR": "지평선의 끝을 향해",
+    "pt-BR": "Corrida ao Horizonte",
+    "ru-RU": "Гонка к горизонту",
+    "th-TH": "Race to the Horizon",
+    "vi-VN": "Hướng Tới Tận Cùng Đường Chân Trời"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22008.png",
+    "thumbnail_uri": "icon/light_cone/22008.png"
+  }
+}

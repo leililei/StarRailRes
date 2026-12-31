@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21022",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "延長記號",
+    "zh-CN": "延长记号",
+    "de-DE": "Fermate",
+    "en-US": "Fermata",
+    "es-419": "Calderón",
+    "fr-FR": "Point d'orgue",
+    "id-ID": "Fermata",
+    "ja-JP": "フェルマータ",
+    "ko-KR": "페르마타",
+    "pt-BR": "Fermata",
+    "ru-RU": "Фермата",
+    "th-TH": "Fermata",
+    "vi-VN": "Ký Hiệu Kéo Dài"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21022.png",
+    "thumbnail_uri": "icon/light_cone/21022.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1201",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "青雀",
+    "zh-CN": "青雀",
+    "de-DE": "Qingque",
+    "en-US": "Qingque",
+    "es-419": "Qingque",
+    "fr-FR": "Qingque",
+    "id-ID": "Qingque",
+    "ja-JP": "青雀",
+    "ko-KR": "청작",
+    "pt-BR": "Qingque",
+    "ru-RU": "Цинцюэ",
+    "th-TH": "Qingque",
+    "vi-VN": "Qingque"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1201.png",
+    "thumbnail_uri": "icon/character/1201.png"
+  }
+}

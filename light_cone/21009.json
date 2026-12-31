@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21009",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "朗道的選擇",
+    "zh-CN": "朗道的选择",
+    "de-DE": "Landaus Wahl",
+    "en-US": "Landau's Choice",
+    "es-419": "La elección de Landau",
+    "fr-FR": "Le choix de Landau",
+    "id-ID": "Landau's Choice",
+    "ja-JP": "ランドゥーの選択",
+    "ko-KR": "랜도의 선택",
+    "pt-BR": "A Escolha dos Landau",
+    "ru-RU": "Выбор Ландау",
+    "th-TH": "Landau's Choice",
+    "vi-VN": "Sự Lựa Chọn Của Landau"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21009.png",
+    "thumbnail_uri": "icon/light_cone/21009.png"
+  }
+}

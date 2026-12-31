@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1308",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "黃泉",
+    "zh-CN": "黄泉",
+    "de-DE": "Acheron",
+    "en-US": "Acheron",
+    "es-419": "Acheron",
+    "fr-FR": "Achéron",
+    "id-ID": "Acheron",
+    "ja-JP": "黄泉",
+    "ko-KR": "아케론",
+    "pt-BR": "Acheron",
+    "ru-RU": "Ахерон",
+    "th-TH": "Acheron",
+    "vi-VN": "Acheron"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1308.png",
+    "thumbnail_uri": "icon/character/1308.png"
+  }
+}

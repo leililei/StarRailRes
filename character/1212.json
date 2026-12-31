@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1212",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "鏡流",
+    "zh-CN": "镜流",
+    "de-DE": "Jingliu",
+    "en-US": "Jingliu",
+    "es-419": "Jingliu",
+    "fr-FR": "Jingliu",
+    "id-ID": "Jingliu",
+    "ja-JP": "鏡流",
+    "ko-KR": "경류",
+    "pt-BR": "Jingliu",
+    "ru-RU": "Цзинлю",
+    "th-TH": "Jingliu",
+    "vi-VN": "Jingliu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1212.png",
+    "thumbnail_uri": "icon/character/1212.png"
+  }
+}

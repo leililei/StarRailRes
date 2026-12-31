@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1221",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "雲璃",
+    "zh-CN": "云璃",
+    "de-DE": "Yunli",
+    "en-US": "Yunli",
+    "es-419": "Yunli",
+    "fr-FR": "Yunli",
+    "id-ID": "Yunli",
+    "ja-JP": "雲璃",
+    "ko-KR": "운리",
+    "pt-BR": "Yunli",
+    "ru-RU": "Юньли",
+    "th-TH": "Yunli",
+    "vi-VN": "Yunli"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1221.png",
+    "thumbnail_uri": "icon/character/1221.png"
+  }
+}

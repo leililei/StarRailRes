@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1107",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "克拉拉",
+    "zh-CN": "克拉拉",
+    "de-DE": "Clara",
+    "en-US": "Clara",
+    "es-419": "Clara",
+    "fr-FR": "Clara",
+    "id-ID": "Clara",
+    "ja-JP": "クラーラ",
+    "ko-KR": "클라라",
+    "pt-BR": "Clara",
+    "ru-RU": "Клара",
+    "th-TH": "Clara",
+    "vi-VN": "Clara"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1107.png",
+    "thumbnail_uri": "icon/character/1107.png"
+  }
+}

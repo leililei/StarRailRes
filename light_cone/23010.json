@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23010",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "拂曉之前",
+    "zh-CN": "拂晓之前",
+    "de-DE": "Vor der Dämmerung",
+    "en-US": "Before Dawn",
+    "es-419": "Antes del amanecer",
+    "fr-FR": "Avant l'aube",
+    "id-ID": "Before Dawn",
+    "ja-JP": "夜明け前",
+    "ko-KR": "동트기 전",
+    "pt-BR": "Antes do Amanhecer",
+    "ru-RU": "До рассвета",
+    "th-TH": "Before Dawn",
+    "vi-VN": "Trước Buổi Bình Minh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23010.png",
+    "thumbnail_uri": "icon/light_cone/23010.png"
+  }
+}

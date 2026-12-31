@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "24003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "孤獨的療癒",
+    "zh-CN": "孤独的疗愈",
+    "de-DE": "Einzelne Heilung",
+    "en-US": "Solitary Healing",
+    "es-419": "Sanación solitaria",
+    "fr-FR": "Remède à la solitude",
+    "id-ID": "Solitary Healing",
+    "ja-JP": "孤独の癒し",
+    "ko-KR": "고독의 치유",
+    "pt-BR": "Cura Solitária",
+    "ru-RU": "Одинокое исцеление",
+    "th-TH": "Solitary Healing",
+    "vi-VN": "Một Mình Chữa Trị"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/24003.png",
+    "thumbnail_uri": "icon/light_cone/24003.png"
+  }
+}

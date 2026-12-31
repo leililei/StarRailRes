@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23044",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "黎明恰如此燃燒",
+    "zh-CN": "黎明恰如此燃烧",
+    "de-DE": "Wie die Morgendämmerung brennt",
+    "en-US": "Thus Burns the Dawn",
+    "es-419": "Que arda el alba",
+    "fr-FR": "Ainsi s'embrase l'aurore",
+    "id-ID": "Thus Burns the Dawn",
+    "ja-JP": "燃え盛る黎明のように",
+    "ko-KR": "이와 같이 타오르는 여명",
+    "pt-BR": "Assim Arde a Alvorada",
+    "ru-RU": "Так сгорает рассвет",
+    "th-TH": "Thus Burns the Dawn",
+    "vi-VN": "Bình Minh Rực Cháy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23044.png",
+    "thumbnail_uri": "icon/light_cone/23044.png"
+  }
+}

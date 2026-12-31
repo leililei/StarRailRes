@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "但戰鬥還未結束",
+    "zh-CN": "但战斗还未结束",
+    "de-DE": "Der Kampf ist nicht vorbei",
+    "en-US": "But the Battle Isn't Over",
+    "es-419": "La batalla no ha terminado",
+    "fr-FR": "Le combat n'est pas terminé",
+    "id-ID": "But the Battle Isn't Over",
+    "ja-JP": "だが戦争は終わらない",
+    "ko-KR": "아직 전투는 끝나지 않았다",
+    "pt-BR": "Mas a Batalha Não Acabou",
+    "ru-RU": "Битва не окончена",
+    "th-TH": "But the Battle Isn't Over",
+    "vi-VN": "Cuộc Chiến Chưa Nguôi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23003.png",
+    "thumbnail_uri": "icon/light_cone/23003.png"
+  }
+}

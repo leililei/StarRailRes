@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1510",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "姬子•啟行",
+    "zh-CN": "姬子•启行",
+    "de-DE": "Himeko – Nova",
+    "en-US": "Himeko • Nova",
+    "es-419": "Himeko Nova",
+    "fr-FR": "Himeko • Nova",
+    "id-ID": "Himeko • Nova",
+    "ja-JP": "姫子・旅立ち",
+    "ko-KR": "히메코•노바",
+    "pt-BR": "Himeko - Nova",
+    "ru-RU": "Химеко: Нова",
+    "th-TH": "Himeko - นวดารา",
+    "vi-VN": "Himeko - Nova"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1510.png",
+    "thumbnail_uri": "icon/character/1510.png"
+  }
+}

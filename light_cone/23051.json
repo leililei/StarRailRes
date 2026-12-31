@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23051",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "縱然山河萬程",
+    "zh-CN": "纵然山河万程",
+    "de-DE": "Selbst über endlose Lande",
+    "en-US": "Though Worlds Apart",
+    "es-419": "A través de montañas y ríos",
+    "fr-FR": "Par-delà les paysages infinis",
+    "id-ID": "Though Worlds Apart",
+    "ja-JP": "万里の山河を越えて",
+    "ko-KR": "끝없는 산과 강을 거치더라도",
+    "pt-BR": "Ainda que o Caminho Seja Longo",
+    "ru-RU": "Пусть простор бескраен",
+    "th-TH": "Though Worlds Apart",
+    "vi-VN": "Dù Núi Sông Vạn Dặm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23051.png",
+    "thumbnail_uri": "icon/light_cone/23051.png"
+  }
+}

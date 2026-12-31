@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23053",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "花花世界迷人眼",
+    "zh-CN": "花花世界迷人眼",
+    "de-DE": "Bezaubert von einer blumigen Welt",
+    "en-US": "Dazzled by a Flowery World",
+    "es-419": "El cautivador mundochispa",
+    "fr-FR": "Écran d'artifice",
+    "id-ID": "Dazzled by a Flowery World",
+    "ja-JP": "きらびやかな世界",
+    "ko-KR": "눈부신 파키의 세상",
+    "pt-BR": "Deslumbramento Por Um Mundo Florido",
+    "ru-RU": "Зачарованные царством огоньков",
+    "th-TH": "Dazzled by a Flowery World",
+    "vi-VN": "Thế Giới Hoa Lệ Choáng Ngợp"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23053.png",
+    "thumbnail_uri": "icon/light_cone/23053.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1002",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "丹恆",
+    "zh-CN": "丹恒",
+    "de-DE": "Dan Heng",
+    "en-US": "Dan Heng",
+    "es-419": "Dan Heng",
+    "fr-FR": "Dan Heng",
+    "id-ID": "Dan Heng",
+    "ja-JP": "丹恒",
+    "ko-KR": "단항",
+    "pt-BR": "Dan Heng",
+    "ru-RU": "Дань Хэн",
+    "th-TH": "Dan Heng",
+    "vi-VN": "Dan Heng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1002.png",
+    "thumbnail_uri": "icon/character/1002.png"
+  }
+}

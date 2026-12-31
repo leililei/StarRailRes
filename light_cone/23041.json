@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23041",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "生命當付之一炬",
+    "zh-CN": "生命当付之一炬",
+    "de-DE": "Das Leben sollte in Flammen aufgehen",
+    "en-US": "Life Should Be Cast to Flames",
+    "es-419": "La vida en llamas",
+    "fr-FR": "Une vie forgée dans les flammes",
+    "id-ID": "Life Should Be Cast to Flames",
+    "ja-JP": "生命、焼滅すべし",
+    "ko-KR": "생명은 불태워야 하는 것",
+    "pt-BR": "A Vida Forjada em Chamas",
+    "ru-RU": "Брошенная в пламя жизнь",
+    "th-TH": "Life Should Be Cast to Flames",
+    "vi-VN": "Sinh Mệnh Đáng Bị Thiêu Rụi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23041.png",
+    "thumbnail_uri": "icon/light_cone/23041.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21062",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "於那終點再見",
+    "zh-CN": "于那终点再见",
+    "de-DE": "Wiedersehen an der Ziellinie",
+    "en-US": "See You at the End",
+    "es-419": "Nos vemos al final",
+    "fr-FR": "Retrouvons-nous à la fin",
+    "id-ID": "See You at the End",
+    "ja-JP": "終点でまた会おう",
+    "ko-KR": "그 종착지에서 다시 만나자",
+    "pt-BR": "Te Vejo no Fim",
+    "ru-RU": "Встреча в конце пути",
+    "th-TH": "See You at the End",
+    "vi-VN": "Gặp Lại Ở Điểm Cuối Cùng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21062.png",
+    "thumbnail_uri": "icon/light_cone/21062.png"
+  }
+}

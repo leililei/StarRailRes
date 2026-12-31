@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20018",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "匿影",
+    "zh-CN": "匿影",
+    "de-DE": "Verborgener Schatten",
+    "en-US": "Hidden Shadow",
+    "es-419": "Sombra oculta",
+    "fr-FR": "Ombre cachée",
+    "id-ID": "Hidden Shadow",
+    "ja-JP": "匿影",
+    "ko-KR": "숨은 그림자",
+    "pt-BR": "Sombra Oculta",
+    "ru-RU": "Скрытая тень",
+    "th-TH": "Hidden Shadow",
+    "vi-VN": "Bóng Ẩn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20018.png",
+    "thumbnail_uri": "icon/light_cone/20018.png"
+  }
+}

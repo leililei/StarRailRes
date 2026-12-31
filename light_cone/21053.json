@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21053",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "願旅途永遠坦然",
+    "zh-CN": "愿旅途永远坦然",
+    "de-DE": "Mögen Reisen für immer friedlich sein",
+    "en-US": "Journey, Forever Peaceful",
+    "es-419": "Que tu viaje sea siempre pacífico",
+    "fr-FR": "Une route à jamais paisible",
+    "id-ID": "Journey, Forever Peaceful",
+    "ja-JP": "旅が平穏であるように",
+    "ko-KR": "언제나 여정이 평탄하기를",
+    "pt-BR": "Jornada, Eternamente Pacífica",
+    "ru-RU": "Пусть твой путь всегда будет мирным",
+    "th-TH": "Journey, Forever Peaceful",
+    "vi-VN": "Mong Hành Trình Mãi Mãi Bình An"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21053.png",
+    "thumbnail_uri": "icon/light_cone/21053.png"
+  }
+}

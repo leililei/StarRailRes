@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1204",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "景元",
+    "zh-CN": "景元",
+    "de-DE": "Jing Yuan",
+    "en-US": "Jing Yuan",
+    "es-419": "Jing Yuan",
+    "fr-FR": "Jing Yuan",
+    "id-ID": "Jing Yuan",
+    "ja-JP": "景元",
+    "ko-KR": "경원",
+    "pt-BR": "Jing Yuan",
+    "ru-RU": "Цзин Юань",
+    "th-TH": "Jing Yuan",
+    "vi-VN": "Jing Yuan"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1204.png",
+    "thumbnail_uri": "icon/character/1204.png"
+  }
+}

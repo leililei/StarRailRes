@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20014",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "相抗",
+    "zh-CN": "相抗",
+    "de-DE": "Gegensätzliches",
+    "en-US": "Adversarial",
+    "es-419": "Antagonista",
+    "fr-FR": "Résistance",
+    "id-ID": "Adversarial",
+    "ja-JP": "相抗",
+    "ko-KR": "대립",
+    "pt-BR": "Antagonista",
+    "ru-RU": "Противостояние",
+    "th-TH": "Adversarial",
+    "vi-VN": "Đối Kháng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20014.png",
+    "thumbnail_uri": "icon/light_cone/20014.png"
+  }
+}

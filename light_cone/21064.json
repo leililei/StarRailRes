@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21064",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "菇菇嘎嘎歷險記",
+    "zh-CN": "菇菇嘎嘎历险记",
+    "de-DE": "Die Abenteuer des pilzigen Pilzes",
+    "en-US": "Mushy Shroomy's Adventures",
+    "es-419": "Las aventuras de Champigaga",
+    "fr-FR": "L'Odyssée de Champi",
+    "id-ID": "Mushy Shroomy's Adventures",
+    "ja-JP": "タケタケ冒険記",
+    "ko-KR": "슈룸 모험기",
+    "pt-BR": "As Aventuras do Cogumelinho Fofinho",
+    "ru-RU": "Приключения грибочков",
+    "th-TH": "Mushy Shroomy's Adventures",
+    "vi-VN": "Cuộc Phiêu Lưu Của Nấm Núng Nính"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21064.png",
+    "thumbnail_uri": "icon/light_cone/21064.png"
+  }
+}

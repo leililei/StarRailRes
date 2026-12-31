@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21023",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "我們是地火",
+    "zh-CN": "我们是地火",
+    "de-DE": "Wir sind Wildfeuer",
+    "en-US": "We Are Wildfire",
+    "es-419": "Somos Llamarada",
+    "fr-FR": "On est les Feux sauvages",
+    "id-ID": "We Are Wildfire",
+    "ja-JP": "我ら地炎",
+    "ko-KR": "우리는 와일드 파이어",
+    "pt-BR": "Somos Fogo Vivo",
+    "ru-RU": "Мы - Дикий Огонь",
+    "th-TH": "We Are Wildfire",
+    "vi-VN": "Chúng Ta Là Lửa Ngầm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21023.png",
+    "thumbnail_uri": "icon/light_cone/21023.png"
+  }
+}

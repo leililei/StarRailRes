@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21046",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "芳華待灼",
+    "zh-CN": "芳华待灼",
+    "de-DE": "Jugend in Erwartung der Entflammung",
+    "en-US": "Poised to Bloom",
+    "es-419": "Juventud por florecer",
+    "fr-FR": "Portrait de la jeune fille en fleurs",
+    "id-ID": "Poised to Bloom",
+    "ja-JP": "美しき華よ今咲かん",
+    "ko-KR": "피어나길 기다리는 꽃",
+    "pt-BR": "Prestes a Florescer",
+    "ru-RU": "Расцвет юности",
+    "th-TH": "Poised to Bloom",
+    "vi-VN": "Tuổi Hoa Chờ Nở Rộ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21046.png",
+    "thumbnail_uri": "icon/light_cone/21046.png"
+  }
+}

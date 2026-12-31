@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21017",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "按個追蹤吧！",
+    "zh-CN": "点个关注吧！",
+    "de-DE": "Abonniere für mehr!",
+    "en-US": "Subscribe for More!",
+    "es-419": "¡Suscríbanse a mi canal!",
+    "fr-FR": "Abonnez-vous !",
+    "id-ID": "Subscribe for More!",
+    "ja-JP": "フォローして！",
+    "ko-KR": "팔로우를 부탁해!",
+    "pt-BR": "Inscreva-se Para Mais!",
+    "ru-RU": "Больше подписок!",
+    "th-TH": "Subscribe for More!",
+    "vi-VN": "Hãy Theo Dõi Nào!"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21017.png",
+    "thumbnail_uri": "icon/light_cone/21017.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1321",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "大理花",
+    "zh-CN": "大丽花",
+    "de-DE": "Die Dahlie",
+    "en-US": "The Dahlia",
+    "es-419": "La Dalia",
+    "fr-FR": "Le Dahlia",
+    "id-ID": "The Dahlia",
+    "ja-JP": "ダリア",
+    "ko-KR": "달리아",
+    "pt-BR": "A Dália",
+    "ru-RU": "Георгина",
+    "th-TH": "ดอกดาห์เลีย",
+    "vi-VN": "Dahlia"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1321.png",
+    "thumbnail_uri": "icon/character/1321.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1413",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "長夜月",
+    "zh-CN": "长夜月",
+    "de-DE": "Evernight",
+    "en-US": "Evernight",
+    "es-419": "Larganoche",
+    "fr-FR": "Nocterna",
+    "id-ID": "Evernight",
+    "ja-JP": "長夜月",
+    "ko-KR": "에버나이트",
+    "pt-BR": "Noite Eterna",
+    "ru-RU": "Темень",
+    "th-TH": "Evernight",
+    "vi-VN": "Evernight"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1413.png",
+    "thumbnail_uri": "icon/character/1413.png"
+  }
+}

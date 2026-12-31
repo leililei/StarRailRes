@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23055",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "獻給明日的色彩",
+    "zh-CN": "献给明日的色彩",
+    "de-DE": "Farben für morgen",
+    "en-US": "Colors for Tomorrow",
+    "es-419": "Colores para el mañana",
+    "fr-FR": "Couleurs dédiées au lendemain",
+    "id-ID": "Colors for Tomorrow",
+    "ja-JP": "明日に捧げる色",
+    "ko-KR": "내일에 바치는 색채",
+    "pt-BR": "Cores para o Amanhã",
+    "ru-RU": "Цвета для завтрашнего дня",
+    "th-TH": "Colors for Tomorrow",
+    "vi-VN": "Sắc Màu Dành Tặng Cho Ngày Mai"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23055.png",
+    "thumbnail_uri": "icon/light_cone/23055.png"
+  }
+}

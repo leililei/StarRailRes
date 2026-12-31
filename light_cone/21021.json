@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21021",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "等價交換",
+    "zh-CN": "等价交换",
+    "de-DE": "Quid pro quo",
+    "en-US": "Quid Pro Quo",
+    "es-419": "Intercambio equivalente",
+    "fr-FR": "Échange de bons procédés",
+    "id-ID": "Quid Pro Quo",
+    "ja-JP": "等価交換",
+    "ko-KR": "등가교환",
+    "pt-BR": "Quid Pro Quo",
+    "ru-RU": "Равноценный обмен",
+    "th-TH": "Quid Pro Quo",
+    "vi-VN": "Đổi Ngang Giá"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21021.png",
+    "thumbnail_uri": "icon/light_cone/21021.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1317",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "亂破",
+    "zh-CN": "乱破",
+    "de-DE": "Rappa",
+    "en-US": "Rappa",
+    "es-419": "Rappa",
+    "fr-FR": "Rappa",
+    "id-ID": "Rappa",
+    "ja-JP": "乱破",
+    "ko-KR": "라파",
+    "pt-BR": "Rappa",
+    "ru-RU": "Раппа",
+    "th-TH": "Rappa",
+    "vi-VN": "Rappa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1317.png",
+    "thumbnail_uri": "icon/character/1317.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1514",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "艾蓮",
+    "zh-CN": "艾莲",
+    "de-DE": "Ellen",
+    "en-US": "Ellen",
+    "es-419": "Ellen",
+    "fr-FR": "Ellen",
+    "id-ID": "Ellen",
+    "ja-JP": "エレン",
+    "ko-KR": "엘렌",
+    "pt-BR": "Ellen",
+    "ru-RU": "Эллен",
+    "th-TH": "Ellen",
+    "vi-VN": "Ellen"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1514.png",
+    "thumbnail_uri": "icon/character/1514.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21028",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "暖夜不會漫長",
+    "zh-CN": "暖夜不会漫长",
+    "de-DE": "Warme Nächte dauern nicht lange",
+    "en-US": "Warmth Shortens Cold Nights",
+    "es-419": "Las noches cálidas no duran",
+    "fr-FR": "Chaleur au cœur de la nuit froide",
+    "id-ID": "Warmth Shortens Cold Nights",
+    "ja-JP": "暖かい夜は長くない",
+    "ko-KR": "따듯한 밤은 길지 않고",
+    "pt-BR": "O Calor Encurta as Noites Geladas",
+    "ru-RU": "Холодные ночи короче, когда ты рядом",
+    "th-TH": "Warmth Shortens Cold Nights",
+    "vi-VN": "Đêm Ấm Sẽ Chóng Qua"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21028.png",
+    "thumbnail_uri": "icon/light_cone/21028.png"
+  }
+}

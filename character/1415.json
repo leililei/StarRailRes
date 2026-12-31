@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1415",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "昔漣",
+    "zh-CN": "昔涟",
+    "de-DE": "Cyrene",
+    "en-US": "Cyrene",
+    "es-419": "Cirene",
+    "fr-FR": "Cyrène",
+    "id-ID": "Cyrene",
+    "ja-JP": "キュレネ",
+    "ko-KR": "키레네",
+    "pt-BR": "Cyrene",
+    "ru-RU": "Кирена",
+    "th-TH": "Cyrene",
+    "vi-VN": "Cyrene"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1415.png",
+    "thumbnail_uri": "icon/character/1415.png"
+  }
+}

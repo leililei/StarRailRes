@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21039",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "織造命運之線",
+    "zh-CN": "织造命运之线",
+    "de-DE": "Schicksalsfaden",
+    "en-US": "Destiny's Threads Forewoven",
+    "es-419": "Los hilos del destino",
+    "fr-FR": "Fils du destin",
+    "id-ID": "Destiny's Threads Forewoven",
+    "ja-JP": "運命を紡ぐ糸",
+    "ko-KR": "운명의 실을 엮다",
+    "pt-BR": "Fios Forjados do Destino",
+    "ru-RU": "Плетение нитей судьбы",
+    "th-TH": "Destiny's Threads Forewoven",
+    "vi-VN": "Dây Thêu Dệt Vận Mệnh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21039.png",
+    "thumbnail_uri": "icon/light_cone/21039.png"
+  }
+}

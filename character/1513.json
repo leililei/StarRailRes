@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1513",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "砂金•戲浪",
+    "zh-CN": "砂金•戏浪",
+    "de-DE": "Aventurin – Wellenflair",
+    "en-US": "Aventurine • Waveflair",
+    "es-419": "Aventurino Oleaje",
+    "fr-FR": "Aventurine • Croisette",
+    "id-ID": "Aventurine • Waveflair",
+    "ja-JP": "アベンチュリン・波と戯れる夏",
+    "ko-KR": "어벤츄린•웨이브",
+    "pt-BR": "Aventurine - Veraneio",
+    "ru-RU": "Авантюрин: Прибой",
+    "th-TH": "Aventurine - คลื่นสำราญ",
+    "vi-VN": "Aventurine - Waveflair"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1513.png",
+    "thumbnail_uri": "icon/character/1513.png"
+  }
+}

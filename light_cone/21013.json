@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21013",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "別讓世界靜下來",
+    "zh-CN": "别让世界静下来",
+    "de-DE": "Die Welt in Aufruhr versetzen",
+    "en-US": "Make the World Clamor",
+    "es-419": "Que el mundo clame",
+    "fr-FR": "Clameur du monde",
+    "id-ID": "Make the World Clamor",
+    "ja-JP": "この世界に喧噪を",
+    "ko-KR": "세상을 진정시키지 마",
+    "pt-BR": "Faça o Mundo Clamar",
+    "ru-RU": "Пусть мир не стихает",
+    "th-TH": "Make the World Clamor",
+    "vi-VN": "Đừng Để Thế Giới Lạnh Lẽo"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21013.png",
+    "thumbnail_uri": "icon/light_cone/21013.png"
+  }
+}

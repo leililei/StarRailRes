@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21031",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "重返幽冥",
+    "zh-CN": "重返幽冥",
+    "de-DE": "Rückkehr in die Dunkelheit",
+    "en-US": "Return to Darkness",
+    "es-419": "Regreso a la oscuridad",
+    "fr-FR": "Retour aux ténèbres",
+    "id-ID": "Return to Darkness",
+    "ja-JP": "幽冥に帰す",
+    "ko-KR": "또다시 저승으로",
+    "pt-BR": "Retorno à Escuridão",
+    "ru-RU": "Назад во тьму",
+    "th-TH": "Return to Darkness",
+    "vi-VN": "U Tối Trở Lại"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21031.png",
+    "thumbnail_uri": "icon/light_cone/21031.png"
+  }
+}

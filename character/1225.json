@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1225",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "忘歸人",
+    "zh-CN": "忘归人",
+    "de-DE": "Fugue",
+    "en-US": "Fugue",
+    "es-419": "Fugue",
+    "fr-FR": "Pérégrine",
+    "id-ID": "Fugue",
+    "ja-JP": "帰忘の流離人",
+    "ko-KR": "망귀인",
+    "pt-BR": "Fugue",
+    "ru-RU": "Фуга",
+    "th-TH": "ผู้จากจรลืมหวน",
+    "vi-VN": "Fugue"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1225.png",
+    "thumbnail_uri": "icon/character/1225.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21011",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "與行星相會",
+    "zh-CN": "与行星相会",
+    "de-DE": "Planetarisches Rendezvous",
+    "en-US": "Planetary Rendezvous",
+    "es-419": "Encuentro planetario",
+    "fr-FR": "Rendez-vous avec les planètes",
+    "id-ID": "Planetary Rendezvous",
+    "ja-JP": "惑星との出会い",
+    "ko-KR": "행성과의 만남",
+    "pt-BR": "Encontro Planetário",
+    "ru-RU": "Свидание со звёздами",
+    "th-TH": "Planetary Rendezvous",
+    "vi-VN": "Điểm Hẹn Hành Tinh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21011.png",
+    "thumbnail_uri": "icon/light_cone/21011.png"
+  }
+}

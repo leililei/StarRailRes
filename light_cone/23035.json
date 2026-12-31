@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23035",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "長路終有歸途",
+    "zh-CN": "长路终有归途",
+    "de-DE": "Rückkehr auf langem Wege",
+    "en-US": "Long Road Leads Home",
+    "es-419": "El largo camino a casa",
+    "fr-FR": "Long est le chemin retour",
+    "id-ID": "Long Road Leads Home",
+    "ja-JP": "長途はやがて帰途へと続く",
+    "ko-KR": "먼 길 끝의 귀로",
+    "pt-BR": "A Longa Estrada Leva para Casa",
+    "ru-RU": "Дом в конце долгого пути",
+    "th-TH": "Long Road Leads Home",
+    "vi-VN": "Đường Dài Vẫn Có Lối Về"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23035.png",
+    "thumbnail_uri": "icon/light_cone/23035.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "忍事錄•音律狩獵",
+    "zh-CN": "忍事录•音律狩猎",
+    "de-DE": "Ninja-Aufzeichnung: Klangjagd",
+    "en-US": "Ninja Record: Sound Hunt",
+    "es-419": "Grabación ninja: Cacería del Sonido",
+    "fr-FR": "Registre ninja : Chasse au son",
+    "id-ID": "Ninja Record: Sound Hunt",
+    "ja-JP": "忍事録・音律狩猟",
+    "ko-KR": "인사록•음률 사냥",
+    "pt-BR": "Registro Ninja: Caça ao Som",
+    "ru-RU": "Запись ниндзя: Музыкальная охота",
+    "th-TH": "Ninja Record: Sound Hunt",
+    "vi-VN": "Nhẫn Sự Lục-Săn Bắn Âm Luật"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22003.png",
+    "thumbnail_uri": "icon/light_cone/22003.png"
+  }
+}

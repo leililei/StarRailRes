@@ -1,0 +1,3492 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "category_name_i18n": {
+    "zh-CN": "光锥",
+    "en-US": "Light Cone"
+  },
+  "count": 174,
+  "items": [
+    {
+      "id": "20000",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "鋒鏑",
+        "zh-CN": "锋镝",
+        "de-DE": "Pfeile",
+        "en-US": "Arrows",
+        "es-419": "Flechas",
+        "fr-FR": "Flèches",
+        "id-ID": "Arrows",
+        "ja-JP": "矢じり",
+        "ko-KR": "화살촉",
+        "pt-BR": "Flechas",
+        "ru-RU": "Стрелы",
+        "th-TH": "Arrows",
+        "vi-VN": "Mũi Tên"
+      },
+      "thumbnail_uri": "icon/light_cone/20000.png"
+    },
+    {
+      "id": "20001",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "物穰",
+        "zh-CN": "物穰",
+        "de-DE": "Füllhorn",
+        "en-US": "Cornucopia",
+        "es-419": "Cornucopia",
+        "fr-FR": "Corne d'abondance",
+        "id-ID": "Cornucopia",
+        "ja-JP": "物穣",
+        "ko-KR": "풍작",
+        "pt-BR": "Cornucópia",
+        "ru-RU": "Рог изобилия",
+        "th-TH": "Cornucopia",
+        "vi-VN": "Dồi Dào"
+      },
+      "thumbnail_uri": "icon/light_cone/20001.png"
+    },
+    {
+      "id": "20002",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "天傾",
+        "zh-CN": "天倾",
+        "de-DE": "Zusammenbruch des Himmels",
+        "en-US": "Collapsing Sky",
+        "es-419": "Colapso celeste",
+        "fr-FR": "Effondrement céleste",
+        "id-ID": "Collapsing Sky",
+        "ja-JP": "天傾",
+        "ko-KR": "천경",
+        "pt-BR": "Céu Colapsado",
+        "ru-RU": "Падение небес",
+        "th-TH": "Collapsing Sky",
+        "vi-VN": "Trời Sập"
+      },
+      "thumbnail_uri": "icon/light_cone/20002.png"
+    },
+    {
+      "id": "20003",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "琥珀",
+        "zh-CN": "琥珀",
+        "de-DE": "Bernstein",
+        "en-US": "Amber",
+        "es-419": "Ámbar",
+        "fr-FR": "Ambre",
+        "id-ID": "Amber",
+        "ja-JP": "琥珀",
+        "ko-KR": "앰버",
+        "pt-BR": "Âmbar",
+        "ru-RU": "Янтарь",
+        "th-TH": "Amber",
+        "vi-VN": "Hổ Phách"
+      },
+      "thumbnail_uri": "icon/light_cone/20003.png"
+    },
+    {
+      "id": "20004",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "幽邃",
+        "zh-CN": "幽邃",
+        "de-DE": "Leere",
+        "en-US": "Void",
+        "es-419": "Vacío",
+        "fr-FR": "Néant",
+        "id-ID": "Void",
+        "ja-JP": "幽邃",
+        "ko-KR": "그윽",
+        "pt-BR": "Vazio",
+        "ru-RU": "Пустота",
+        "th-TH": "Void",
+        "vi-VN": "Tĩnh Mịch"
+      },
+      "thumbnail_uri": "icon/light_cone/20004.png"
+    },
+    {
+      "id": "20005",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "齊頌",
+        "zh-CN": "齐颂",
+        "de-DE": "Chor",
+        "en-US": "Chorus",
+        "es-419": "Coro",
+        "fr-FR": "Chœur",
+        "id-ID": "Chorus",
+        "ja-JP": "斉頌",
+        "ko-KR": "합창",
+        "pt-BR": "Refrão",
+        "ru-RU": "Хор",
+        "th-TH": "Chorus",
+        "vi-VN": "Điệp Khúc"
+      },
+      "thumbnail_uri": "icon/light_cone/20005.png"
+    },
+    {
+      "id": "20006",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "智庫",
+        "zh-CN": "智库",
+        "de-DE": "Datenbank",
+        "en-US": "Data Bank",
+        "es-419": "Archivos",
+        "fr-FR": "Banque de données",
+        "id-ID": "Data Bank",
+        "ja-JP": "アーカイブ",
+        "ko-KR": "아카이브",
+        "pt-BR": "Banco de Dados",
+        "ru-RU": "База данных",
+        "th-TH": "Data Bank",
+        "vi-VN": "Kho Lưu Trữ"
+      },
+      "thumbnail_uri": "icon/light_cone/20006.png"
+    },
+    {
+      "id": "20007",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "離弦",
+        "zh-CN": "离弦",
+        "de-DE": "Wurfpfeil",
+        "en-US": "Darting Arrow",
+        "es-419": "Flecha voladora",
+        "fr-FR": "Flèche plongeante",
+        "id-ID": "Darting Arrow",
+        "ja-JP": "離弦",
+        "ko-KR": "시위를 떠난 화살",
+        "pt-BR": "Flecha Veloz",
+        "ru-RU": "Выпущенная стрела",
+        "th-TH": "Darting Arrow",
+        "vi-VN": "Tên Bắn"
+      },
+      "thumbnail_uri": "icon/light_cone/20007.png"
+    },
+    {
+      "id": "20008",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "嘉果",
+        "zh-CN": "嘉果",
+        "de-DE": "Feines Obst",
+        "en-US": "Fine Fruit",
+        "es-419": "Fruto excelente",
+        "fr-FR": "Fruit délicat",
+        "id-ID": "Fine Fruit",
+        "ja-JP": "嘉果",
+        "ko-KR": "알찬 열매",
+        "pt-BR": "Fruta Delicada",
+        "ru-RU": "Спелый плод",
+        "th-TH": "Fine Fruit",
+        "vi-VN": "Trái Ngọt"
+      },
+      "thumbnail_uri": "icon/light_cone/20008.png"
+    },
+    {
+      "id": "20009",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "樂圮",
+        "zh-CN": "乐圮",
+        "de-DE": "Zerstörtes Zuhause",
+        "en-US": "Shattered Home",
+        "es-419": "Hogar destrozado",
+        "fr-FR": "Demeure brisée",
+        "id-ID": "Shattered Home",
+        "ja-JP": "楽壊",
+        "ko-KR": "무너진 행복",
+        "pt-BR": "Casa Destruída",
+        "ru-RU": "Расколовшийся дом",
+        "th-TH": "Shattered Home",
+        "vi-VN": "Đổ Nát"
+      },
+      "thumbnail_uri": "icon/light_cone/20009.png"
+    },
+    {
+      "id": "20010",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "戍禦",
+        "zh-CN": "戍御",
+        "de-DE": "Verteidigung",
+        "en-US": "Defense",
+        "es-419": "Blindaje",
+        "fr-FR": "Défense",
+        "id-ID": "Defense",
+        "ja-JP": "防衛",
+        "ko-KR": "수비",
+        "pt-BR": "Defesa",
+        "ru-RU": "Оборона",
+        "th-TH": "Defense",
+        "vi-VN": "Phòng Thủ"
+      },
+      "thumbnail_uri": "icon/light_cone/20010.png"
+    },
+    {
+      "id": "20011",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "淵環",
+        "zh-CN": "渊环",
+        "de-DE": "Schleife",
+        "en-US": "Loop",
+        "es-419": "Bucle",
+        "fr-FR": "Boucle",
+        "id-ID": "Loop",
+        "ja-JP": "淵環",
+        "ko-KR": "심연의 고리",
+        "pt-BR": "Loop",
+        "ru-RU": "Петля",
+        "th-TH": "Loop",
+        "vi-VN": "Xoáy Ốc"
+      },
+      "thumbnail_uri": "icon/light_cone/20011.png"
+    },
+    {
+      "id": "20012",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "輪契",
+        "zh-CN": "轮契",
+        "de-DE": "Einklang der Zahnräder",
+        "en-US": "Meshing Cogs",
+        "es-419": "Rueda mecánica",
+        "fr-FR": "Roues d'engrenage",
+        "id-ID": "Meshing Cogs",
+        "ja-JP": "輪契",
+        "ko-KR": "맞물린 톱니",
+        "pt-BR": "Rede de Engrenagens",
+        "ru-RU": "Сцепленные шестерни",
+        "th-TH": "Meshing Cogs",
+        "vi-VN": "Luân Hồi"
+      },
+      "thumbnail_uri": "icon/light_cone/20012.png"
+    },
+    {
+      "id": "20013",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "靈鑰",
+        "zh-CN": "灵钥",
+        "de-DE": "Generalschlüssel",
+        "en-US": "Passkey",
+        "es-419": "Llave maestra",
+        "fr-FR": "Clé du savoir",
+        "id-ID": "Passkey",
+        "ja-JP": "霊鍵",
+        "ko-KR": "영험한 열쇠",
+        "pt-BR": "Chave Mestra",
+        "ru-RU": "Ключ от всех дверей",
+        "th-TH": "Passkey",
+        "vi-VN": "Chìa Khóa Linh Hồn"
+      },
+      "thumbnail_uri": "icon/light_cone/20013.png"
+    },
+    {
+      "id": "20014",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "相抗",
+        "zh-CN": "相抗",
+        "de-DE": "Gegensätzliches",
+        "en-US": "Adversarial",
+        "es-419": "Antagonista",
+        "fr-FR": "Résistance",
+        "id-ID": "Adversarial",
+        "ja-JP": "相抗",
+        "ko-KR": "대립",
+        "pt-BR": "Antagonista",
+        "ru-RU": "Противостояние",
+        "th-TH": "Adversarial",
+        "vi-VN": "Đối Kháng"
+      },
+      "thumbnail_uri": "icon/light_cone/20014.png"
+    },
+    {
+      "id": "20015",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "蕃息",
+        "zh-CN": "蕃息",
+        "de-DE": "Aufschwung",
+        "en-US": "Multiplication",
+        "es-419": "Multiplicación",
+        "fr-FR": "Démultiplication",
+        "id-ID": "Multiplication",
+        "ja-JP": "蕃殖",
+        "ko-KR": "증식",
+        "pt-BR": "Multiplicação",
+        "ru-RU": "Размножение",
+        "th-TH": "Multiplication",
+        "vi-VN": "Sinh Sôi"
+      },
+      "thumbnail_uri": "icon/light_cone/20015.png"
+    },
+    {
+      "id": "20016",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "俱歿",
+        "zh-CN": "俱殁",
+        "de-DE": "Gemeinsamer Untergang",
+        "en-US": "Mutual Demise",
+        "es-419": "Final mutuo",
+        "fr-FR": "Destruction mutuelle",
+        "id-ID": "Mutual Demise",
+        "ja-JP": "倶歿",
+        "ko-KR": "전멸",
+        "pt-BR": "Morte Mútua",
+        "ru-RU": "Совместная гибель",
+        "th-TH": "Mutual Demise",
+        "vi-VN": "Hủy Diệt Tất Cả"
+      },
+      "thumbnail_uri": "icon/light_cone/20016.png"
+    },
+    {
+      "id": "20017",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "開疆",
+        "zh-CN": "开疆",
+        "de-DE": "Pionierarbeit",
+        "en-US": "Pioneering",
+        "es-419": "Colonización",
+        "fr-FR": "Expansion",
+        "id-ID": "Pioneering",
+        "ja-JP": "新天地",
+        "ko-KR": "강토 개척",
+        "pt-BR": "Pioneirismo",
+        "ru-RU": "Новые горизонты",
+        "th-TH": "Pioneering",
+        "vi-VN": "Mở Rộng"
+      },
+      "thumbnail_uri": "icon/light_cone/20017.png"
+    },
+    {
+      "id": "20018",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "匿影",
+        "zh-CN": "匿影",
+        "de-DE": "Verborgener Schatten",
+        "en-US": "Hidden Shadow",
+        "es-419": "Sombra oculta",
+        "fr-FR": "Ombre cachée",
+        "id-ID": "Hidden Shadow",
+        "ja-JP": "匿影",
+        "ko-KR": "숨은 그림자",
+        "pt-BR": "Sombra Oculta",
+        "ru-RU": "Скрытая тень",
+        "th-TH": "Hidden Shadow",
+        "vi-VN": "Bóng Ẩn"
+      },
+      "thumbnail_uri": "icon/light_cone/20018.png"
+    },
+    {
+      "id": "20019",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "調和",
+        "zh-CN": "调和",
+        "de-DE": "Vermittlung",
+        "en-US": "Mediation",
+        "es-419": "Mediación",
+        "fr-FR": "Harmonisation",
+        "id-ID": "Mediation",
+        "ja-JP": "同調",
+        "ko-KR": "어울림",
+        "pt-BR": "Mediação",
+        "ru-RU": "Созвучие",
+        "th-TH": "Mediation",
+        "vi-VN": "Hài Hòa"
+      },
+      "thumbnail_uri": "icon/light_cone/20019.png"
+    },
+    {
+      "id": "20020",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "睿見",
+        "zh-CN": "睿见",
+        "de-DE": "Weisheit",
+        "en-US": "Sagacity",
+        "es-419": "Sagacidad",
+        "fr-FR": "Sagacité",
+        "id-ID": "Sagacity",
+        "ja-JP": "見識",
+        "ko-KR": "식견",
+        "pt-BR": "Sagacidade",
+        "ru-RU": "Проницательность",
+        "th-TH": "Sagacity",
+        "vi-VN": "Thông Tuệ"
+      },
+      "thumbnail_uri": "icon/light_cone/20020.png"
+    },
+    {
+      "id": "20021",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "焚影",
+        "zh-CN": "焚影",
+        "de-DE": "Brennender Schatten",
+        "en-US": "Shadowburn",
+        "es-419": "Imágenes quemadas",
+        "fr-FR": "Brûlombre",
+        "id-ID": "Shadowburn",
+        "ja-JP": "燃ゆる影",
+        "ko-KR": "불타는 그림자",
+        "pt-BR": "Queimada",
+        "ru-RU": "Выжженные тени",
+        "th-TH": "Shadowburn",
+        "vi-VN": "Thiêu Đốt Ảo Ảnh"
+      },
+      "thumbnail_uri": "icon/light_cone/20021.png"
+    },
+    {
+      "id": "20022",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "溯憶",
+        "zh-CN": "溯忆",
+        "de-DE": "Rückblick",
+        "en-US": "Reminiscence",
+        "es-419": "Retrospección",
+        "fr-FR": "Réminiscence",
+        "id-ID": "Reminiscence",
+        "ja-JP": "辿る記憶",
+        "ko-KR": "추억 회상",
+        "pt-BR": "Reminiscência",
+        "ru-RU": "Образ прошлого",
+        "th-TH": "Reminiscence",
+        "vi-VN": "Tìm Về Ký Ức"
+      },
+      "thumbnail_uri": "icon/light_cone/20022.png"
+    },
+    {
+      "id": "20023",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "嗤笑",
+        "zh-CN": "嗤笑",
+        "de-DE": "Höhnisches Lachen",
+        "en-US": "Sneering",
+        "es-419": "Risita burlona",
+        "fr-FR": "Ricanement",
+        "id-ID": "Sneering",
+        "ja-JP": "嗤笑",
+        "ko-KR": "비웃음",
+        "pt-BR": "Zombaria",
+        "ru-RU": "Насмешка",
+        "th-TH": "Sneering",
+        "vi-VN": "Cười Nhạo"
+      },
+      "thumbnail_uri": "icon/light_cone/20023.png"
+    },
+    {
+      "id": "20024",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "殘淚",
+        "zh-CN": "残泪",
+        "de-DE": "Verweilende Träne",
+        "en-US": "Lingering Tear",
+        "es-419": "Las lágrimas que quedan",
+        "fr-FR": "Larmes persistantes",
+        "id-ID": "Lingering Tears",
+        "ja-JP": "残涙",
+        "ko-KR": "눈물의 흔적",
+        "pt-BR": "Lágrima Persistente",
+        "ru-RU": "Безудержные слёзы",
+        "th-TH": "Lingering Tear",
+        "vi-VN": "Lệ Tàn"
+      },
+      "thumbnail_uri": "icon/light_cone/20024.png"
+    },
+    {
+      "id": "21000",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "一場術後對話",
+        "zh-CN": "一场术后对话",
+        "de-DE": "Ein Gespräch nach der OP",
+        "en-US": "Post-Op Conversation",
+        "es-419": "Conversación en el postoperatorio",
+        "fr-FR": "Conversation post-opératoire",
+        "id-ID": "Post-Op Conversation",
+        "ja-JP": "手術後の会話",
+        "ko-KR": "수술 후의 대화",
+        "pt-BR": "Conversa Pós-Operatória",
+        "ru-RU": "Беседа после операции",
+        "th-TH": "Post-Op Conversation",
+        "vi-VN": "Buổi Trò Chuyện Hậu Phẫu"
+      },
+      "thumbnail_uri": "icon/light_cone/21000.png"
+    },
+    {
+      "id": "21001",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "晚安與睡顏",
+        "zh-CN": "晚安与睡颜",
+        "de-DE": "Gute Nacht, schlaf schön",
+        "en-US": "Good Night and Sleep Well",
+        "es-419": "Buenas noches, que duermas bien",
+        "fr-FR": "Bonne nuit et dors bien",
+        "id-ID": "Good Night and Sleep Well",
+        "ja-JP": "おやすみなさいと寝顔",
+        "ko-KR": "밤 인사와 잠든 얼굴",
+        "pt-BR": "Boa Noite e Durma Bem",
+        "ru-RU": "Спокойной ночи и мирного сна",
+        "th-TH": "Good Night and Sleep Well",
+        "vi-VN": "Chúc Ngủ Ngon"
+      },
+      "thumbnail_uri": "icon/light_cone/21001.png"
+    },
+    {
+      "id": "21002",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "餘生的第一天",
+        "zh-CN": "余生的第一天",
+        "de-DE": "Der erste Tag meines neuen Lebens",
+        "en-US": "Day One of My New Life",
+        "es-419": "El primer día del resto de mi vida",
+        "fr-FR": "Premier jour de ma nouvelle vie",
+        "id-ID": "Day One of My New Life",
+        "ja-JP": "余生の初日",
+        "ko-KR": "여생의 첫날",
+        "pt-BR": "Primeiro Dia da Minha Vida Nova",
+        "ru-RU": "Первый день моей новой жизни",
+        "th-TH": "Day One of My New Life",
+        "vi-VN": "Ngày Đầu Tiên"
+      },
+      "thumbnail_uri": "icon/light_cone/21002.png"
+    },
+    {
+      "id": "21003",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "唯有沉默",
+        "zh-CN": "唯有沉默",
+        "de-DE": "Nur die Stille bleibt",
+        "en-US": "Only Silence Remains",
+        "es-419": "Solo queda silencio",
+        "fr-FR": "Seul le silence subsiste",
+        "id-ID": "Only Silence Remains",
+        "ja-JP": "沈黙のみ",
+        "ko-KR": "침묵만이",
+        "pt-BR": "Apenas o Silêncio Sobrou",
+        "ru-RU": "Остаётся лишь тишина",
+        "th-TH": "Only Silence Remains",
+        "vi-VN": "Sự Trầm Mặc Duy Nhất"
+      },
+      "thumbnail_uri": "icon/light_cone/21003.png"
+    },
+    {
+      "id": "21004",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "記憶中的模樣",
+        "zh-CN": "记忆中的模样",
+        "de-DE": "Erinnerungen an die Vergangenheit",
+        "en-US": "Memories of the Past",
+        "es-419": "Imagen en el recuerdo",
+        "fr-FR": "Souvenirs du passé",
+        "id-ID": "Memories of the Past",
+        "ja-JP": "記憶の中の姿",
+        "ko-KR": "기억 속 모습",
+        "pt-BR": "Memórias do Passado",
+        "ru-RU": "Воспоминания о прошлом",
+        "th-TH": "Memories of the Past",
+        "vi-VN": "Dáng Hình Trong Ký Ức"
+      },
+      "thumbnail_uri": "icon/light_cone/21004.png"
+    },
+    {
+      "id": "21005",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "鼴鼠黨歡迎你",
+        "zh-CN": "鼹鼠党欢迎你",
+        "de-DE": "Die Maulwürfe heißen dich willkommen",
+        "en-US": "The Moles Welcome You",
+        "es-419": "Los Topos te dan la bienvenida",
+        "fr-FR": "Bienvenue chez les Taupes",
+        "id-ID": "The Moles Welcome You",
+        "ja-JP": "モグラ党へようこそ",
+        "ko-KR": "두더지파가 환영해",
+        "pt-BR": "As Toupeiras Te Dão Boas-vindas",
+        "ru-RU": "Кроты приветствуют тебя",
+        "th-TH": "The Moles Welcome You",
+        "vi-VN": "Băng Chuột Chũi Hoan Nghênh"
+      },
+      "thumbnail_uri": "icon/light_cone/21005.png"
+    },
+    {
+      "id": "21006",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "「我」的誕生",
+        "zh-CN": "「我」的诞生",
+        "de-DE": "Die Geburt des Selbst",
+        "en-US": "The Birth of the Self",
+        "es-419": "El nacimiento del yo",
+        "fr-FR": "La naissance du moi",
+        "id-ID": "The Birth of the Self",
+        "ja-JP": "「私」の誕生",
+        "ko-KR": "「나」의 탄생",
+        "pt-BR": "Meu Próprio Nascimento",
+        "ru-RU": "Зарождение себя",
+        "th-TH": "The Birth of the Self",
+        "vi-VN": "Sự Ra Đời Của \"Tôi\""
+      },
+      "thumbnail_uri": "icon/light_cone/21006.png"
+    },
+    {
+      "id": "21007",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "同一種心情",
+        "zh-CN": "同一种心情",
+        "de-DE": "Gefühl der Gemeinsamkeit",
+        "en-US": "Shared Feeling",
+        "es-419": "Sentimiento compartido",
+        "fr-FR": "Sentiment partagé",
+        "id-ID": "Shared Feeling",
+        "ja-JP": "同じ気持ち",
+        "ko-KR": "같은 심정",
+        "pt-BR": "Sentimento Compartilhado",
+        "ru-RU": "Общие чувства",
+        "th-TH": "Shared Feeling",
+        "vi-VN": "Cùng Một Tâm Trạng"
+      },
+      "thumbnail_uri": "icon/light_cone/21007.png"
+    },
+    {
+      "id": "21008",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "獵物的視線",
+        "zh-CN": "猎物的视线",
+        "de-DE": "Die Augen der Beute",
+        "en-US": "Eyes of the Prey",
+        "es-419": "Visión de presa",
+        "fr-FR": "Les yeux de la proie",
+        "id-ID": "Eyes of the Prey",
+        "ja-JP": "獲物の視線",
+        "ko-KR": "사냥감의 시선",
+        "pt-BR": "Olhos da Presa",
+        "ru-RU": "Взгляд жертвы",
+        "th-TH": "Eyes of the Prey",
+        "vi-VN": "Tầm Mắt Của Con Mồi"
+      },
+      "thumbnail_uri": "icon/light_cone/21008.png"
+    },
+    {
+      "id": "21009",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "朗道的選擇",
+        "zh-CN": "朗道的选择",
+        "de-DE": "Landaus Wahl",
+        "en-US": "Landau's Choice",
+        "es-419": "La elección de Landau",
+        "fr-FR": "Le choix de Landau",
+        "id-ID": "Landau's Choice",
+        "ja-JP": "ランドゥーの選択",
+        "ko-KR": "랜도의 선택",
+        "pt-BR": "A Escolha dos Landau",
+        "ru-RU": "Выбор Ландау",
+        "th-TH": "Landau's Choice",
+        "vi-VN": "Sự Lựa Chọn Của Landau"
+      },
+      "thumbnail_uri": "icon/light_cone/21009.png"
+    },
+    {
+      "id": "21010",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "論劍",
+        "zh-CN": "论剑",
+        "de-DE": "Schwertkampf",
+        "en-US": "Swordplay",
+        "es-419": "Juego de espadas",
+        "fr-FR": "Jeu d'épée",
+        "id-ID": "Swordplay",
+        "ja-JP": "論剣",
+        "ko-KR": "논검",
+        "pt-BR": "Jogo de Espadas",
+        "ru-RU": "Фехтование",
+        "th-TH": "Swordplay",
+        "vi-VN": "Luận Kiếm"
+      },
+      "thumbnail_uri": "icon/light_cone/21010.png"
+    },
+    {
+      "id": "21011",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "與行星相會",
+        "zh-CN": "与行星相会",
+        "de-DE": "Planetarisches Rendezvous",
+        "en-US": "Planetary Rendezvous",
+        "es-419": "Encuentro planetario",
+        "fr-FR": "Rendez-vous avec les planètes",
+        "id-ID": "Planetary Rendezvous",
+        "ja-JP": "惑星との出会い",
+        "ko-KR": "행성과의 만남",
+        "pt-BR": "Encontro Planetário",
+        "ru-RU": "Свидание со звёздами",
+        "th-TH": "Planetary Rendezvous",
+        "vi-VN": "Điểm Hẹn Hành Tinh"
+      },
+      "thumbnail_uri": "icon/light_cone/21011.png"
+    },
+    {
+      "id": "21012",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "秘密誓心",
+        "zh-CN": "秘密誓心",
+        "de-DE": "Ein geheimes Gelübde",
+        "en-US": "A Secret Vow",
+        "es-419": "Juramento secreto",
+        "fr-FR": "Vœu secret",
+        "id-ID": "A Secret Vow",
+        "ja-JP": "秘密の誓い",
+        "ko-KR": "비밀 맹세",
+        "pt-BR": "Um Voto Secreto",
+        "ru-RU": "Тайная клятва",
+        "th-TH": "A Secret Vow",
+        "vi-VN": "Lời Thề Bí Mật"
+      },
+      "thumbnail_uri": "icon/light_cone/21012.png"
+    },
+    {
+      "id": "21013",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "別讓世界靜下來",
+        "zh-CN": "别让世界静下来",
+        "de-DE": "Die Welt in Aufruhr versetzen",
+        "en-US": "Make the World Clamor",
+        "es-419": "Que el mundo clame",
+        "fr-FR": "Clameur du monde",
+        "id-ID": "Make the World Clamor",
+        "ja-JP": "この世界に喧噪を",
+        "ko-KR": "세상을 진정시키지 마",
+        "pt-BR": "Faça o Mundo Clamar",
+        "ru-RU": "Пусть мир не стихает",
+        "th-TH": "Make the World Clamor",
+        "vi-VN": "Đừng Để Thế Giới Lạnh Lẽo"
+      },
+      "thumbnail_uri": "icon/light_cone/21013.png"
+    },
+    {
+      "id": "21014",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "此時恰好",
+        "zh-CN": "此时恰好",
+        "de-DE": "Perfektes Timing",
+        "en-US": "Perfect Timing",
+        "es-419": "El momento oportuno",
+        "fr-FR": "Timing parfait",
+        "id-ID": "Perfect Timing",
+        "ja-JP": "今が丁度",
+        "ko-KR": "알맞은 타이밍",
+        "pt-BR": "Momento Perfeito",
+        "ru-RU": "Идеальное время",
+        "th-TH": "Perfect Timing",
+        "vi-VN": "Vừa Đúng Lúc"
+      },
+      "thumbnail_uri": "icon/light_cone/21014.png"
+    },
+    {
+      "id": "21015",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "決心如汗珠般閃耀",
+        "zh-CN": "决心如汗珠般闪耀",
+        "de-DE": "Die Entschlusskraft glitzert als Schweißperlen",
+        "en-US": "Resolution Shines As Pearls of Sweat",
+        "es-419": "Determinación reluciente",
+        "fr-FR": "Résolution brillante",
+        "id-ID": "Resolution Shines As Pearls of Sweat",
+        "ja-JP": "決意は汗のように輝く",
+        "ko-KR": "땀방울처럼 빛나는 결심",
+        "pt-BR": "A Determinação Brilha Como Gotas de Suor",
+        "ru-RU": "Решимость блестит подобно жемчужинам пота",
+        "th-TH": "Resolution Shines As Pearls of Sweat",
+        "vi-VN": "Sự Quyết Tâm Như Giọt Mồ Hôi Lấp Lánh"
+      },
+      "thumbnail_uri": "icon/light_cone/21015.png"
+    },
+    {
+      "id": "21016",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "宇宙市場趨勢",
+        "zh-CN": "宇宙市场趋势",
+        "de-DE": "Trend des universellen Markts",
+        "en-US": "Trend of the Universal Market",
+        "es-419": "Tendencias del mercado universal",
+        "fr-FR": "Tendance du marché cosmique",
+        "id-ID": "Trend of the Universal Market",
+        "ja-JP": "星間市場のトレンド",
+        "ko-KR": "우주 시장 동향",
+        "pt-BR": "Tendência do Mercado Universal",
+        "ru-RU": "Тренд галактического рынка",
+        "th-TH": "Trend of the Universal Market",
+        "vi-VN": "Xu Hướng Thị Trường Vũ Trụ"
+      },
+      "thumbnail_uri": "icon/light_cone/21016.png"
+    },
+    {
+      "id": "21017",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "按個追蹤吧！",
+        "zh-CN": "点个关注吧！",
+        "de-DE": "Abonniere für mehr!",
+        "en-US": "Subscribe for More!",
+        "es-419": "¡Suscríbanse a mi canal!",
+        "fr-FR": "Abonnez-vous !",
+        "id-ID": "Subscribe for More!",
+        "ja-JP": "フォローして！",
+        "ko-KR": "팔로우를 부탁해!",
+        "pt-BR": "Inscreva-se Para Mais!",
+        "ru-RU": "Больше подписок!",
+        "th-TH": "Subscribe for More!",
+        "vi-VN": "Hãy Theo Dõi Nào!"
+      },
+      "thumbnail_uri": "icon/light_cone/21017.png"
+    },
+    {
+      "id": "21018",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "舞！舞！舞！",
+        "zh-CN": "舞！舞！舞！",
+        "de-DE": "Tanz! Tanz! Tanz!",
+        "en-US": "Dance! Dance! Dance!",
+        "es-419": "¡A bailar!",
+        "fr-FR": "Ça n'arrête pas de danser !",
+        "id-ID": "Dance! Dance! Dance!",
+        "ja-JP": "ダンス！ダンス！ダンス！",
+        "ko-KR": "댄스! 댄스! 댄스!",
+        "pt-BR": "Dance! Dance! Dance!",
+        "ru-RU": "Танцуй! Танцуй! Танцуй!",
+        "th-TH": "Dance! Dance! Dance!",
+        "vi-VN": "Múa! Múa! Múa!"
+      },
+      "thumbnail_uri": "icon/light_cone/21018.png"
+    },
+    {
+      "id": "21019",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "在藍天下",
+        "zh-CN": "在蓝天下",
+        "de-DE": "Unter dem blauen Himmel",
+        "en-US": "Under the Blue Sky",
+        "es-419": "Bajo el cielo azul",
+        "fr-FR": "Sous le ciel bleu",
+        "id-ID": "Under the Blue Sky",
+        "ja-JP": "青空の下で",
+        "ko-KR": "푸른 하늘 아래",
+        "pt-BR": "Sob o Céu Azul",
+        "ru-RU": "Под голубым небом",
+        "th-TH": "Under the Blue Sky",
+        "vi-VN": "Dưới Bầu Trời Xanh"
+      },
+      "thumbnail_uri": "icon/light_cone/21019.png"
+    },
+    {
+      "id": "21020",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "天才們的休憩",
+        "zh-CN": "天才们的休憩",
+        "de-DE": "Die Rast der Genies",
+        "en-US": "Geniuses' Repose",
+        "es-419": "El reposo de los genios",
+        "fr-FR": "Repos des génies",
+        "id-ID": "Geniuses' Repose",
+        "ja-JP": "天才たちの休息",
+        "ko-KR": "천재들의 휴식",
+        "pt-BR": "Repouso dos Gênios",
+        "ru-RU": "Отдых гениев",
+        "th-TH": "Geniuses' Repose",
+        "vi-VN": "Sự Nghỉ Ngơi Của Thiên Tài"
+      },
+      "thumbnail_uri": "icon/light_cone/21020.png"
+    },
+    {
+      "id": "21021",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "等價交換",
+        "zh-CN": "等价交换",
+        "de-DE": "Quid pro quo",
+        "en-US": "Quid Pro Quo",
+        "es-419": "Intercambio equivalente",
+        "fr-FR": "Échange de bons procédés",
+        "id-ID": "Quid Pro Quo",
+        "ja-JP": "等価交換",
+        "ko-KR": "등가교환",
+        "pt-BR": "Quid Pro Quo",
+        "ru-RU": "Равноценный обмен",
+        "th-TH": "Quid Pro Quo",
+        "vi-VN": "Đổi Ngang Giá"
+      },
+      "thumbnail_uri": "icon/light_cone/21021.png"
+    },
+    {
+      "id": "21022",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "延長記號",
+        "zh-CN": "延长记号",
+        "de-DE": "Fermate",
+        "en-US": "Fermata",
+        "es-419": "Calderón",
+        "fr-FR": "Point d'orgue",
+        "id-ID": "Fermata",
+        "ja-JP": "フェルマータ",
+        "ko-KR": "페르마타",
+        "pt-BR": "Fermata",
+        "ru-RU": "Фермата",
+        "th-TH": "Fermata",
+        "vi-VN": "Ký Hiệu Kéo Dài"
+      },
+      "thumbnail_uri": "icon/light_cone/21022.png"
+    },
+    {
+      "id": "21023",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "我們是地火",
+        "zh-CN": "我们是地火",
+        "de-DE": "Wir sind Wildfeuer",
+        "en-US": "We Are Wildfire",
+        "es-419": "Somos Llamarada",
+        "fr-FR": "On est les Feux sauvages",
+        "id-ID": "We Are Wildfire",
+        "ja-JP": "我ら地炎",
+        "ko-KR": "우리는 와일드 파이어",
+        "pt-BR": "Somos Fogo Vivo",
+        "ru-RU": "Мы - Дикий Огонь",
+        "th-TH": "We Are Wildfire",
+        "vi-VN": "Chúng Ta Là Lửa Ngầm"
+      },
+      "thumbnail_uri": "icon/light_cone/21023.png"
+    },
+    {
+      "id": "21024",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "春水初生",
+        "zh-CN": "春水初生",
+        "de-DE": "Flüsse plätschern im Frühling",
+        "en-US": "River Flows in Spring",
+        "es-419": "El río nace en primavera",
+        "fr-FR": "Une rivière au printemps",
+        "id-ID": "River Flows in Spring",
+        "ja-JP": "春水に初生する",
+        "ko-KR": "움트는 봄물",
+        "pt-BR": "O Rio Corre na Primavera",
+        "ru-RU": "Весенние потоки рек",
+        "th-TH": "River Flows in Spring",
+        "vi-VN": "Làn Nước Xuân Xuất Hiện"
+      },
+      "thumbnail_uri": "icon/light_cone/21024.png"
+    },
+    {
+      "id": "21025",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "過往未來",
+        "zh-CN": "过往未来",
+        "de-DE": "Vergangenheit und Zukunft",
+        "en-US": "Past and Future",
+        "es-419": "El pasado y el futuro",
+        "fr-FR": "Passé et futur",
+        "id-ID": "Past and Future",
+        "ja-JP": "過去と未来",
+        "ko-KR": "과거와 미래",
+        "pt-BR": "Passado e Futuro",
+        "ru-RU": "Прошлое и будущее",
+        "th-TH": "Past and Future",
+        "vi-VN": "Quá Khứ Tương Lai"
+      },
+      "thumbnail_uri": "icon/light_cone/21025.png"
+    },
+    {
+      "id": "21026",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "汪！散步時間！",
+        "zh-CN": "汪！散步时间！",
+        "de-DE": "Wuff! Zeit zum Laufen!",
+        "en-US": "Woof! Walk Time!",
+        "es-419": "¡Guau! ¡Hora de pasear!",
+        "fr-FR": "Ouaf ! C'est l'heure de la promenade !",
+        "id-ID": "Woof! Walk Time!",
+        "ja-JP": "ワン！散歩の時間！",
+        "ko-KR": "멍! 산책 시간!",
+        "pt-BR": "Au! Hora de Passear!",
+        "ru-RU": "Гав! Время прогулок!",
+        "th-TH": "Woof! Walk Time!",
+        "vi-VN": "Gâu! Thời Gian Tản Bộ"
+      },
+      "thumbnail_uri": "icon/light_cone/21026.png"
+    },
+    {
+      "id": "21027",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "早餐的儀式感",
+        "zh-CN": "早餐的仪式感",
+        "de-DE": "Die Ernsthaftigkeit des Frühstücks",
+        "en-US": "The Seriousness of Breakfast",
+        "es-419": "La solemnidad del desayuno",
+        "fr-FR": "Le petit-déjeuner, c'est sacré",
+        "id-ID": "The Seriousness of Breakfast",
+        "ja-JP": "朝食の儀式感",
+        "ko-KR": "느낌 있는 아침 식사 루틴",
+        "pt-BR": "A Solenidade do Café da Manhã",
+        "ru-RU": "Важность завтрака",
+        "th-TH": "The Seriousness of Breakfast",
+        "vi-VN": "Bữa Sáng Đúng Điệu"
+      },
+      "thumbnail_uri": "icon/light_cone/21027.png"
+    },
+    {
+      "id": "21028",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "暖夜不會漫長",
+        "zh-CN": "暖夜不会漫长",
+        "de-DE": "Warme Nächte dauern nicht lange",
+        "en-US": "Warmth Shortens Cold Nights",
+        "es-419": "Las noches cálidas no duran",
+        "fr-FR": "Chaleur au cœur de la nuit froide",
+        "id-ID": "Warmth Shortens Cold Nights",
+        "ja-JP": "暖かい夜は長くない",
+        "ko-KR": "따듯한 밤은 길지 않고",
+        "pt-BR": "O Calor Encurta as Noites Geladas",
+        "ru-RU": "Холодные ночи короче, когда ты рядом",
+        "th-TH": "Warmth Shortens Cold Nights",
+        "vi-VN": "Đêm Ấm Sẽ Chóng Qua"
+      },
+      "thumbnail_uri": "icon/light_cone/21028.png"
+    },
+    {
+      "id": "21029",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "後會有期",
+        "zh-CN": "后会有期",
+        "de-DE": "Wir werden uns wiedersehen",
+        "en-US": "We Will Meet Again",
+        "es-419": "Volveremos a encontrarnos",
+        "fr-FR": "Ce n'est que partie remise",
+        "id-ID": "We Will Meet Again",
+        "ja-JP": "またお会いしましょう",
+        "ko-KR": "훗날 기약",
+        "pt-BR": "Ainda nos Veremos de Novo",
+        "ru-RU": "Мы ещё встретимся",
+        "th-TH": "We Will Meet Again",
+        "vi-VN": "Hẹn Gặp Lại"
+      },
+      "thumbnail_uri": "icon/light_cone/21029.png"
+    },
+    {
+      "id": "21030",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "這就是我啦！",
+        "zh-CN": "这就是我啦！",
+        "de-DE": "Das bin ich!",
+        "en-US": "This Is Me!",
+        "es-419": "¡Así soy yo!",
+        "fr-FR": "C'est moi !",
+        "id-ID": "This Is Me!",
+        "ja-JP": "これがウチだよ！",
+        "ko-KR": "이게 바로 나야!",
+        "pt-BR": "Essa Sou Eu!",
+        "ru-RU": "Это я!",
+        "th-TH": "This Is Me!",
+        "vi-VN": "Đó Chính Là Tôi!"
+      },
+      "thumbnail_uri": "icon/light_cone/21030.png"
+    },
+    {
+      "id": "21031",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "重返幽冥",
+        "zh-CN": "重返幽冥",
+        "de-DE": "Rückkehr in die Dunkelheit",
+        "en-US": "Return to Darkness",
+        "es-419": "Regreso a la oscuridad",
+        "fr-FR": "Retour aux ténèbres",
+        "id-ID": "Return to Darkness",
+        "ja-JP": "幽冥に帰す",
+        "ko-KR": "또다시 저승으로",
+        "pt-BR": "Retorno à Escuridão",
+        "ru-RU": "Назад во тьму",
+        "th-TH": "Return to Darkness",
+        "vi-VN": "U Tối Trở Lại"
+      },
+      "thumbnail_uri": "icon/light_cone/21031.png"
+    },
+    {
+      "id": "21032",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "鏤月裁雲之意",
+        "zh-CN": "镂月裁云之意",
+        "de-DE": "Den Mond schnitzen, die Wolken weben",
+        "en-US": "Carve the Moon, Weave the Clouds",
+        "es-419": "Esculpir la luna y tejer las nubes",
+        "fr-FR": "Nuages taillés dans la lune",
+        "id-ID": "Carve the Moon, Weave the Clouds",
+        "ja-JP": "彫月裁雲の意",
+        "ko-KR": "누월재운의 뜻",
+        "pt-BR": "Esculpindo a Lua, Tecendo as Nuvens",
+        "ru-RU": "Вырезать луну и кроить облака",
+        "th-TH": "Carve the Moon, Weave the Clouds",
+        "vi-VN": "Khắc Lên Ánh Trăng"
+      },
+      "thumbnail_uri": "icon/light_cone/21032.png"
+    },
+    {
+      "id": "21033",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "無處可逃",
+        "zh-CN": "无处可逃",
+        "de-DE": "Nirgends zu fliehen",
+        "en-US": "Nowhere to Run",
+        "es-419": "Sin escapatoria",
+        "fr-FR": "Sans échappatoire",
+        "id-ID": "Nowhere to Run",
+        "ja-JP": "逃げ場なし",
+        "ko-KR": "도망칠 곳은 없다",
+        "pt-BR": "Sem Escapatória",
+        "ru-RU": "Бежать некуда",
+        "th-TH": "Nowhere to Run",
+        "vi-VN": "Không Nơi Ẩn Náu"
+      },
+      "thumbnail_uri": "icon/light_cone/21033.png"
+    },
+    {
+      "id": "21034",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "今日亦是和平的一日",
+        "zh-CN": "今日亦是和平的一日",
+        "de-DE": "Heute ist wieder ein friedlicher Tag",
+        "en-US": "Today Is Another Peaceful Day",
+        "es-419": "Hoy es otro día tranquilo",
+        "fr-FR": "Encore une belle journée qui s'annonce",
+        "id-ID": "Today Is Another Peaceful Day",
+        "ja-JP": "今日も平和な一日",
+        "ko-KR": "오늘도 평화로운 하루",
+        "pt-BR": "Hoje é Mais um Dia de Paz",
+        "ru-RU": "Сегодня тоже мирный день",
+        "th-TH": "Today Is Another Peaceful Day",
+        "vi-VN": "Hôm Nay Là Ngày Yên Lành"
+      },
+      "thumbnail_uri": "icon/light_cone/21034.png"
+    },
+    {
+      "id": "21035",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "何物為真",
+        "zh-CN": "何物为真",
+        "de-DE": "Sache der Wahrheit",
+        "en-US": "What Is Real?",
+        "es-419": "Cuestión de verdad",
+        "fr-FR": "Réalité et faux-semblants",
+        "id-ID": "What Is Real?",
+        "ja-JP": "何が真か",
+        "ko-KR": "무엇이 진실인가",
+        "pt-BR": "O Que É Real?",
+        "ru-RU": "Что есть реальность?",
+        "th-TH": "What Is Real?",
+        "vi-VN": "Đâu Là Thật?"
+      },
+      "thumbnail_uri": "icon/light_cone/21035.png"
+    },
+    {
+      "id": "21036",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "美夢小鎮大冒險",
+        "zh-CN": "美梦小镇大冒险",
+        "de-DE": "Abenteuer in Traumstadt",
+        "en-US": "Dreamville Adventure",
+        "es-419": "Aventuras en Villa Ensueño",
+        "fr-FR": "Aventure à Rêvopolis",
+        "id-ID": "Dreamville Adventure",
+        "ja-JP": "ドリームタウンの大冒険",
+        "ko-KR": "좋은꿈 마을 대모험",
+        "pt-BR": "Aventura de Sonhópolis",
+        "ru-RU": "Приключения Грёзавиля",
+        "th-TH": "Dreamville Adventure",
+        "vi-VN": "Chuyến Thám Hiểm Thị Trấn Mộng Đẹp"
+      },
+      "thumbnail_uri": "icon/light_cone/21036.png"
+    },
+    {
+      "id": "21037",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "最後的贏家",
+        "zh-CN": "最后的赢家",
+        "de-DE": "Endgültiger Sieger",
+        "en-US": "Final Victor",
+        "es-419": "Ganador final",
+        "fr-FR": "Pari gagnant",
+        "id-ID": "Final Victor",
+        "ja-JP": "最後の勝者",
+        "ko-KR": "최후의 승자",
+        "pt-BR": "O Último Vencedor",
+        "ru-RU": "Единственный победитель",
+        "th-TH": "Final Victor",
+        "vi-VN": "Người Chiến Thắng Cuối Cùng"
+      },
+      "thumbnail_uri": "icon/light_cone/21037.png"
+    },
+    {
+      "id": "21038",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "在火的遠處",
+        "zh-CN": "在火的远处",
+        "de-DE": "Feuer in der Ferne",
+        "en-US": "Flames Afar",
+        "es-419": "Lejos del fuego",
+        "fr-FR": "Flammes lointaines",
+        "id-ID": "Flames Afar",
+        "ja-JP": "烈火の彼方",
+        "ko-KR": "불의 먼 곳에서",
+        "pt-BR": "Chamas Distantes",
+        "ru-RU": "Вдали от огня",
+        "th-TH": "Flames Afar",
+        "vi-VN": "Ở Nơi Xa Ngọn Lửa"
+      },
+      "thumbnail_uri": "icon/light_cone/21038.png"
+    },
+    {
+      "id": "21039",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "織造命運之線",
+        "zh-CN": "织造命运之线",
+        "de-DE": "Schicksalsfaden",
+        "en-US": "Destiny's Threads Forewoven",
+        "es-419": "Los hilos del destino",
+        "fr-FR": "Fils du destin",
+        "id-ID": "Destiny's Threads Forewoven",
+        "ja-JP": "運命を紡ぐ糸",
+        "ko-KR": "운명의 실을 엮다",
+        "pt-BR": "Fios Forjados do Destino",
+        "ru-RU": "Плетение нитей судьбы",
+        "th-TH": "Destiny's Threads Forewoven",
+        "vi-VN": "Dây Thêu Dệt Vận Mệnh"
+      },
+      "thumbnail_uri": "icon/light_cone/21039.png"
+    },
+    {
+      "id": "21040",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "銀河淪陷日",
+        "zh-CN": "银河沦陷日",
+        "de-DE": "Tag des kosmischen Kollapses",
+        "en-US": "The Day The Cosmos Fell",
+        "es-419": "Día del colapso cósmico",
+        "fr-FR": "Le jour de l'effondrement du cosmos",
+        "id-ID": "The Day The Cosmos Fell",
+        "ja-JP": "銀河が陥落した日",
+        "ko-KR": "은하 함락의 날",
+        "pt-BR": "O Dia em que o Cosmos Caiu",
+        "ru-RU": "День падения вселенной",
+        "th-TH": "The Day The Cosmos Fell",
+        "vi-VN": "Ngày Ngân Hà Sụp Đổ"
+      },
+      "thumbnail_uri": "icon/light_cone/21040.png"
+    },
+    {
+      "id": "21041",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "好戲開演",
+        "zh-CN": "好戏开演",
+        "de-DE": "Vorhang auf",
+        "en-US": "It's Showtime",
+        "es-419": "Arriba el telón",
+        "fr-FR": "Que le spectacle commence",
+        "id-ID": "It's Showtime",
+        "ja-JP": "ショーの始まり",
+        "ko-KR": "쇼타임",
+        "pt-BR": "É Hora do Show",
+        "ru-RU": "Шоу начинается",
+        "th-TH": "It's Showtime",
+        "vi-VN": "Vai Diễn Bắt Đầu"
+      },
+      "thumbnail_uri": "icon/light_cone/21041.png"
+    },
+    {
+      "id": "21042",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "銘記於心的約定",
+        "zh-CN": "铭记于心的约定",
+        "de-DE": "Verewigtes Versprechen",
+        "en-US": "Indelible Promise",
+        "es-419": "Promesa grabada",
+        "fr-FR": "Promesse indélébile",
+        "id-ID": "Indelible Promise",
+        "ja-JP": "心に刻まれた約束",
+        "ko-KR": "마음에 새긴 약속",
+        "pt-BR": "Promessa Indelével",
+        "ru-RU": "Хранящееся в сердце обещание",
+        "th-TH": "Indelible Promise",
+        "vi-VN": "Ước Hẹn Khắc Ghi"
+      },
+      "thumbnail_uri": "icon/light_cone/21042.png"
+    },
+    {
+      "id": "21043",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "兩個人的演唱會",
+        "zh-CN": "两个人的演唱会",
+        "de-DE": "Konzert für zwei",
+        "en-US": "Concert for Two",
+        "es-419": "Concierto para dos",
+        "fr-FR": "Concert pour deux",
+        "id-ID": "Concert for Two",
+        "ja-JP": "二人だけのコンサート",
+        "ko-KR": "두 사람의 콘서트",
+        "pt-BR": "Concerto para Dois",
+        "ru-RU": "Концерт для двоих",
+        "th-TH": "Concert for Two",
+        "vi-VN": "Buổi Hòa Nhạc Hai Người"
+      },
+      "thumbnail_uri": "icon/light_cone/21043.png"
+    },
+    {
+      "id": "21044",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "無邊曼舞",
+        "zh-CN": "无边曼舞",
+        "de-DE": "Grenzenloser Tanz",
+        "en-US": "Boundless Choreo",
+        "es-419": "Tango ilimitado",
+        "fr-FR": "Danse endiablée",
+        "id-ID": "Boundless Choreo",
+        "ja-JP": "終わりなき舞踏",
+        "ko-KR": "끝없는 춤",
+        "pt-BR": "Dança Ilimitada",
+        "ru-RU": "Безграничный танец",
+        "th-TH": "Boundless Choreo",
+        "vi-VN": "Vũ Điệu Vô Biên"
+      },
+      "thumbnail_uri": "icon/light_cone/21044.png"
+    },
+    {
+      "id": "21045",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "諧樂靜默之後",
+        "zh-CN": "谐乐静默之后",
+        "de-DE": "Nach dem Fall der Harmonie",
+        "en-US": "After the Charmony Fall",
+        "es-419": "Tras el silencio de La Armonía",
+        "fr-FR": "Après la chute",
+        "id-ID": "After the Charmony Fall",
+        "ja-JP": "調和が沈黙した後",
+        "ko-KR": "조화가 침묵한 후",
+        "pt-BR": "Depois que a Harmonia se Dissipa",
+        "ru-RU": "После затишья Гармонии",
+        "th-TH": "After the Charmony Fall",
+        "vi-VN": "Sau Sự Im Lặng Hài Hòa"
+      },
+      "thumbnail_uri": "icon/light_cone/21045.png"
+    },
+    {
+      "id": "21046",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "芳華待灼",
+        "zh-CN": "芳华待灼",
+        "de-DE": "Jugend in Erwartung der Entflammung",
+        "en-US": "Poised to Bloom",
+        "es-419": "Juventud por florecer",
+        "fr-FR": "Portrait de la jeune fille en fleurs",
+        "id-ID": "Poised to Bloom",
+        "ja-JP": "美しき華よ今咲かん",
+        "ko-KR": "피어나길 기다리는 꽃",
+        "pt-BR": "Prestes a Florescer",
+        "ru-RU": "Расцвет юности",
+        "th-TH": "Poised to Bloom",
+        "vi-VN": "Tuổi Hoa Chờ Nở Rộ"
+      },
+      "thumbnail_uri": "icon/light_cone/21046.png"
+    },
+    {
+      "id": "21047",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "黑夜如影隨行",
+        "zh-CN": "黑夜如影随行",
+        "de-DE": "Die Nacht der langen Schatten",
+        "en-US": "Shadowed by Night",
+        "es-419": "La sombra de la noche",
+        "fr-FR": "Nuit des ombres",
+        "id-ID": "Shadowed by Night",
+        "ja-JP": "夜は影のように付き纏う",
+        "ko-KR": "그림자처럼 뒤따르는 밤",
+        "pt-BR": "Sombreado pela Noite",
+        "ru-RU": "Скрытый в ночной тени",
+        "th-TH": "Shadowed by Night",
+        "vi-VN": "Bóng Tối Đồng Hành"
+      },
+      "thumbnail_uri": "icon/light_cone/21047.png"
+    },
+    {
+      "id": "21048",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "夢的蒙太奇",
+        "zh-CN": "梦的蒙太奇",
+        "de-DE": "Traummontage",
+        "en-US": "Dream's Montage",
+        "es-419": "Montaje de sueños",
+        "fr-FR": "Montage du rêve",
+        "id-ID": "Dream's Montage",
+        "ja-JP": "夢のモンタージュ",
+        "ko-KR": "꿈의 몽타주",
+        "pt-BR": "Montagem do Sonho",
+        "ru-RU": "Монтаж грёз",
+        "th-TH": "Dream's Montage",
+        "vi-VN": "Dựng Phim Trong Mơ"
+      },
+      "thumbnail_uri": "icon/light_cone/21048.png"
+    },
+    {
+      "id": "21050",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "勝利只在朝夕間",
+        "zh-CN": "胜利只在朝夕间",
+        "de-DE": "Sieg im Handumdrehen",
+        "en-US": "Victory In a Blink",
+        "es-419": "Victoria disputada",
+        "fr-FR": "Victoire éclair",
+        "id-ID": "Victory In a Blink",
+        "ja-JP": "瞬刻の勝機",
+        "ko-KR": "찰나에 결정되는 승리",
+        "pt-BR": "Vitória em Um Piscar de Olhos",
+        "ru-RU": "Скорая победа",
+        "th-TH": "Victory In a Blink",
+        "vi-VN": "Chiến Thắng Trong Chớp Mắt"
+      },
+      "thumbnail_uri": "icon/light_cone/21050.png"
+    },
+    {
+      "id": "21051",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "天才們的問候",
+        "zh-CN": "天才们的问候",
+        "de-DE": "Der Gruß der Genies",
+        "en-US": "Geniuses' Greetings",
+        "es-419": "Saludo entre genios",
+        "fr-FR": "Salutation des génies",
+        "id-ID": "Geniuses' Greetings",
+        "ja-JP": "天才たちの「挨拶」",
+        "ko-KR": "천재들의 안부 인사",
+        "pt-BR": "Saudações dos Gênios",
+        "ru-RU": "Привет от гениев",
+        "th-TH": "Geniuses' Greetings",
+        "vi-VN": "Lời Chào Hỏi Của Thiên Tài"
+      },
+      "thumbnail_uri": "icon/light_cone/21051.png"
+    },
+    {
+      "id": "21052",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "多流汗，少流淚",
+        "zh-CN": "多流汗，少流泪",
+        "de-DE": "Mehr Schwitzen, weniger Weinen",
+        "en-US": "Sweat Now, Cry Less",
+        "es-419": "Más sudor y menos lágrimas",
+        "fr-FR": "Transpire, tu pleureras moins",
+        "id-ID": "Sweat Now, Cry Less",
+        "ja-JP": "流すなら涙より汗",
+        "ko-KR": "땀은 많이, 눈물은 적게",
+        "pt-BR": "Suar Para Não Chorar",
+        "ru-RU": "Больше пота, меньше слёз",
+        "th-TH": "Sweat Now, Cry Less",
+        "vi-VN": "Đổ Mồ Hôi Nhiều, Rơi Nước Mắt Ít"
+      },
+      "thumbnail_uri": "icon/light_cone/21052.png"
+    },
+    {
+      "id": "21053",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "願旅途永遠坦然",
+        "zh-CN": "愿旅途永远坦然",
+        "de-DE": "Mögen Reisen für immer friedlich sein",
+        "en-US": "Journey, Forever Peaceful",
+        "es-419": "Que tu viaje sea siempre pacífico",
+        "fr-FR": "Une route à jamais paisible",
+        "id-ID": "Journey, Forever Peaceful",
+        "ja-JP": "旅が平穏であるように",
+        "ko-KR": "언제나 여정이 평탄하기를",
+        "pt-BR": "Jornada, Eternamente Pacífica",
+        "ru-RU": "Пусть твой путь всегда будет мирным",
+        "th-TH": "Journey, Forever Peaceful",
+        "vi-VN": "Mong Hành Trình Mãi Mãi Bình An"
+      },
+      "thumbnail_uri": "icon/light_cone/21053.png"
+    },
+    {
+      "id": "21054",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "故事的下一頁",
+        "zh-CN": "故事的下一页",
+        "de-DE": "Die nächste Seite der Geschichte",
+        "en-US": "The Story's Next Page",
+        "es-419": "La siguiente página de la historia",
+        "fr-FR": "Le prochain chapitre",
+        "id-ID": "The Story's Next Page",
+        "ja-JP": "物語をめくって",
+        "ko-KR": "이야기의 다음 페이지",
+        "pt-BR": "A Próxima Página da História",
+        "ru-RU": "Следующая страница истории",
+        "th-TH": "The Story's Next Page",
+        "vi-VN": "Trang Tiếp Theo Của Câu Chuyện"
+      },
+      "thumbnail_uri": "icon/light_cone/21054.png"
+    },
+    {
+      "id": "21055",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "直到明天的明天",
+        "zh-CN": "直到明天的明天",
+        "de-DE": "Bis zum Übermorgen",
+        "en-US": "Unto Tomorrow's Morrow",
+        "es-419": "Hasta pasado mañana",
+        "fr-FR": "Jusqu'au lendemain",
+        "id-ID": "Unto Tomorrow's Morrow",
+        "ja-JP": "明日の明日まで",
+        "ko-KR": "내일의 내일이 올 때까지",
+        "pt-BR": "Até o Amanhã do Amanhã",
+        "ru-RU": "Пока не наступит послезавтра",
+        "th-TH": "Unto Tomorrow's Morrow",
+        "vi-VN": "Cho Đến Ngày Mai Của Ngày Mai"
+      },
+      "thumbnail_uri": "icon/light_cone/21055.png"
+    },
+    {
+      "id": "21056",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "追逐風的時候",
+        "zh-CN": "追逐风的时候",
+        "de-DE": "Bei der Jagd nach dem Wind",
+        "en-US": "In Pursuit of the Wind",
+        "es-419": "Al perseguir el viento",
+        "fr-FR": "Poursuite du vent",
+        "id-ID": "In Pursuit of the Wind",
+        "ja-JP": "風を追う時",
+        "ko-KR": "바람을 쫓을 때",
+        "pt-BR": "Em Busca do Vento",
+        "ru-RU": "Гоняясь за ветром",
+        "th-TH": "In Pursuit of the Wind",
+        "vi-VN": "Khi Đuổi Theo Gió"
+      },
+      "thumbnail_uri": "icon/light_cone/21056.png"
+    },
+    {
+      "id": "21057",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "花兒不會忘記",
+        "zh-CN": "花儿不会忘记",
+        "de-DE": "Die Blumen werden nicht vergessen",
+        "en-US": "The Flower Remembers",
+        "es-419": "Las flores nunca olvidan",
+        "fr-FR": "Les fleurs n'oublient pas",
+        "id-ID": "The Flower Remembers",
+        "ja-JP": "花は忘れない",
+        "ko-KR": "꽃은 잊지 않는다",
+        "pt-BR": "A Flor se Recorda",
+        "ru-RU": "Цветы не забывают",
+        "th-TH": "The Flower Remembers",
+        "vi-VN": "Hoa Sẽ Không Quên"
+      },
+      "thumbnail_uri": "icon/light_cone/21057.png"
+    },
+    {
+      "id": "21058",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "一行往日的血",
+        "zh-CN": "一行往日的血",
+        "de-DE": "Blutzeichen aus der Vergangenheit",
+        "en-US": "A Trail of Bygone Blood",
+        "es-419": "Sangre del pasado",
+        "fr-FR": "Trace de sang du passé",
+        "id-ID": "A Trail of Bygone Blood",
+        "ja-JP": "古より受け継がれる血",
+        "ko-KR": "과거의 핏자국",
+        "pt-BR": "Um Rastro de Sangue do Passado",
+        "ru-RU": "Кровь прошлого",
+        "th-TH": "A Trail of Bygone Blood",
+        "vi-VN": "Vệt Máu Ngày Cũ"
+      },
+      "thumbnail_uri": "icon/light_cone/21058.png"
+    },
+    {
+      "id": "21060",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "氤氳麥香的夢",
+        "zh-CN": "氤氲麦香的梦",
+        "de-DE": "Träume von duftendem Weizen",
+        "en-US": "A Dream Scented in Wheat",
+        "es-419": "Sueños de trigo fragante",
+        "fr-FR": "Rêve au parfum de blé",
+        "id-ID": "A Dream Scented in Wheat",
+        "ja-JP": "麦の香り漂う夢",
+        "ko-KR": "밀 내음이 가득한 꿈",
+        "pt-BR": "Um Sonho Perfumado de Trigo",
+        "ru-RU": "Пшеничные мечты",
+        "th-TH": "A Dream Scented in Wheat",
+        "vi-VN": "Giấc Mơ Vấn Vương Hương Lúa"
+      },
+      "thumbnail_uri": "icon/light_cone/21060.png"
+    },
+    {
+      "id": "21061",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "假日浴場大冒險",
+        "zh-CN": "假日浴场大冒险",
+        "de-DE": "Abenteuer der Urlaubsbäder",
+        "en-US": "Holiday Thermae Escapade",
+        "es-419": "Vacaciones en las termas",
+        "fr-FR": "Virée festive aux thermes",
+        "id-ID": "Holiday Thermae Escapade",
+        "ja-JP": "休日のバルネア大冒険",
+        "ko-KR": "휴일의 목욕탕 대모험",
+        "pt-BR": "Fuga Termal de Férias",
+        "ru-RU": "Приключения в купальне",
+        "th-TH": "Holiday Thermae Escapade",
+        "vi-VN": "Kỳ Nghỉ Phiêu Lưu Nhà Tắm Hơi"
+      },
+      "thumbnail_uri": "icon/light_cone/21061.png"
+    },
+    {
+      "id": "21062",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "於那終點再見",
+        "zh-CN": "于那终点再见",
+        "de-DE": "Wiedersehen an der Ziellinie",
+        "en-US": "See You at the End",
+        "es-419": "Nos vemos al final",
+        "fr-FR": "Retrouvons-nous à la fin",
+        "id-ID": "See You at the End",
+        "ja-JP": "終点でまた会おう",
+        "ko-KR": "그 종착지에서 다시 만나자",
+        "pt-BR": "Te Vejo no Fim",
+        "ru-RU": "Встреча в конце пути",
+        "th-TH": "See You at the End",
+        "vi-VN": "Gặp Lại Ở Điểm Cuối Cùng"
+      },
+      "thumbnail_uri": "icon/light_cone/21062.png"
+    },
+    {
+      "id": "21064",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "菇菇嘎嘎歷險記",
+        "zh-CN": "菇菇嘎嘎历险记",
+        "de-DE": "Die Abenteuer des pilzigen Pilzes",
+        "en-US": "Mushy Shroomy's Adventures",
+        "es-419": "Las aventuras de Champigaga",
+        "fr-FR": "L'Odyssée de Champi",
+        "id-ID": "Mushy Shroomy's Adventures",
+        "ja-JP": "タケタケ冒険記",
+        "ko-KR": "슈룸 모험기",
+        "pt-BR": "As Aventuras do Cogumelinho Fofinho",
+        "ru-RU": "Приключения грибочков",
+        "th-TH": "Mushy Shroomy's Adventures",
+        "vi-VN": "Cuộc Phiêu Lưu Của Nấm Núng Nính"
+      },
+      "thumbnail_uri": "icon/light_cone/21064.png"
+    },
+    {
+      "id": "21065",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "今日好手氣",
+        "zh-CN": "今日好手气",
+        "de-DE": "Glück des Tages",
+        "en-US": "Today's Good Luck",
+        "es-419": "La buena suerte de hoy",
+        "fr-FR": "Un jour de chance",
+        "id-ID": "Today's Good Luck",
+        "ja-JP": "今日は好運",
+        "ko-KR": "오늘의 행운",
+        "pt-BR": "Boa Sorte de Hoje",
+        "ru-RU": "Благоприятный день",
+        "th-TH": "Today's Good Luck",
+        "vi-VN": "Hôm Nay May Mắn Đấy"
+      },
+      "thumbnail_uri": "icon/light_cone/21065.png"
+    },
+    {
+      "id": "21066",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "放個小假",
+        "zh-CN": "放个短假",
+        "de-DE": "Kleiner Kurzurlaub",
+        "en-US": "A Little Getaway",
+        "es-419": "Un breve descanso",
+        "fr-FR": "Une pause bien méritée",
+        "id-ID": "A Little Getaway",
+        "ja-JP": "バカンスのひと時",
+        "ko-KR": "짧은 휴가",
+        "pt-BR": "Um Breve Descanso",
+        "ru-RU": "Короткий отпуск",
+        "th-TH": "A Little Getaway",
+        "vi-VN": "Kỳ Nghỉ Ngắn Ngủi"
+      },
+      "thumbnail_uri": "icon/light_cone/21066.png"
+    },
+    {
+      "id": "22000",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "新手任務開始前",
+        "zh-CN": "新手任务开始前",
+        "de-DE": "Bevor das Tutorial beginnt",
+        "en-US": "Before the Tutorial Mission Starts",
+        "es-419": "Antes de que comience la misión del tutorial",
+        "fr-FR": "Avant que le tutoriel ne commence",
+        "id-ID": "Before the Tutorial Mission Starts",
+        "ja-JP": "初めてのクエストの前に",
+        "ko-KR": "초보자 임무 시작 전",
+        "pt-BR": "Antes do Início da Missão do Tutorial",
+        "ru-RU": "Перед началом тренировочной миссии",
+        "th-TH": "Before the Tutorial Mission Starts",
+        "vi-VN": "Trước Khi Bắt Đầu Nhiệm Vụ Tân Thủ"
+      },
+      "thumbnail_uri": "icon/light_cone/22000.png"
+    },
+    {
+      "id": "22001",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "嘿，我在這裡",
+        "zh-CN": "嘿，我在这儿",
+        "de-DE": "Hey, ich bin hier",
+        "en-US": "Hey, Over Here",
+        "es-419": "Ey, estoy aquí",
+        "fr-FR": "Hé, par ici !",
+        "id-ID": "Hey, Over Here",
+        "ja-JP": "よぉ、ここにいるぜ",
+        "ko-KR": "저기, 나 여기 있어",
+        "pt-BR": "Ei, Estou Aqui!",
+        "ru-RU": "Эй, я здесь",
+        "th-TH": "Hey, Over Here",
+        "vi-VN": "Hi, Tôi Ở Đây"
+      },
+      "thumbnail_uri": "icon/light_cone/22001.png"
+    },
+    {
+      "id": "22002",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "為了明日的旅途",
+        "zh-CN": "为了明日的旅途",
+        "de-DE": "Für die Reise von morgen",
+        "en-US": "For Tomorrow's Journey",
+        "es-419": "Para el viaje de mañana",
+        "fr-FR": "Au nom du voyage de demain",
+        "id-ID": "For Tomorrow's Journey",
+        "ja-JP": "明日のための旅",
+        "ko-KR": "내일을 위한 여정",
+        "pt-BR": "Pela Jornada do Amanhã",
+        "ru-RU": "За завтрашнее путешествие",
+        "th-TH": "For Tomorrow's Journey",
+        "vi-VN": "Vì Hành Trình Ngày Mai"
+      },
+      "thumbnail_uri": "icon/light_cone/22002.png"
+    },
+    {
+      "id": "22003",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "忍事錄•音律狩獵",
+        "zh-CN": "忍事录•音律狩猎",
+        "de-DE": "Ninja-Aufzeichnung: Klangjagd",
+        "en-US": "Ninja Record: Sound Hunt",
+        "es-419": "Grabación ninja: Cacería del Sonido",
+        "fr-FR": "Registre ninja : Chasse au son",
+        "id-ID": "Ninja Record: Sound Hunt",
+        "ja-JP": "忍事録・音律狩猟",
+        "ko-KR": "인사록•음률 사냥",
+        "pt-BR": "Registro Ninja: Caça ao Som",
+        "ru-RU": "Запись ниндзя: Музыкальная охота",
+        "th-TH": "Ninja Record: Sound Hunt",
+        "vi-VN": "Nhẫn Sự Lục-Săn Bắn Âm Luật"
+      },
+      "thumbnail_uri": "icon/light_cone/22003.png"
+    },
+    {
+      "id": "22004",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "宇宙大生意",
+        "zh-CN": "宇宙大生意",
+        "de-DE": "Das große kosmische Geschäft",
+        "en-US": "The Great Cosmic Enterprise",
+        "es-419": "El gran negocio cósmico",
+        "fr-FR": "La grande entreprise cosmique",
+        "id-ID": "The Great Cosmic Enterprise",
+        "ja-JP": "宇宙一の大商い！",
+        "ko-KR": "우주 대사업",
+        "pt-BR": "O Grande Empreendimento Cósmico",
+        "ru-RU": "Бизнес космических масштабов",
+        "th-TH": "The Great Cosmic Enterprise",
+        "vi-VN": "Kinh Doanh Tầm Cỡ Vũ Trụ"
+      },
+      "thumbnail_uri": "icon/light_cone/22004.png"
+    },
+    {
+      "id": "22005",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "永遠的迷境飯",
+        "zh-CN": "永远的迷境饭",
+        "de-DE": "Wirrgarten-Restaurant für immer",
+        "en-US": "The Forever Victual",
+        "es-419": "Viandas sin fin",
+        "fr-FR": "Un goût d'éternité",
+        "id-ID": "The Forever Victual",
+        "ja-JP": "永遠の迷境ごはん",
+        "ko-KR": "영원한 미궁의 식사",
+        "pt-BR": "O Víveres Eterno",
+        "ru-RU": "Вечный ресторан лабиринта",
+        "th-TH": "The Forever Victual",
+        "vi-VN": "Món Ăn Vĩnh Hằng"
+      },
+      "thumbnail_uri": "icon/light_cone/22005.png"
+    },
+    {
+      "id": "22006",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "飛向粉紅色的明天",
+        "zh-CN": "飞向粉色的明天",
+        "de-DE": "Flug in einen rosaroten Morgen",
+        "en-US": "Fly Into a Pink Tomorrow",
+        "es-419": "Volando hacia un mañana rosado",
+        "fr-FR": "Envol vers un lendemain rosé",
+        "id-ID": "Fly Into a Pink Tomorrow",
+        "ja-JP": "ピンク色の明日へ",
+        "ko-KR": "핑크빛 내일을 향해",
+        "pt-BR": "Rumo ao Amanhã Cor-de-Rosa",
+        "ru-RU": "Полёт к розовому завтра",
+        "th-TH": "Fly Into a Pink Tomorrow",
+        "vi-VN": "Bay Đến Ngày Mai Màu Hồng"
+      },
+      "thumbnail_uri": "icon/light_cone/22006.png"
+    },
+    {
+      "id": "22007",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "未來，有我們一起",
+        "zh-CN": "未来，有我们一起",
+        "de-DE": "Gemeinsam in die Zukunft",
+        "en-US": "Tomorrow, Together",
+        "es-419": "Juntos hacia el futuro",
+        "fr-FR": "L'avenir nous verra réunis",
+        "id-ID": "Tomorrow, Together",
+        "ja-JP": "みんなで一緒に未来へ",
+        "ko-KR": "미래엔 우리가 함께할 거야",
+        "pt-BR": "Juntos no Futuro",
+        "ru-RU": "Будущее вместе",
+        "th-TH": "Tomorrow, Together",
+        "vi-VN": "Tương Lai, Có Chúng Ta Cùng Nhau"
+      },
+      "thumbnail_uri": "icon/light_cone/22007.png"
+    },
+    {
+      "id": "22008",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "向著地平線的終點",
+        "zh-CN": "向着地平线的终点",
+        "de-DE": "Wettrennen zum Horizont",
+        "en-US": "Race to the Horizon",
+        "es-419": "Hacia el final del horizonte",
+        "fr-FR": "Course vers l'horizon",
+        "id-ID": "Race to the Horizon",
+        "ja-JP": "地平線のゴールへ",
+        "ko-KR": "지평선의 끝을 향해",
+        "pt-BR": "Corrida ao Horizonte",
+        "ru-RU": "Гонка к горизонту",
+        "th-TH": "Race to the Horizon",
+        "vi-VN": "Hướng Tới Tận Cùng Đường Chân Trời"
+      },
+      "thumbnail_uri": "icon/light_cone/22008.png"
+    },
+    {
+      "id": "22009",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "在世界盡頭相會吧！",
+        "zh-CN": "在世界尽头相会吧！",
+        "de-DE": "Wir sehen uns am Ende der Welt!",
+        "en-US": "See You at the World's End!",
+        "es-419": "¡Nos vemos en El Fin del Mundo!",
+        "fr-FR": "Retrouvons-nous au bout du monde !",
+        "id-ID": "See You at the World's End!",
+        "ja-JP": "世界の果てで会おう！",
+        "ko-KR": "세상 끝에서 만나자!",
+        "pt-BR": "Te Vejo no Fim do Mundo!",
+        "ru-RU": "Встретимся на краю света!",
+        "th-TH": "See You at the World's End!",
+        "vi-VN": "Hẹn Gặp Lại Tại Tận Thế Nhé!"
+      },
+      "thumbnail_uri": "icon/light_cone/22009.png"
+    },
+    {
+      "id": "23000",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "銀河鐵道之夜",
+        "zh-CN": "银河铁道之夜",
+        "de-DE": "Nacht auf der Milchstraße",
+        "en-US": "Night on the Milky Way",
+        "es-419": "Noche en la Vía Láctea",
+        "fr-FR": "Nuit sur la voie lactée",
+        "id-ID": "Night on the Milky Way",
+        "ja-JP": "銀河鉄道の夜",
+        "ko-KR": "은하철도의 밤",
+        "pt-BR": "Noite na Via Láctea",
+        "ru-RU": "Ночь на Млечном Пути",
+        "th-TH": "Night on the Milky Way",
+        "vi-VN": "Chuyến Tàu Đêm Trên Dải Ngân Hà"
+      },
+      "thumbnail_uri": "icon/light_cone/23000.png"
+    },
+    {
+      "id": "23001",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "於夜色中",
+        "zh-CN": "于夜色中",
+        "de-DE": "In der Nacht",
+        "en-US": "In the Night",
+        "es-419": "En la noche",
+        "fr-FR": "Dans la nuit",
+        "id-ID": "In the Night",
+        "ja-JP": "夜の帳の中で",
+        "ko-KR": "야경 속에서",
+        "pt-BR": "Na Noite",
+        "ru-RU": "В ночи",
+        "th-TH": "In the Night",
+        "vi-VN": "Trong Đêm Tối"
+      },
+      "thumbnail_uri": "icon/light_cone/23001.png"
+    },
+    {
+      "id": "23002",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "無可取代的東西",
+        "zh-CN": "无可取代的东西",
+        "de-DE": "Etwas Unersetzliches",
+        "en-US": "Something Irreplaceable",
+        "es-419": "Algo insustituible",
+        "fr-FR": "Quelque chose d'irremplaçable",
+        "id-ID": "Something Irreplaceable",
+        "ja-JP": "かけがえのないもの",
+        "ko-KR": "대체할 수 없는 것",
+        "pt-BR": "Algo Insubstituível",
+        "ru-RU": "Что-то незаменимое",
+        "th-TH": "Something Irreplaceable",
+        "vi-VN": "Vật Không Thể Thay Thế"
+      },
+      "thumbnail_uri": "icon/light_cone/23002.png"
+    },
+    {
+      "id": "23003",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "但戰鬥還未結束",
+        "zh-CN": "但战斗还未结束",
+        "de-DE": "Der Kampf ist nicht vorbei",
+        "en-US": "But the Battle Isn't Over",
+        "es-419": "La batalla no ha terminado",
+        "fr-FR": "Le combat n'est pas terminé",
+        "id-ID": "But the Battle Isn't Over",
+        "ja-JP": "だが戦争は終わらない",
+        "ko-KR": "아직 전투는 끝나지 않았다",
+        "pt-BR": "Mas a Batalha Não Acabou",
+        "ru-RU": "Битва не окончена",
+        "th-TH": "But the Battle Isn't Over",
+        "vi-VN": "Cuộc Chiến Chưa Nguôi"
+      },
+      "thumbnail_uri": "icon/light_cone/23003.png"
+    },
+    {
+      "id": "23004",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "以世界之名",
+        "zh-CN": "以世界之名",
+        "de-DE": "Im Namen der Welt",
+        "en-US": "In the Name of the World",
+        "es-419": "En nombre del mundo",
+        "fr-FR": "Au nom du monde",
+        "id-ID": "In the Name of the World",
+        "ja-JP": "世界の名を以て",
+        "ko-KR": "세계의 이름으로",
+        "pt-BR": "Em Nome do Mundo",
+        "ru-RU": "Во имя мира",
+        "th-TH": "In the Name of the World",
+        "vi-VN": "Nhân Danh Thế Giới"
+      },
+      "thumbnail_uri": "icon/light_cone/23004.png"
+    },
+    {
+      "id": "23005",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "制勝的瞬間",
+        "zh-CN": "制胜的瞬间",
+        "de-DE": "Moment des Sieges",
+        "en-US": "Moment of Victory",
+        "es-419": "El momento de la victoria",
+        "fr-FR": "Moment de victoire",
+        "id-ID": "Moment of Victory",
+        "ja-JP": "勝利の刹那",
+        "ko-KR": "승리의 순간",
+        "pt-BR": "Momento de Vitória",
+        "ru-RU": "Момент победы",
+        "th-TH": "Moment of Victory",
+        "vi-VN": "Giây Phút Thắng Lợi"
+      },
+      "thumbnail_uri": "icon/light_cone/23005.png"
+    },
+    {
+      "id": "23006",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "只需等待",
+        "zh-CN": "只需等待",
+        "de-DE": "Nur Geduld",
+        "en-US": "Patience Is All You Need",
+        "es-419": "Solo hay que esperar",
+        "fr-FR": "Juste de la patience",
+        "id-ID": "Patience Is All You Need",
+        "ja-JP": "待つのみ",
+        "ko-KR": "필요한 건 기다림뿐",
+        "pt-BR": "Você Só Precisa de Paciência",
+        "ru-RU": "Просто надо подождать",
+        "th-TH": "Patience Is All You Need",
+        "vi-VN": "Chỉ Cần Chờ Đợi"
+      },
+      "thumbnail_uri": "icon/light_cone/23006.png"
+    },
+    {
+      "id": "23007",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "雨一直下",
+        "zh-CN": "雨一直下",
+        "de-DE": "Unaufhörlicher Regen",
+        "en-US": "Incessant Rain",
+        "es-419": "Lluvia incesante",
+        "fr-FR": "Pluie incessante",
+        "id-ID": "Incessant Rain",
+        "ja-JP": "降りやまぬ雨",
+        "ko-KR": "계속 내리는 비",
+        "pt-BR": "Chuva Constante",
+        "ru-RU": "Непрекращающийся дождь",
+        "th-TH": "Incessant Rain",
+        "vi-VN": "Cơn Mưa Tầm Tã"
+      },
+      "thumbnail_uri": "icon/light_cone/23007.png"
+    },
+    {
+      "id": "23008",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "棺的迴響",
+        "zh-CN": "棺的回响",
+        "de-DE": "Echos des Sarges",
+        "en-US": "Echoes of the Coffin",
+        "es-419": "Ecos del ataúd",
+        "fr-FR": "Échos du cercueil",
+        "id-ID": "Echoes of the Coffin",
+        "ja-JP": "棺のこだま",
+        "ko-KR": "관의 울림",
+        "pt-BR": "Ecos do Caixão",
+        "ru-RU": "Эхо из гроба",
+        "th-TH": "Echoes of the Coffin",
+        "vi-VN": "Tiếng Vọng Của Quan Tài"
+      },
+      "thumbnail_uri": "icon/light_cone/23008.png"
+    },
+    {
+      "id": "23009",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "到不了的彼岸",
+        "zh-CN": "到不了的彼岸",
+        "de-DE": "Unerreichbares Jenseits",
+        "en-US": "The Unreachable Side",
+        "es-419": "Orilla inalcanzable",
+        "fr-FR": "Traversée impossible",
+        "id-ID": "The Unreachable Side",
+        "ja-JP": "着かない彼岸",
+        "ko-KR": "닿을 수 없는 저편",
+        "pt-BR": "O Lado Inacessível",
+        "ru-RU": "Недоступная сторона",
+        "th-TH": "The Unreachable Side",
+        "vi-VN": "Bến Bờ Xa Diệu Vợi"
+      },
+      "thumbnail_uri": "icon/light_cone/23009.png"
+    },
+    {
+      "id": "23010",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "拂曉之前",
+        "zh-CN": "拂晓之前",
+        "de-DE": "Vor der Dämmerung",
+        "en-US": "Before Dawn",
+        "es-419": "Antes del amanecer",
+        "fr-FR": "Avant l'aube",
+        "id-ID": "Before Dawn",
+        "ja-JP": "夜明け前",
+        "ko-KR": "동트기 전",
+        "pt-BR": "Antes do Amanhecer",
+        "ru-RU": "До рассвета",
+        "th-TH": "Before Dawn",
+        "vi-VN": "Trước Buổi Bình Minh"
+      },
+      "thumbnail_uri": "icon/light_cone/23010.png"
+    },
+    {
+      "id": "23011",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "她已閉上雙眼",
+        "zh-CN": "她已闭上双眼",
+        "de-DE": "Ihre Augen sind bereits geschlossen",
+        "en-US": "She Already Shut Her Eyes",
+        "es-419": "Ya ha cerrado los ojos",
+        "fr-FR": "Elle a déjà fermé les yeux",
+        "id-ID": "She Already Shut Her Eyes",
+        "ja-JP": "閉ざした瞳",
+        "ko-KR": "그녀는 두 눈을 감았네",
+        "pt-BR": "Ela Já Fechou Seus Olhos",
+        "ru-RU": "Она закрыла глаза",
+        "th-TH": "She Already Shut Her Eyes",
+        "vi-VN": "Đôi Mắt Đã Nhắm Lại"
+      },
+      "thumbnail_uri": "icon/light_cone/23011.png"
+    },
+    {
+      "id": "23012",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "如泥酣眠",
+        "zh-CN": "如泥酣眠",
+        "de-DE": "Schlafen wie die Toten",
+        "en-US": "Sleep Like the Dead",
+        "es-419": "Dormir como un tronco",
+        "fr-FR": "D'un sommeil de mort",
+        "id-ID": "Sleep Like the Dead",
+        "ja-JP": "泥の如き眠り",
+        "ko-KR": "깊게 든 단잠",
+        "pt-BR": "Sono Profundo",
+        "ru-RU": "Мертвецкий сон",
+        "th-TH": "Sleep Like the Dead",
+        "vi-VN": "Giấc Ngủ Say Mềm"
+      },
+      "thumbnail_uri": "icon/light_cone/23012.png"
+    },
+    {
+      "id": "23013",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "時節不居",
+        "zh-CN": "时节不居",
+        "de-DE": "Die Zeit wartet auf niemanden",
+        "en-US": "Time Waits for No One",
+        "es-419": "El tiempo no espera",
+        "fr-FR": "Le temps n'attend pas",
+        "id-ID": "Time Waits for No One",
+        "ja-JP": "時節は居らず",
+        "ko-KR": "세월은 흐를 뿐",
+        "pt-BR": "O Tempo Não Espera por Ninguém",
+        "ru-RU": "Время никого не ждёт",
+        "th-TH": "Time Waits for No One",
+        "vi-VN": "Thời Gian Không Ngừng Lại"
+      },
+      "thumbnail_uri": "icon/light_cone/23013.png"
+    },
+    {
+      "id": "23014",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "此身為劍",
+        "zh-CN": "此身为剑",
+        "de-DE": "Eins mit dem Schwert",
+        "en-US": "I Shall Be My Own Sword",
+        "es-419": "Yo seré mi propia espada",
+        "fr-FR": "Ma propre épée, je serai",
+        "id-ID": "I Shall Be My Own Sword",
+        "ja-JP": "この身は剣なり",
+        "ko-KR": "이 몸이 검이니",
+        "pt-BR": "Eu Serei Minha Própria Espada",
+        "ru-RU": "Отныне я сама буду мечом",
+        "th-TH": "I Shall Be My Own Sword",
+        "vi-VN": "Thân Này Là Kiếm"
+      },
+      "thumbnail_uri": "icon/light_cone/23014.png"
+    },
+    {
+      "id": "23015",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "比陽光更明亮的",
+        "zh-CN": "比阳光更明亮的",
+        "de-DE": "Heller als die Sonne",
+        "en-US": "Brighter Than the Sun",
+        "es-419": "Más brillante que el sol",
+        "fr-FR": "Plus brillant que le soleil",
+        "id-ID": "Brighter Than the Sun",
+        "ja-JP": "陽光より輝くもの",
+        "ko-KR": "태양보다 밝게 빛나는 것",
+        "pt-BR": "Mais Claro do que o Sol",
+        "ru-RU": "Ярче солнца",
+        "th-TH": "Brighter Than the Sun",
+        "vi-VN": "Rực Rỡ Hơn Mặt Trời"
+      },
+      "thumbnail_uri": "icon/light_cone/23015.png"
+    },
+    {
+      "id": "23016",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "煩惱著，幸福著",
+        "zh-CN": "烦恼着，幸福着",
+        "de-DE": "Besorgt doch glückselig",
+        "en-US": "Worrisome, Blissful",
+        "es-419": "Preocupaciones y felicidad",
+        "fr-FR": "Inquiétude et soulagement",
+        "id-ID": "Worrisome, Blissful",
+        "ja-JP": "悩んで笑って",
+        "ko-KR": "고민, 그리고 행복",
+        "pt-BR": "Inquietante, Extasiante",
+        "ru-RU": "Тревога и блаженство",
+        "th-TH": "Worrisome, Blissful",
+        "vi-VN": "Phiền Não, Hạnh Phúc"
+      },
+      "thumbnail_uri": "icon/light_cone/23016.png"
+    },
+    {
+      "id": "23017",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "驚魂夜",
+        "zh-CN": "惊魂夜",
+        "de-DE": "Nacht der Angst",
+        "en-US": "Night of Fright",
+        "es-419": "Noche terrorífica",
+        "fr-FR": "Nuit de l'épouvante",
+        "id-ID": "Night of Fright",
+        "ja-JP": "驚魂の夜",
+        "ko-KR": "섬뜩한 밤",
+        "pt-BR": "Noite Aterrorizante",
+        "ru-RU": "Ночь страха",
+        "th-TH": "Night of Fright",
+        "vi-VN": "Đêm Kinh Hoàng"
+      },
+      "thumbnail_uri": "icon/light_cone/23017.png"
+    },
+    {
+      "id": "23018",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "片刻，留在眼底",
+        "zh-CN": "片刻，留在眼底",
+        "de-DE": "Ein unvergesslicher Augenblick",
+        "en-US": "An Instant Before A Gaze",
+        "es-419": "Instante grabado a fuego",
+        "fr-FR": "Moment de grâce",
+        "id-ID": "An Instant Before A Gaze",
+        "ja-JP": "その一刻、目に焼き付けて",
+        "ko-KR": "눈에 담긴 순간",
+        "pt-BR": "Um Instante Eternamente Adorado",
+        "ru-RU": "Остановись, мгновенье",
+        "th-TH": "An Instant Before A Gaze",
+        "vi-VN": "Khoảnh Khắc Nơi Đáy Mắt"
+      },
+      "thumbnail_uri": "icon/light_cone/23018.png"
+    },
+    {
+      "id": "23019",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "鏡中故我",
+        "zh-CN": "镜中故我",
+        "de-DE": "Das Ich im Spiegel",
+        "en-US": "Past Self in Mirror",
+        "es-419": "Mi pasado en el espejo",
+        "fr-FR": "Reflet du passé",
+        "id-ID": "Past Self in Mirror",
+        "ja-JP": "鏡の中の私",
+        "ko-KR": "거울 속 지난날의 나",
+        "pt-BR": "Meu Passado no Espelho",
+        "ru-RU": "Отражение прошлой меня",
+        "th-TH": "Past Self in Mirror",
+        "vi-VN": "Tôi Trong Gương Ngày Ấy"
+      },
+      "thumbnail_uri": "icon/light_cone/23019.png"
+    },
+    {
+      "id": "23020",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "純粹思維的洗禮",
+        "zh-CN": "纯粹思维的洗礼",
+        "de-DE": "Taufe des reinen Denkens",
+        "en-US": "Baptism of Pure Thought",
+        "es-419": "El bautismo del pensamiento puro",
+        "fr-FR": "Baptême de pure réflexion",
+        "id-ID": "Baptism of Pure Thought",
+        "ja-JP": "純粋なる思惟の洗礼",
+        "ko-KR": "순수 사유의 세례",
+        "pt-BR": "O Batismo de Pensamento Puro",
+        "ru-RU": "Крещение чистой мысли",
+        "th-TH": "Baptism of Pure Thought",
+        "vi-VN": "Lễ Rửa Tội Thuần Khiết"
+      },
+      "thumbnail_uri": "icon/light_cone/23020.png"
+    },
+    {
+      "id": "23021",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "遊戲塵寰",
+        "zh-CN": "游戏尘寰",
+        "de-DE": "Eskapade auf Erden",
+        "en-US": "Earthly Escapade",
+        "es-419": "Mundo de juegos",
+        "fr-FR": "Escapade terrestre",
+        "id-ID": "Earthly Escapade",
+        "ja-JP": "人生は遊び",
+        "ko-KR": "속세에서의 유희",
+        "pt-BR": "Fuga Terrena",
+        "ru-RU": "Мирские шалости",
+        "th-TH": "Earthly Escapade",
+        "vi-VN": "Trò Đùa Trần Thế"
+      },
+      "thumbnail_uri": "icon/light_cone/23021.png"
+    },
+    {
+      "id": "23022",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "重塑時光之憶",
+        "zh-CN": "重塑时光之忆",
+        "de-DE": "Restaurierte Erinnerung",
+        "en-US": "Reforged Remembrance",
+        "es-419": "Recuerdos reconstruidos",
+        "fr-FR": "Souvenirs refaçonnés",
+        "id-ID": "Reforged Remembrance",
+        "ja-JP": "時間の記憶を再構築して",
+        "ko-KR": "시간의 기억에 대한 재구성",
+        "pt-BR": "Recordação Reforjada",
+        "ru-RU": "Изменённые воспоминания",
+        "th-TH": "Reforged Remembrance",
+        "vi-VN": "Hun Đúc Ký Ức Thời Gian"
+      },
+      "thumbnail_uri": "icon/light_cone/23022.png"
+    },
+    {
+      "id": "23023",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "命運從未公平",
+        "zh-CN": "命运从未公平",
+        "de-DE": "Ungerechtes Schicksal",
+        "en-US": "Inherently Unjust Destiny",
+        "es-419": "El destino nunca es justo",
+        "fr-FR": "Destin injuste",
+        "id-ID": "Inherently Unjust Destiny",
+        "ja-JP": "運命は常に不公平",
+        "ko-KR": "언제나 불공평한 운명",
+        "pt-BR": "Destino Inerentemente Injusto",
+        "ru-RU": "Несправедливая судьба",
+        "th-TH": "Inherently Unjust Destiny",
+        "vi-VN": "Vận Mệnh Chưa Từng Công Bằng"
+      },
+      "thumbnail_uri": "icon/light_cone/23023.png"
+    },
+    {
+      "id": "23024",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "行於流逝的岸",
+        "zh-CN": "行于流逝的岸",
+        "de-DE": "Entlang am vorbeiziehenden Ufer",
+        "en-US": "Along the Passing Shore",
+        "es-419": "En las orillas transitorias",
+        "fr-FR": "Le long de la rive",
+        "id-ID": "Along the Passing Shore",
+        "ja-JP": "流れ逝く岸を歩いて",
+        "ko-KR": "흘러가는 강가를 따라",
+        "pt-BR": "Ao Longo da Margem Transitória",
+        "ru-RU": "Вдоль уходящего берега",
+        "th-TH": "Along the Passing Shore",
+        "vi-VN": "Bước Theo Bến Bờ Thời Gian"
+      },
+      "thumbnail_uri": "icon/light_cone/23024.png"
+    },
+    {
+      "id": "23025",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "夢應歸於何處",
+        "zh-CN": "梦应归于何处",
+        "de-DE": "Wohin sollen die Träume gehen",
+        "en-US": "Whereabouts Should Dreams Rest",
+        "es-419": "A donde regresan los sueños",
+        "fr-FR": "Là où les rêves se reposent",
+        "id-ID": "Whereabouts Should Dreams Rest",
+        "ja-JP": "夢が帰り着く場所",
+        "ko-KR": "꿈은 어디로 돌아가야 하는가",
+        "pt-BR": "Onde os Sonhos Deveriam Repousar",
+        "ru-RU": "Куда возвращаются сны",
+        "th-TH": "Whereabouts Should Dreams Rest",
+        "vi-VN": "Giấc Mộng Sẽ Đi Về Đâu"
+      },
+      "thumbnail_uri": "icon/light_cone/23025.png"
+    },
+    {
+      "id": "23026",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "夜色流光溢彩",
+        "zh-CN": "夜色流光溢彩",
+        "de-DE": "Schillernde Nacht",
+        "en-US": "Flowing Nightglow",
+        "es-419": "Luces de la noche",
+        "fr-FR": "Lumières nocturnes",
+        "id-ID": "Flowing Nightglow",
+        "ja-JP": "光あふれる夜",
+        "ko-KR": "찬란하게 빛나는 밤",
+        "pt-BR": "Luzes Noturnas",
+        "ru-RU": "Мимолётные ночные огни",
+        "th-TH": "Flowing Nightglow",
+        "vi-VN": "Sắc Đêm Rực Sáng"
+      },
+      "thumbnail_uri": "icon/light_cone/23026.png"
+    },
+    {
+      "id": "23027",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "駛向第二次生命",
+        "zh-CN": "驶向第二次生命",
+        "de-DE": "Auf zu einem zweiten Leben",
+        "en-US": "Sailing Towards a Second Life",
+        "es-419": "Hacia una segunda vida",
+        "fr-FR": "Le début d'une seconde vie",
+        "id-ID": "Sailing Towards a Second Life",
+        "ja-JP": "二度目の生に向かって",
+        "ko-KR": "두 번째 생명을 향해",
+        "pt-BR": "Velejando em Direção a uma Segunda Vida",
+        "ru-RU": "Отплытие ко второй жизни",
+        "th-TH": "Sailing Towards a Second Life",
+        "vi-VN": "Hướng Đến Sinh Mệnh Thứ Hai"
+      },
+      "thumbnail_uri": "icon/light_cone/23027.png"
+    },
+    {
+      "id": "23028",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "偏偏希望無價",
+        "zh-CN": "偏偏希望无价",
+        "de-DE": "Doch Hoffnung ist unbezahlbar",
+        "en-US": "Yet Hope Is Priceless",
+        "es-419": "La esperanza no tiene precio",
+        "fr-FR": "L'espoir n'a pas de prix",
+        "id-ID": "Yet Hope Is Priceless",
+        "ja-JP": "されど希望の銘は無価",
+        "ko-KR": "값을 매길 수 없는 건 희망뿐",
+        "pt-BR": "A Esperança é Inestimável",
+        "ru-RU": "Но надежда бесценна",
+        "th-TH": "Yet Hope Is Priceless",
+        "vi-VN": "Hi Vọng Là Vô Giá"
+      },
+      "thumbnail_uri": "icon/light_cone/23028.png"
+    },
+    {
+      "id": "23029",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "那無數個春天",
+        "zh-CN": "那无数个春天",
+        "de-DE": "Jene unzähligen Frühlinge",
+        "en-US": "Those Many Springs",
+        "es-419": "Esas incontables primaveras",
+        "fr-FR": "Le temps du printemps",
+        "id-ID": "Those Many Springs",
+        "ja-JP": "幾度目かの春",
+        "ko-KR": "그 무수한 봄날",
+        "pt-BR": "Aquelas Incontáveis Primaveras",
+        "ru-RU": "Бесчисленные весенние дни",
+        "th-TH": "Those Many Springs",
+        "vi-VN": "Vô Số Mùa Xuân Ấy"
+      },
+      "thumbnail_uri": "icon/light_cone/23029.png"
+    },
+    {
+      "id": "23030",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "落日時起舞",
+        "zh-CN": "落日时起舞",
+        "de-DE": "Tanz im Sonnenuntergang",
+        "en-US": "Dance at Sunset",
+        "es-419": "Danza crepuscular",
+        "fr-FR": "Danse au crépuscule",
+        "id-ID": "Dance at Sunset",
+        "ja-JP": "夕日に舞う",
+        "ko-KR": "해 질 무렵 시작되는 춤",
+        "pt-BR": "Dança ao Pôr do Sol",
+        "ru-RU": "Танец на закате",
+        "th-TH": "Dance at Sunset",
+        "vi-VN": "Điệu Múa Dưới Hoàng Hôn"
+      },
+      "thumbnail_uri": "icon/light_cone/23030.png"
+    },
+    {
+      "id": "23031",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "我將，巡徵追獵",
+        "zh-CN": "我将，巡征追猎",
+        "de-DE": "Ich wage die Jagd",
+        "en-US": "I Venture Forth to Hunt",
+        "es-419": "Me voy de caza",
+        "fr-FR": "La chasse est ouverte",
+        "id-ID": "I Venture Forth to Hunt",
+        "ja-JP": "我が征く巡狩の道",
+        "ko-KR": "정복하고 사냥하리",
+        "pt-BR": "Eu Me Aventuro para Caçar",
+        "ru-RU": "Я отправляюсь на охоту",
+        "th-TH": "I Venture Forth to Hunt",
+        "vi-VN": "Ta Sẽ, Tuần Tra Săn Bắn"
+      },
+      "thumbnail_uri": "icon/light_cone/23031.png"
+    },
+    {
+      "id": "23032",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "唯有香如故",
+        "zh-CN": "唯有香如故",
+        "de-DE": "Nur ein Duft bleibt zurück",
+        "en-US": "Scent Alone Stays True",
+        "es-419": "Solo la fragancia perdura",
+        "fr-FR": "Essence de l'encens",
+        "id-ID": "Scent Alone Stays True",
+        "ja-JP": "昔日の香りは今も猶",
+        "ko-KR": "오직 향만이 변함없이",
+        "pt-BR": "Só a Fragrância Permanece",
+        "ru-RU": "Останется лишь аромат",
+        "th-TH": "Scent Alone Stays True",
+        "vi-VN": "Mùi Hương Vẹn Nguyên"
+      },
+      "thumbnail_uri": "icon/light_cone/23032.png"
+    },
+    {
+      "id": "23033",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "忍法帖•繚亂破魔",
+        "zh-CN": "忍法帖•缭乱破魔",
+        "de-DE": "Ninja-Kodex: Blendender Schattenbrecher",
+        "en-US": "Ninjutsu Inscription: Dazzling Evilbreaker",
+        "es-419": "Pergamino ninja: Azote deslumbrante del mal",
+        "fr-FR": "Écritures ninjutsu : Justice éblouissante",
+        "id-ID": "Ninjutsu Inscription: Dazzling Evilbreaker",
+        "ja-JP": "忍法帖・繚乱破魔",
+        "ko-KR": "인법첩•요란 파마",
+        "pt-BR": "Inscrição do Ninjutsu: Destruição Deslumbrante do Mal",
+        "ru-RU": "Свиток ниндзя: Очищение хаосом",
+        "th-TH": "Ninjutsu Inscription: Dazzling Evilbreaker",
+        "vi-VN": "Bí Kíp Nhẫn Pháp-Dazzling Phá Ma"
+      },
+      "thumbnail_uri": "icon/light_cone/23033.png"
+    },
+    {
+      "id": "23034",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "回到大地的飛行",
+        "zh-CN": "回到大地的飞行",
+        "de-DE": "Flug zurück zur Erde",
+        "en-US": "A Grounded Ascent",
+        "es-419": "De vuelta a la tierra",
+        "fr-FR": "Ascension terrestre",
+        "id-ID": "A Grounded Ascent",
+        "ja-JP": "大地より天を目指して",
+        "ko-KR": "대지로 돌아온 비행",
+        "pt-BR": "Uma Ascensão Aterrada",
+        "ru-RU": "Приземлённый полёт",
+        "th-TH": "A Grounded Ascent",
+        "vi-VN": "Chuyến Bay Trở Về Mặt Đất"
+      },
+      "thumbnail_uri": "icon/light_cone/23034.png"
+    },
+    {
+      "id": "23035",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "長路終有歸途",
+        "zh-CN": "长路终有归途",
+        "de-DE": "Rückkehr auf langem Wege",
+        "en-US": "Long Road Leads Home",
+        "es-419": "El largo camino a casa",
+        "fr-FR": "Long est le chemin retour",
+        "id-ID": "Long Road Leads Home",
+        "ja-JP": "長途はやがて帰途へと続く",
+        "ko-KR": "먼 길 끝의 귀로",
+        "pt-BR": "A Longa Estrada Leva para Casa",
+        "ru-RU": "Дом в конце долгого пути",
+        "th-TH": "Long Road Leads Home",
+        "vi-VN": "Đường Dài Vẫn Có Lối Về"
+      },
+      "thumbnail_uri": "icon/light_cone/23035.png"
+    },
+    {
+      "id": "23036",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "將光陰織成黃金",
+        "zh-CN": "将光阴织成黄金",
+        "de-DE": "In Gold gewebte Zeit",
+        "en-US": "Time Woven Into Gold",
+        "es-419": "Tiempo urdido en oro",
+        "fr-FR": "Doré est le fil du temps",
+        "id-ID": "Time Woven Into Gold",
+        "ja-JP": "光陰を織り黄金と成す",
+        "ko-KR": "시간을 황금으로 엮어",
+        "pt-BR": "Tempo Tecido em Ouro",
+        "ru-RU": "Вплетённое в золото время",
+        "th-TH": "Time Woven Into Gold",
+        "vi-VN": "Dệt Thời Gian Thành Vàng"
+      },
+      "thumbnail_uri": "icon/light_cone/23036.png"
+    },
+    {
+      "id": "23037",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "向著不可追問處",
+        "zh-CN": "向着不可追问处",
+        "de-DE": "Auf zu unerklärlichen Orten",
+        "en-US": "Into the Unreachable Veil",
+        "es-419": "Hacia lo inescrutable",
+        "fr-FR": "L'impénétrable à portée de main",
+        "id-ID": "Into the Unreachable Veil",
+        "ja-JP": "触れてはならぬ領域へ",
+        "ko-KR": "추궁할 수 없는 곳을 향해",
+        "pt-BR": "Ao Véu Inalcançável",
+        "ru-RU": "Навстречу неоспоримому",
+        "th-TH": "Into the Unreachable Veil",
+        "vi-VN": "Hướng Về Điều Không Thể Truy Hỏi"
+      },
+      "thumbnail_uri": "icon/light_cone/23037.png"
+    },
+    {
+      "id": "23038",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "如果時間是一朵花",
+        "zh-CN": "如果时间是一朵花",
+        "de-DE": "Wenn Zeit eine Blume wäre",
+        "en-US": "If Time Were a Flower",
+        "es-419": "Si el tiempo fuera una flor",
+        "fr-FR": "Si le temps était une fleur",
+        "id-ID": "If Time Were a Flower",
+        "ja-JP": "もしも時が花だったら",
+        "ko-KR": "시간이 한 송이 꽃이라면",
+        "pt-BR": "Se o Tempo Fosse Uma Flor",
+        "ru-RU": "Если бы время было цветком",
+        "th-TH": "If Time Were a Flower",
+        "vi-VN": "Nếu Thời Gian Là Một Đóa Hoa"
+      },
+      "thumbnail_uri": "icon/light_cone/23038.png"
+    },
+    {
+      "id": "23039",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "血火啊，燃燒前路",
+        "zh-CN": "血火啊，燃烧前路",
+        "de-DE": "Flamme des Blutes, entzünde meinen Pfad",
+        "en-US": "Flame of Blood, Blaze My Path",
+        "es-419": "Sangre y fuego, abran camino",
+        "fr-FR": "Flamme de sang, illumine mon chemin",
+        "id-ID": "Flame of Blood, Blaze My Path",
+        "ja-JP": "前途燃やす血の如き炎",
+        "ko-KR": "피의 불꽃이여, 앞길을 태워라",
+        "pt-BR": "Chamas de Sangue, Incendeiem o Meu Caminho",
+        "ru-RU": "Огонь крови, воспламени мой путь",
+        "th-TH": "Flame of Blood, Blaze My Path",
+        "vi-VN": "Huyết Hỏa, Hãy Thiêu Đốt Con Đường Phía Trước"
+      },
+      "thumbnail_uri": "icon/light_cone/23039.png"
+    },
+    {
+      "id": "23040",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "讓告別，更美一點",
+        "zh-CN": "让告别，更美一些",
+        "de-DE": "Ein noch schönerer Abschied",
+        "en-US": "Make Farewells More Beautiful",
+        "es-419": "Despedidas más bellas",
+        "fr-FR": "Des adieux encore plus beaux",
+        "id-ID": "Make Farewells More Beautiful",
+        "ja-JP": "永訣よ美しくあれ",
+        "ko-KR": "이별이 더 아름답도록",
+        "pt-BR": "O Adeus Mais Belo",
+        "ru-RU": "Пусть прощание будет прекрасным",
+        "th-TH": "Make Farewells More Beautiful",
+        "vi-VN": "Để Lời Từ Biệt Đẹp Đẽ Hơn"
+      },
+      "thumbnail_uri": "icon/light_cone/23040.png"
+    },
+    {
+      "id": "23041",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "生命當付之一炬",
+        "zh-CN": "生命当付之一炬",
+        "de-DE": "Das Leben sollte in Flammen aufgehen",
+        "en-US": "Life Should Be Cast to Flames",
+        "es-419": "La vida en llamas",
+        "fr-FR": "Une vie forgée dans les flammes",
+        "id-ID": "Life Should Be Cast to Flames",
+        "ja-JP": "生命、焼滅すべし",
+        "ko-KR": "생명은 불태워야 하는 것",
+        "pt-BR": "A Vida Forjada em Chamas",
+        "ru-RU": "Брошенная в пламя жизнь",
+        "th-TH": "Life Should Be Cast to Flames",
+        "vi-VN": "Sinh Mệnh Đáng Bị Thiêu Rụi"
+      },
+      "thumbnail_uri": "icon/light_cone/23041.png"
+    },
+    {
+      "id": "23042",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "願虹光永駐天空",
+        "zh-CN": "愿虹光永驻天空",
+        "de-DE": "Mögen Regenbögen am Himmel bleiben",
+        "en-US": "Long May Rainbows Adorn the Sky",
+        "es-419": "Que el arcoíris siempre esté en el cielo",
+        "fr-FR": "Éternels soient les arcs-en-ciel",
+        "id-ID": "Long May Rainbows Adorn the Sky",
+        "ja-JP": "空の虹が消えぬように",
+        "ko-KR": "무지개가 영원히 하늘에 머물길",
+        "pt-BR": "Que o Arco-Íris Permaneça no Céu",
+        "ru-RU": "Пусть радуга сияет вечно",
+        "th-TH": "Long May Rainbows Adorn the Sky",
+        "vi-VN": "Mong Cầu Vồng Mãi Ở Trên Bầu Trời"
+      },
+      "thumbnail_uri": "icon/light_cone/23042.png"
+    },
+    {
+      "id": "23043",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "謊言在風中飄揚",
+        "zh-CN": "谎言在风中飘扬",
+        "de-DE": "Vom Winde verwehte Lügen",
+        "en-US": "Lies Dance on the Breeze",
+        "es-419": "Mentiras que vuelan en el viento",
+        "fr-FR": "Mensonges au gré du vent",
+        "id-ID": "Lies Dance on the Breeze",
+        "ja-JP": "風に揺蕩う虚言",
+        "ko-KR": "바람에 흩날리는 거짓말",
+        "pt-BR": "Mentiras Dançando ao Vento",
+        "ru-RU": "Летящая по ветру ложь",
+        "th-TH": "Lies Dance on the Breeze",
+        "vi-VN": "Lời Nói Dối Bay Trong Gió"
+      },
+      "thumbnail_uri": "icon/light_cone/23043.png"
+    },
+    {
+      "id": "23044",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "黎明恰如此燃燒",
+        "zh-CN": "黎明恰如此燃烧",
+        "de-DE": "Wie die Morgendämmerung brennt",
+        "en-US": "Thus Burns the Dawn",
+        "es-419": "Que arda el alba",
+        "fr-FR": "Ainsi s'embrase l'aurore",
+        "id-ID": "Thus Burns the Dawn",
+        "ja-JP": "燃え盛る黎明のように",
+        "ko-KR": "이와 같이 타오르는 여명",
+        "pt-BR": "Assim Arde a Alvorada",
+        "ru-RU": "Так сгорает рассвет",
+        "th-TH": "Thus Burns the Dawn",
+        "vi-VN": "Bình Minh Rực Cháy"
+      },
+      "thumbnail_uri": "icon/light_cone/23044.png"
+    },
+    {
+      "id": "23045",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "沒有回報的加冕",
+        "zh-CN": "没有回报的加冕",
+        "de-DE": "Eine Krönung ohne Dank",
+        "en-US": "A Thankless Coronation",
+        "es-419": "Coronación sin agradecimiento",
+        "fr-FR": "Un couronnement sans joie",
+        "id-ID": "A Thankless Coronation",
+        "ja-JP": "報われぬ戴冠",
+        "ko-KR": "보답 없는 왕관",
+        "pt-BR": "Uma Coroação Sem Gratidão",
+        "ru-RU": "Коронация без воздаяния",
+        "th-TH": "A Thankless Coronation",
+        "vi-VN": "Lễ Đăng Quang Không Hồi Đáp"
+      },
+      "thumbnail_uri": "icon/light_cone/23045.png"
+    },
+    {
+      "id": "23046",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "理想燃燒的地獄",
+        "zh-CN": "理想燃烧的地狱",
+        "de-DE": "Hölle der brennenden Ideale",
+        "en-US": "The Hell Where Ideals Burn",
+        "es-419": "Infierno donde arden los ideales",
+        "fr-FR": "L'Enfer où brûlent les idéaux",
+        "id-ID": "The Hell Where Ideals Burn",
+        "ja-JP": "理想を焼く奈落で",
+        "ko-KR": "이상이 불타는 지옥",
+        "pt-BR": "O Inferno Onde os Ideais Ardem",
+        "ru-RU": "Ад горящих идеалов",
+        "th-TH": "The Hell Where Ideals Burn",
+        "vi-VN": "Địa Ngục Thiêu Đốt Lý Tưởng"
+      },
+      "thumbnail_uri": "icon/light_cone/23046.png"
+    },
+    {
+      "id": "23047",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "海洋為何而歌",
+        "zh-CN": "海洋为何而歌",
+        "de-DE": "Warum singt der Ozean",
+        "en-US": "Why Does the Ocean Sing",
+        "es-419": "Por qué canta el océano",
+        "fr-FR": "Ce pourquoi chantent les océans",
+        "id-ID": "Why Does the Ocean Sing",
+        "ja-JP": "海の歌は何がため",
+        "ko-KR": "바다는 왜 노래하는가",
+        "pt-BR": "Por que o Oceano Canta?",
+        "ru-RU": "Почему поёт океан",
+        "th-TH": "Why Does the Ocean Sing",
+        "vi-VN": "Vì Sao Biển Cả Ca Vang"
+      },
+      "thumbnail_uri": "icon/light_cone/23047.png"
+    },
+    {
+      "id": "23048",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "金血銘刻的時代",
+        "zh-CN": "金血铭刻的时代",
+        "de-DE": "Zeitalter des goldenen Blutes",
+        "en-US": "Epoch Etched in Golden Blood",
+        "es-419": "Era grabada en sangre dorada",
+        "fr-FR": "Une ère gravée dans le sang doré",
+        "id-ID": "Epoch Etched in Golden Blood",
+        "ja-JP": "黄金の血で刻む時代",
+        "ko-KR": "황금 피가 새긴 시대",
+        "pt-BR": "Era Gravada pelo Sangue Dourado",
+        "ru-RU": "Эпоха золотой крови",
+        "th-TH": "Epoch Etched in Golden Blood",
+        "vi-VN": "Thời Đại Máu Vàng Khắc Ghi"
+      },
+      "thumbnail_uri": "icon/light_cone/23048.png"
+    },
+    {
+      "id": "23049",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "致長夜的星光",
+        "zh-CN": "致长夜的星光",
+        "de-DE": "Auf das Sternenlicht der langen Nacht",
+        "en-US": "To Evernight's Stars",
+        "es-419": "A la estrella de la larga noche",
+        "fr-FR": "Jusqu'aux étoiles de l'Éternuitée",
+        "id-ID": "To Evernight's Stars",
+        "ja-JP": "長き夜に輝く星へ",
+        "ko-KR": "긴 밤의 별빛에게",
+        "pt-BR": "Ao Brilho Estelar da Noite Eterna",
+        "ru-RU": "Звёздному свету во тьме",
+        "th-TH": "To Evernight's Stars",
+        "vi-VN": "Gửi Ánh Sao Của Đêm Dài"
+      },
+      "thumbnail_uri": "icon/light_cone/23049.png"
+    },
+    {
+      "id": "23050",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "勿忘她的火焰",
+        "zh-CN": "勿忘她的火焰",
+        "de-DE": "Vergiss ihre Flamme niemals",
+        "en-US": "Never Forget Her Flame",
+        "es-419": "No olvides su fuego",
+        "fr-FR": "Une flamme à graver",
+        "id-ID": "Never Forget Her Flame",
+        "ja-JP": "彼女の炎を忘れずに",
+        "ko-KR": "그녀의 불꽃을 잊지 말라",
+        "pt-BR": "Nunca Esqueça Sua Chama",
+        "ru-RU": "Не забывай её пламя",
+        "th-TH": "Never Forget Her Flame",
+        "vi-VN": "Đừng Quên Ngọn Lửa Của Cô Ấy"
+      },
+      "thumbnail_uri": "icon/light_cone/23050.png"
+    },
+    {
+      "id": "23051",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "縱然山河萬程",
+        "zh-CN": "纵然山河万程",
+        "de-DE": "Selbst über endlose Lande",
+        "en-US": "Though Worlds Apart",
+        "es-419": "A través de montañas y ríos",
+        "fr-FR": "Par-delà les paysages infinis",
+        "id-ID": "Though Worlds Apart",
+        "ja-JP": "万里の山河を越えて",
+        "ko-KR": "끝없는 산과 강을 거치더라도",
+        "pt-BR": "Ainda que o Caminho Seja Longo",
+        "ru-RU": "Пусть простор бескраен",
+        "th-TH": "Though Worlds Apart",
+        "vi-VN": "Dù Núi Sông Vạn Dặm"
+      },
+      "thumbnail_uri": "icon/light_cone/23051.png"
+    },
+    {
+      "id": "23052",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "愛如此刻永恆",
+        "zh-CN": "爱如此刻永恒",
+        "de-DE": "Liebe, so ewig wie dieser Moment",
+        "en-US": "This Love, Forever",
+        "es-419": "Amor eterno como este momento",
+        "fr-FR": "Éternel amour",
+        "id-ID": "This Love, Forever",
+        "ja-JP": "愛はいま永遠に",
+        "ko-KR": "이 순간처럼 영원한 사랑",
+        "pt-BR": "Instante de Eterno Amor",
+        "ru-RU": "Как этот миг вечна любовь",
+        "th-TH": "This Love, Forever",
+        "vi-VN": "Nguyện Yêu Như Lúc Này, Mãi Mãi"
+      },
+      "thumbnail_uri": "icon/light_cone/23052.png"
+    },
+    {
+      "id": "23053",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "花花世界迷人眼",
+        "zh-CN": "花花世界迷人眼",
+        "de-DE": "Bezaubert von einer blumigen Welt",
+        "en-US": "Dazzled by a Flowery World",
+        "es-419": "El cautivador mundochispa",
+        "fr-FR": "Écran d'artifice",
+        "id-ID": "Dazzled by a Flowery World",
+        "ja-JP": "きらびやかな世界",
+        "ko-KR": "눈부신 파키의 세상",
+        "pt-BR": "Deslumbramento Por Um Mundo Florido",
+        "ru-RU": "Зачарованные царством огоньков",
+        "th-TH": "Dazzled by a Flowery World",
+        "vi-VN": "Thế Giới Hoa Lệ Choáng Ngợp"
+      },
+      "thumbnail_uri": "icon/light_cone/23053.png"
+    },
+    {
+      "id": "23054",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "當她決定看見",
+        "zh-CN": "当她决定看见",
+        "de-DE": "Der Entschluss zu sehen",
+        "en-US": "When She Decided to See",
+        "es-419": "Cuando se decidió a ver",
+        "fr-FR": "Lorsqu'elle décida de voir",
+        "id-ID": "When She Decided to See",
+        "ja-JP": "彼女が視ると決めた時",
+        "ko-KR": "그녀가 보기로 결심했을 때",
+        "pt-BR": "Quando Ela Decidiu Ver",
+        "ru-RU": "Когда она решилась увидеть",
+        "th-TH": "When She Decided to See",
+        "vi-VN": "Khi Cô Ấy Quyết Định Nhìn Thấy"
+      },
+      "thumbnail_uri": "icon/light_cone/23054.png"
+    },
+    {
+      "id": "23055",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "獻給明日的色彩",
+        "zh-CN": "献给明日的色彩",
+        "de-DE": "Farben für morgen",
+        "en-US": "Colors for Tomorrow",
+        "es-419": "Colores para el mañana",
+        "fr-FR": "Couleurs dédiées au lendemain",
+        "id-ID": "Colors for Tomorrow",
+        "ja-JP": "明日に捧げる色",
+        "ko-KR": "내일에 바치는 색채",
+        "pt-BR": "Cores para o Amanhã",
+        "ru-RU": "Цвета для завтрашнего дня",
+        "th-TH": "Colors for Tomorrow",
+        "vi-VN": "Sắc Màu Dành Tặng Cho Ngày Mai"
+      },
+      "thumbnail_uri": "icon/light_cone/23055.png"
+    },
+    {
+      "id": "23056",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "一場謊言的終幕",
+        "zh-CN": "一场谎言的终幕",
+        "de-DE": "Das Finale einer Lüge",
+        "en-US": "The Finale of a Lie",
+        "es-419": "El final de una mentira",
+        "fr-FR": "Bas les masques",
+        "id-ID": "The Finale of a Lie",
+        "ja-JP": "或る嘘の終幕",
+        "ko-KR": "거짓말의 종막",
+        "pt-BR": "O Fim de uma Mentira",
+        "ru-RU": "Эпилог лжи",
+        "th-TH": "The Finale of a Lie",
+        "vi-VN": "Màn Kết Của Một Lời Nói Dối"
+      },
+      "thumbnail_uri": "icon/light_cone/23056.png"
+    },
+    {
+      "id": "23057",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "歡迎來到銀河城",
+        "zh-CN": "欢迎来到银河城",
+        "de-DE": "Willkommen in der kosmischen Stadt",
+        "en-US": "Welcome to the Cosmic City",
+        "es-419": "Bienvenidos a la ciudad cósmica",
+        "fr-FR": "Terrain de jeu universel",
+        "id-ID": "Welcome to the Cosmic City",
+        "ja-JP": "銀河シティへようこそ",
+        "ko-KR": "갤럭시 시티에 오신 것을 환영합니다",
+        "pt-BR": "Bem-vindo à Cidade Cósmica",
+        "ru-RU": "Добро пожаловать в космический город",
+        "th-TH": "Welcome to the Cosmic City",
+        "vi-VN": "Chào Mừng Đến Với Thành Phố Vũ Trụ"
+      },
+      "thumbnail_uri": "icon/light_cone/23057.png"
+    },
+    {
+      "id": "23058",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "邂逅於下一個花季",
+        "zh-CN": "邂逅于下一个花季",
+        "de-DE": "Begegnung in der nächsten Blütezeit",
+        "en-US": "Until the Flowers Bloom Again",
+        "es-419": "Encuentro en la próxima primavera",
+        "fr-FR": "Printemps des retrouvailles",
+        "id-ID": "Until the Flowers Bloom Again",
+        "ja-JP": "再び花が咲く季節に",
+        "ko-KR": "다음 꽃피는 계절의 만남",
+        "pt-BR": "Um Encontro na Próxima Primavera",
+        "ru-RU": "Пока не распустятся цветы",
+        "th-TH": "Until the Flowers Bloom Again",
+        "vi-VN": "Hẹn Gặp Mùa Hoa Tới"
+      },
+      "thumbnail_uri": "icon/light_cone/23058.png"
+    },
+    {
+      "id": "23059",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "灼盡煉獄的新骸",
+        "zh-CN": "灼尽炼狱的新骸",
+        "de-DE": "Neue Überreste des versengenden Fegefeuers",
+        "en-US": "Reforged in Hellfire",
+        "es-419": "Nuevo cuerpo del averno ardiente",
+        "fr-FR": "Refonte infernale",
+        "id-ID": "Reforged in Hellfire",
+        "ja-JP": "煉獄に焼かれし新身",
+        "ko-KR": "연옥을 불사른 새로운 몸",
+        "pt-BR": "Reforjado nas Chamas do Inferno",
+        "ru-RU": "Перерождённый в пламени",
+        "th-TH": "Reforged in Hellfire",
+        "vi-VN": "Hình Hài Tái Sinh Từ Hỏa Ngục"
+      },
+      "thumbnail_uri": "icon/light_cone/23059.png"
+    },
+    {
+      "id": "23060",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "當一顆星照亮夜空",
+        "zh-CN": "当一颗星照亮夜空",
+        "de-DE": "Wenn ein Stern den Nachthimmel erhellt",
+        "en-US": "A Star That Lights the Night",
+        "es-419": "Cuando una estrella ilumina la noche",
+        "fr-FR": "Une étoile illuminant la nuit",
+        "id-ID": "A Star That Lights the Night",
+        "ja-JP": "夜を照らす導きの星",
+        "ko-KR": "별이 밤하늘을 밝힐 때",
+        "pt-BR": "Quando uma Estrela Ilumina o Céu Noturno",
+        "ru-RU": "Когда звезда озаряет ночное небо",
+        "th-TH": "A Star That Lights the Night",
+        "vi-VN": "Khi Một Vì Sao Chiếu Sáng Trời Đêm"
+      },
+      "thumbnail_uri": "icon/light_cone/23060.png"
+    },
+    {
+      "id": "23061",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "星火悄然閃耀",
+        "zh-CN": "星火悄然闪耀",
+        "de-DE": "Die leise flackernde Sternenflamme",
+        "en-US": "Flickering Stars",
+        "es-419": "Destelleos silentes",
+        "fr-FR": "Étoiles scintillantes",
+        "id-ID": "Flickering Stars",
+        "ja-JP": "静かに瞬く小さな火",
+        "ko-KR": "고요히 빛나는 불티",
+        "pt-BR": "Estrelas Cintilantes",
+        "ru-RU": "Мерцающие звёзды",
+        "th-TH": "Flickering Stars",
+        "vi-VN": "Ngọn Lửa Nhỏ Thầm Lặng Tỏa Sáng"
+      },
+      "thumbnail_uri": "icon/light_cone/23061.png"
+    },
+    {
+      "id": "23062",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "所見即我",
+        "zh-CN": "所见即我",
+        "de-DE": "Ich bin, wie du mich siehst",
+        "en-US": "I Am As You Behold",
+        "es-419": "Soy lo que ves",
+        "fr-FR": "Je suis tel que tu me vois",
+        "id-ID": "I Am As You Behold",
+        "ja-JP": "在るがままの我",
+        "ko-KR": "보이는 것이 곧 나",
+        "pt-BR": "Eu Sou Como Tu Me Vês",
+        "ru-RU": "Я - всё, что пред взором",
+        "th-TH": "I Am As You Behold",
+        "vi-VN": "Ngươi Thấy Chính Là Ta"
+      },
+      "thumbnail_uri": "icon/light_cone/23062.png"
+    },
+    {
+      "id": "23063",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "你將起身歌唱",
+        "zh-CN": "你将起身歌唱",
+        "de-DE": "Steh auf und sing",
+        "en-US": "Rise and Sing",
+        "es-419": "Levántate y canta",
+        "fr-FR": "À vous !",
+        "id-ID": "Rise and Sing",
+        "ja-JP": "立ち上がり高らかな歌を",
+        "ko-KR": "그대는 나아가 노래하리니",
+        "pt-BR": "Levanta e Canta",
+        "ru-RU": "Встань и пой",
+        "th-TH": "Rise and Sing",
+        "vi-VN": "Bạn Sẽ Đứng Dậy Cất Tiếng Hát"
+      },
+      "thumbnail_uri": "icon/light_cone/23063.png"
+    },
+    {
+      "id": "23064",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "向浪花擲下盛夏",
+        "zh-CN": "向浪花掷下盛夏",
+        "de-DE": "Hochsommer auf den Wellen",
+        "en-US": "Summer Rides the Surf",
+        "es-419": "Verano entre olas",
+        "fr-FR": "Un déferlement d'été",
+        "id-ID": "Summer Rides the Surf",
+        "ja-JP": "波しぶきが躍る夏へ",
+        "ko-KR": "파도에 내던진 한여름",
+        "pt-BR": "Surfando a Onda do Verão",
+        "ru-RU": "Лето в волнах",
+        "th-TH": "Summer Rides the Surf",
+        "vi-VN": "Ném Mùa Hè Vào Bọt Sóng"
+      },
+      "thumbnail_uri": "icon/light_cone/23064.png"
+    },
+    {
+      "id": "23065",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "當第一聲「阿哈」響起",
+        "zh-CN": "当第一声「阿哈」响起",
+        "de-DE": "Beim ersten Echo von Aha",
+        "en-US": "Upon the First Echo of \"Aha\"",
+        "es-419": "Al primer eco de Aha",
+        "fr-FR": "Au premier écho d'Aha",
+        "id-ID": "Upon the First Echo of \"Aha\"",
+        "ja-JP": "はじめの「アッハ」が響く時",
+        "ko-KR": "「아하」가 처음 울리는 순간",
+        "pt-BR": "Sobre o Primeiro Eco de \"Aha\"",
+        "ru-RU": "Когда раздаётся первое «аха»",
+        "th-TH": "Upon the First Echo of \"Aha\"",
+        "vi-VN": "Khi Tiếng \"Aha\" Đầu Tiên Vang Lên"
+      },
+      "thumbnail_uri": "icon/light_cone/23065.png"
+    },
+    {
+      "id": "23066",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "雨天請勿排班",
+        "zh-CN": "雨天请勿排班",
+        "de-DE": "Keine Schichten an Regentagen",
+        "en-US": "No Shifts on Rainy Days",
+        "es-419": "No trabajo en días de lluvia",
+        "fr-FR": "Pas de service les jours de pluie",
+        "id-ID": "No Shifts on Rainy Days",
+        "ja-JP": "雨の日はシフトに入れないで",
+        "ko-KR": "비 오는 날엔 근무 배정 금지",
+        "pt-BR": "Sem Escala em Dias de Chuva",
+        "ru-RU": "Никаких смен в дождь",
+        "th-TH": "No Shifts on Rainy Days",
+        "vi-VN": "Vui Lòng Không Xếp Lịch Vào Ngày Mưa"
+      },
+      "thumbnail_uri": "icon/light_cone/23066.png"
+    },
+    {
+      "id": "23067",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "閃亮如她",
+        "zh-CN": "闪亮如她",
+        "de-DE": "Strahlend wie sie",
+        "en-US": "Shine Bright Like Her",
+        "es-419": "Como los haces de luz",
+        "fr-FR": "D'une même lueur",
+        "id-ID": "Shine Bright Like Her",
+        "ja-JP": "彼女のように耀いて",
+        "ko-KR": "밝게 빛나는 그녀처럼",
+        "pt-BR": "Brilhe Tão Intensamente Quanto Ela",
+        "ru-RU": "Сияй как она",
+        "th-TH": "Shine Bright Like Her",
+        "vi-VN": "Tỏa Sáng Như Cô Ấy"
+      },
+      "thumbnail_uri": "icon/light_cone/23067.png"
+    },
+    {
+      "id": "24000",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "記一位星神的殞落",
+        "zh-CN": "记一位星神的陨落",
+        "de-DE": "Der Niedergang eines Äons",
+        "en-US": "On the Fall of an Aeon",
+        "es-419": "Sobre la caída de un Eón",
+        "fr-FR": "La chute d'un Aiôn",
+        "id-ID": "On the Fall of an Aeon",
+        "ja-JP": "とある星神の殞落を記す",
+        "ko-KR": "어떤 에이언즈의 몰락",
+        "pt-BR": "Na Queda de Um Aeon",
+        "ru-RU": "О падении Эона",
+        "th-TH": "On the Fall of an Aeon",
+        "vi-VN": "Sự Sụp Đổ Của Aeon"
+      },
+      "thumbnail_uri": "icon/light_cone/24000.png"
+    },
+    {
+      "id": "24001",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "星海巡航",
+        "zh-CN": "星海巡航",
+        "de-DE": "Fahrt durch das Sternenmeer",
+        "en-US": "Cruising in the Stellar Sea",
+        "es-419": "Crucero estelar",
+        "fr-FR": "Exploration de la mer stellaire",
+        "id-ID": "Cruising in the Stellar Sea",
+        "ja-JP": "星海巡航",
+        "ko-KR": "별바다 순항",
+        "pt-BR": "Percorrendo o Mar Estelar",
+        "ru-RU": "Круиз по галактике",
+        "th-TH": "Cruising in the Stellar Sea",
+        "vi-VN": "Du Hành Trên Biển Sao"
+      },
+      "thumbnail_uri": "icon/light_cone/24001.png"
+    },
+    {
+      "id": "24002",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "記憶的質料",
+        "zh-CN": "记忆的质料",
+        "de-DE": "Textur der Erinnerungen",
+        "en-US": "Texture of Memories",
+        "es-419": "La textura de los recuerdos",
+        "fr-FR": "Texture des Mémoires",
+        "id-ID": "Texture of Memories",
+        "ja-JP": "記憶の素材",
+        "ko-KR": "기억의 소재",
+        "pt-BR": "Textura de Memórias",
+        "ru-RU": "Материя памяти",
+        "th-TH": "Texture of Memories",
+        "vi-VN": "Chất Liệu Ký Ức"
+      },
+      "thumbnail_uri": "icon/light_cone/24002.png"
+    },
+    {
+      "id": "24003",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "孤獨的療癒",
+        "zh-CN": "孤独的疗愈",
+        "de-DE": "Einzelne Heilung",
+        "en-US": "Solitary Healing",
+        "es-419": "Sanación solitaria",
+        "fr-FR": "Remède à la solitude",
+        "id-ID": "Solitary Healing",
+        "ja-JP": "孤独の癒し",
+        "ko-KR": "고독의 치유",
+        "pt-BR": "Cura Solitária",
+        "ru-RU": "Одинокое исцеление",
+        "th-TH": "Solitary Healing",
+        "vi-VN": "Một Mình Chữa Trị"
+      },
+      "thumbnail_uri": "icon/light_cone/24003.png"
+    },
+    {
+      "id": "24004",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "不息的演算",
+        "zh-CN": "不息的演算",
+        "de-DE": "Unermüdliche Berechnung",
+        "en-US": "Eternal Calculus",
+        "es-419": "Cálculo interminable",
+        "fr-FR": "Calcul éternel",
+        "id-ID": "Eternal Calculus",
+        "ja-JP": "絶え間ない演算",
+        "ko-KR": "멈추지 않는 연산",
+        "pt-BR": "Cálculo Ininterrupto",
+        "ru-RU": "Беспрерывные вычисления",
+        "th-TH": "Eternal Calculus",
+        "vi-VN": "Ngoại Suy Vô Tận"
+      },
+      "thumbnail_uri": "icon/light_cone/24004.png"
+    },
+    {
+      "id": "24005",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "記憶永不落幕",
+        "zh-CN": "记忆永不落幕",
+        "de-DE": "Der Vorhang der Erinnerung fällt nie",
+        "en-US": "Memory's Curtain Never Falls",
+        "es-419": "Sobre los recuerdos nunca cae el telón",
+        "fr-FR": "Le rideau de la mémoire ne tombe jamais",
+        "id-ID": "Memory's Curtain Never Falls",
+        "ja-JP": "尽きぬ追憶",
+        "ko-KR": "기억은 영원히 막을 내리지 않는다",
+        "pt-BR": "As Cortinas da Memória Nunca Caem",
+        "ru-RU": "Не падёт занавес памяти",
+        "th-TH": "Memory's Curtain Never Falls",
+        "vi-VN": "Ký Ức Không Bao Giờ Hạ Màn"
+      },
+      "thumbnail_uri": "icon/light_cone/24005.png"
+    },
+    {
+      "id": "24006",
+      "category": "light_cone",
+      "name_i18n": {
+        "zh-TW": "歡愉滿溢祝福",
+        "zh-CN": "欢愉满溢祝福",
+        "de-DE": "Hochgefühl voller Segen",
+        "en-US": "Elation Brimming With Blessings",
+        "es-419": "Exultación desbordante de bendiciones",
+        "fr-FR": "Eau bénite de l'Allégresse",
+        "id-ID": "Elation Brimming With Blessings",
+        "ja-JP": "愉悦溢れる祝福",
+        "ko-KR": "넘치는 환락의 축복",
+        "pt-BR": "Euforia Repleta de Bênçãos",
+        "ru-RU": "Переполненная благословением Радость",
+        "th-TH": "Elation Brimming With Blessings",
+        "vi-VN": "Chúc Phúc Tràn Đầy Vui Vẻ"
+      },
+      "thumbnail_uri": "icon/light_cone/24006.png"
+    }
+  ]
+}

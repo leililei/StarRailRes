@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1414",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "丹恆•騰荒",
+    "zh-CN": "丹恒•腾荒",
+    "de-DE": "Dan Heng – Permansor Terrae",
+    "en-US": "Dan Heng • Permansor Terrae",
+    "es-419": "Dan Heng - Permansor Terrae",
+    "fr-FR": "Dan Heng • Permansor Terrae",
+    "id-ID": "Dan Heng • Permansor Terrae",
+    "ja-JP": "丹恒・騰荒",
+    "ko-KR": "단항•등황",
+    "pt-BR": "Dan Heng - Permansor Terrae",
+    "ru-RU": "Дань Хэн: Освободитель Пустошей",
+    "th-TH": "Dan Heng - จ้าวทระนงคงปฐพี",
+    "vi-VN": "Dan Heng - Permansor Terrae"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1414.png",
+    "thumbnail_uri": "icon/character/1414.png"
+  }
+}

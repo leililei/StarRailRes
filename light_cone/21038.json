@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21038",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "在火的遠處",
+    "zh-CN": "在火的远处",
+    "de-DE": "Feuer in der Ferne",
+    "en-US": "Flames Afar",
+    "es-419": "Lejos del fuego",
+    "fr-FR": "Flammes lointaines",
+    "id-ID": "Flames Afar",
+    "ja-JP": "烈火の彼方",
+    "ko-KR": "불의 먼 곳에서",
+    "pt-BR": "Chamas Distantes",
+    "ru-RU": "Вдали от огня",
+    "th-TH": "Flames Afar",
+    "vi-VN": "Ở Nơi Xa Ngọn Lửa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21038.png",
+    "thumbnail_uri": "icon/light_cone/21038.png"
+  }
+}

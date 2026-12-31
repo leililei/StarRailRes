@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23060",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "當一顆星照亮夜空",
+    "zh-CN": "当一颗星照亮夜空",
+    "de-DE": "Wenn ein Stern den Nachthimmel erhellt",
+    "en-US": "A Star That Lights the Night",
+    "es-419": "Cuando una estrella ilumina la noche",
+    "fr-FR": "Une étoile illuminant la nuit",
+    "id-ID": "A Star That Lights the Night",
+    "ja-JP": "夜を照らす導きの星",
+    "ko-KR": "별이 밤하늘을 밝힐 때",
+    "pt-BR": "Quando uma Estrela Ilumina o Céu Noturno",
+    "ru-RU": "Когда звезда озаряет ночное небо",
+    "th-TH": "A Star That Lights the Night",
+    "vi-VN": "Khi Một Vì Sao Chiếu Sáng Trời Đêm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23060.png",
+    "thumbnail_uri": "icon/light_cone/23060.png"
+  }
+}

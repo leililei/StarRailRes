@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23011",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "她已閉上雙眼",
+    "zh-CN": "她已闭上双眼",
+    "de-DE": "Ihre Augen sind bereits geschlossen",
+    "en-US": "She Already Shut Her Eyes",
+    "es-419": "Ya ha cerrado los ojos",
+    "fr-FR": "Elle a déjà fermé les yeux",
+    "id-ID": "She Already Shut Her Eyes",
+    "ja-JP": "閉ざした瞳",
+    "ko-KR": "그녀는 두 눈을 감았네",
+    "pt-BR": "Ela Já Fechou Seus Olhos",
+    "ru-RU": "Она закрыла глаза",
+    "th-TH": "She Already Shut Her Eyes",
+    "vi-VN": "Đôi Mắt Đã Nhắm Lại"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23011.png",
+    "thumbnail_uri": "icon/light_cone/23011.png"
+  }
+}

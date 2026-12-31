@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21047",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "黑夜如影隨行",
+    "zh-CN": "黑夜如影随行",
+    "de-DE": "Die Nacht der langen Schatten",
+    "en-US": "Shadowed by Night",
+    "es-419": "La sombra de la noche",
+    "fr-FR": "Nuit des ombres",
+    "id-ID": "Shadowed by Night",
+    "ja-JP": "夜は影のように付き纏う",
+    "ko-KR": "그림자처럼 뒤따르는 밤",
+    "pt-BR": "Sombreado pela Noite",
+    "ru-RU": "Скрытый в ночной тени",
+    "th-TH": "Shadowed by Night",
+    "vi-VN": "Bóng Tối Đồng Hành"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21047.png",
+    "thumbnail_uri": "icon/light_cone/21047.png"
+  }
+}

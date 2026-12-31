@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21012",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "秘密誓心",
+    "zh-CN": "秘密誓心",
+    "de-DE": "Ein geheimes Gelübde",
+    "en-US": "A Secret Vow",
+    "es-419": "Juramento secreto",
+    "fr-FR": "Vœu secret",
+    "id-ID": "A Secret Vow",
+    "ja-JP": "秘密の誓い",
+    "ko-KR": "비밀 맹세",
+    "pt-BR": "Um Voto Secreto",
+    "ru-RU": "Тайная клятва",
+    "th-TH": "A Secret Vow",
+    "vi-VN": "Lời Thề Bí Mật"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21012.png",
+    "thumbnail_uri": "icon/light_cone/21012.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23027",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "駛向第二次生命",
+    "zh-CN": "驶向第二次生命",
+    "de-DE": "Auf zu einem zweiten Leben",
+    "en-US": "Sailing Towards a Second Life",
+    "es-419": "Hacia una segunda vida",
+    "fr-FR": "Le début d'une seconde vie",
+    "id-ID": "Sailing Towards a Second Life",
+    "ja-JP": "二度目の生に向かって",
+    "ko-KR": "두 번째 생명을 향해",
+    "pt-BR": "Velejando em Direção a uma Segunda Vida",
+    "ru-RU": "Отплытие ко второй жизни",
+    "th-TH": "Sailing Towards a Second Life",
+    "vi-VN": "Hướng Đến Sinh Mệnh Thứ Hai"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23027.png",
+    "thumbnail_uri": "icon/light_cone/23027.png"
+  }
+}

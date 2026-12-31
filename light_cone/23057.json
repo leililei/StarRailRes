@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23057",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "歡迎來到銀河城",
+    "zh-CN": "欢迎来到银河城",
+    "de-DE": "Willkommen in der kosmischen Stadt",
+    "en-US": "Welcome to the Cosmic City",
+    "es-419": "Bienvenidos a la ciudad cósmica",
+    "fr-FR": "Terrain de jeu universel",
+    "id-ID": "Welcome to the Cosmic City",
+    "ja-JP": "銀河シティへようこそ",
+    "ko-KR": "갤럭시 시티에 오신 것을 환영합니다",
+    "pt-BR": "Bem-vindo à Cidade Cósmica",
+    "ru-RU": "Добро пожаловать в космический город",
+    "th-TH": "Welcome to the Cosmic City",
+    "vi-VN": "Chào Mừng Đến Với Thành Phố Vũ Trụ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23057.png",
+    "thumbnail_uri": "icon/light_cone/23057.png"
+  }
+}

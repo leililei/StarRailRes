@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23016",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "煩惱著，幸福著",
+    "zh-CN": "烦恼着，幸福着",
+    "de-DE": "Besorgt doch glückselig",
+    "en-US": "Worrisome, Blissful",
+    "es-419": "Preocupaciones y felicidad",
+    "fr-FR": "Inquiétude et soulagement",
+    "id-ID": "Worrisome, Blissful",
+    "ja-JP": "悩んで笑って",
+    "ko-KR": "고민, 그리고 행복",
+    "pt-BR": "Inquietante, Extasiante",
+    "ru-RU": "Тревога и блаженство",
+    "th-TH": "Worrisome, Blissful",
+    "vi-VN": "Phiền Não, Hạnh Phúc"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23016.png",
+    "thumbnail_uri": "icon/light_cone/23016.png"
+  }
+}

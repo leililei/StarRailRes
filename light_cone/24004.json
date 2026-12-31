@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "24004",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "不息的演算",
+    "zh-CN": "不息的演算",
+    "de-DE": "Unermüdliche Berechnung",
+    "en-US": "Eternal Calculus",
+    "es-419": "Cálculo interminable",
+    "fr-FR": "Calcul éternel",
+    "id-ID": "Eternal Calculus",
+    "ja-JP": "絶え間ない演算",
+    "ko-KR": "멈추지 않는 연산",
+    "pt-BR": "Cálculo Ininterrupto",
+    "ru-RU": "Беспрерывные вычисления",
+    "th-TH": "Eternal Calculus",
+    "vi-VN": "Ngoại Suy Vô Tận"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/24004.png",
+    "thumbnail_uri": "icon/light_cone/24004.png"
+  }
+}

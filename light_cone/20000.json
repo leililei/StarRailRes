@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20000",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "鋒鏑",
+    "zh-CN": "锋镝",
+    "de-DE": "Pfeile",
+    "en-US": "Arrows",
+    "es-419": "Flechas",
+    "fr-FR": "Flèches",
+    "id-ID": "Arrows",
+    "ja-JP": "矢じり",
+    "ko-KR": "화살촉",
+    "pt-BR": "Flechas",
+    "ru-RU": "Стрелы",
+    "th-TH": "Arrows",
+    "vi-VN": "Mũi Tên"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20000.png",
+    "thumbnail_uri": "icon/light_cone/20000.png"
+  }
+}

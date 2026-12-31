@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23067",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "閃亮如她",
+    "zh-CN": "闪亮如她",
+    "de-DE": "Strahlend wie sie",
+    "en-US": "Shine Bright Like Her",
+    "es-419": "Como los haces de luz",
+    "fr-FR": "D'une même lueur",
+    "id-ID": "Shine Bright Like Her",
+    "ja-JP": "彼女のように耀いて",
+    "ko-KR": "밝게 빛나는 그녀처럼",
+    "pt-BR": "Brilhe Tão Intensamente Quanto Ela",
+    "ru-RU": "Сияй как она",
+    "th-TH": "Shine Bright Like Her",
+    "vi-VN": "Tỏa Sáng Như Cô Ấy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23067.png",
+    "thumbnail_uri": "icon/light_cone/23067.png"
+  }
+}

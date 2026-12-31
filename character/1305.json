@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1305",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "真理醫生",
+    "zh-CN": "真理医生",
+    "de-DE": "Dr. Wahrheit",
+    "en-US": "Dr. Ratio",
+    "es-419": "Dr. Ratio",
+    "fr-FR": "Dr Ratio",
+    "id-ID": "Dr. Ratio",
+    "ja-JP": "Dr.レイシオ",
+    "ko-KR": "Dr. 레이시오",
+    "pt-BR": "Dr. Ratio",
+    "ru-RU": "Доктор Рацио",
+    "th-TH": "Dr. Ratio",
+    "vi-VN": "Dr. Ratio"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1305.png",
+    "thumbnail_uri": "icon/character/1305.png"
+  }
+}

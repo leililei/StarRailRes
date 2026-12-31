@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1014",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "Saber",
+    "zh-CN": "Saber",
+    "de-DE": "Saber",
+    "en-US": "Saber",
+    "es-419": "Saber",
+    "fr-FR": "Saber",
+    "id-ID": "Saber",
+    "ja-JP": "セイバー",
+    "ko-KR": "세이버",
+    "pt-BR": "Saber",
+    "ru-RU": "Сэйбер",
+    "th-TH": "Saber",
+    "vi-VN": "Saber"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1014.png",
+    "thumbnail_uri": "icon/character/1014.png"
+  }
+}

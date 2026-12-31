@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23002",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "無可取代的東西",
+    "zh-CN": "无可取代的东西",
+    "de-DE": "Etwas Unersetzliches",
+    "en-US": "Something Irreplaceable",
+    "es-419": "Algo insustituible",
+    "fr-FR": "Quelque chose d'irremplaçable",
+    "id-ID": "Something Irreplaceable",
+    "ja-JP": "かけがえのないもの",
+    "ko-KR": "대체할 수 없는 것",
+    "pt-BR": "Algo Insubstituível",
+    "ru-RU": "Что-то незаменимое",
+    "th-TH": "Something Irreplaceable",
+    "vi-VN": "Vật Không Thể Thay Thế"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23002.png",
+    "thumbnail_uri": "icon/light_cone/23002.png"
+  }
+}

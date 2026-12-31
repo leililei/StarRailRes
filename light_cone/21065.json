@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21065",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "今日好手氣",
+    "zh-CN": "今日好手气",
+    "de-DE": "Glück des Tages",
+    "en-US": "Today's Good Luck",
+    "es-419": "La buena suerte de hoy",
+    "fr-FR": "Un jour de chance",
+    "id-ID": "Today's Good Luck",
+    "ja-JP": "今日は好運",
+    "ko-KR": "오늘의 행운",
+    "pt-BR": "Boa Sorte de Hoje",
+    "ru-RU": "Благоприятный день",
+    "th-TH": "Today's Good Luck",
+    "vi-VN": "Hôm Nay May Mắn Đấy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21065.png",
+    "thumbnail_uri": "icon/light_cone/21065.png"
+  }
+}

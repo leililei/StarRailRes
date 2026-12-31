@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21007",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "同一種心情",
+    "zh-CN": "同一种心情",
+    "de-DE": "Gefühl der Gemeinsamkeit",
+    "en-US": "Shared Feeling",
+    "es-419": "Sentimiento compartido",
+    "fr-FR": "Sentiment partagé",
+    "id-ID": "Shared Feeling",
+    "ja-JP": "同じ気持ち",
+    "ko-KR": "같은 심정",
+    "pt-BR": "Sentimento Compartilhado",
+    "ru-RU": "Общие чувства",
+    "th-TH": "Shared Feeling",
+    "vi-VN": "Cùng Một Tâm Trạng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21007.png",
+    "thumbnail_uri": "icon/light_cone/21007.png"
+  }
+}

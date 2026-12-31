@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23005",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "制勝的瞬間",
+    "zh-CN": "制胜的瞬间",
+    "de-DE": "Moment des Sieges",
+    "en-US": "Moment of Victory",
+    "es-419": "El momento de la victoria",
+    "fr-FR": "Moment de victoire",
+    "id-ID": "Moment of Victory",
+    "ja-JP": "勝利の刹那",
+    "ko-KR": "승리의 순간",
+    "pt-BR": "Momento de Vitória",
+    "ru-RU": "Момент победы",
+    "th-TH": "Moment of Victory",
+    "vi-VN": "Giây Phút Thắng Lợi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23005.png",
+    "thumbnail_uri": "icon/light_cone/23005.png"
+  }
+}

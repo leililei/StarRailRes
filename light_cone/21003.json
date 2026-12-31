@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "唯有沉默",
+    "zh-CN": "唯有沉默",
+    "de-DE": "Nur die Stille bleibt",
+    "en-US": "Only Silence Remains",
+    "es-419": "Solo queda silencio",
+    "fr-FR": "Seul le silence subsiste",
+    "id-ID": "Only Silence Remains",
+    "ja-JP": "沈黙のみ",
+    "ko-KR": "침묵만이",
+    "pt-BR": "Apenas o Silêncio Sobrou",
+    "ru-RU": "Остаётся лишь тишина",
+    "th-TH": "Only Silence Remains",
+    "vi-VN": "Sự Trầm Mặc Duy Nhất"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21003.png",
+    "thumbnail_uri": "icon/light_cone/21003.png"
+  }
+}

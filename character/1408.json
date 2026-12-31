@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1408",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "白厄",
+    "zh-CN": "白厄",
+    "de-DE": "Phainon",
+    "en-US": "Phainon",
+    "es-419": "Fainón",
+    "fr-FR": "Phaénon",
+    "id-ID": "Phainon",
+    "ja-JP": "ファイノン",
+    "ko-KR": "파이논",
+    "pt-BR": "Phainon",
+    "ru-RU": "Фаенон",
+    "th-TH": "Phainon",
+    "vi-VN": "Phainon"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1408.png",
+    "thumbnail_uri": "icon/character/1408.png"
+  }
+}

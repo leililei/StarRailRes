@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21029",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "後會有期",
+    "zh-CN": "后会有期",
+    "de-DE": "Wir werden uns wiedersehen",
+    "en-US": "We Will Meet Again",
+    "es-419": "Volveremos a encontrarnos",
+    "fr-FR": "Ce n'est que partie remise",
+    "id-ID": "We Will Meet Again",
+    "ja-JP": "またお会いしましょう",
+    "ko-KR": "훗날 기약",
+    "pt-BR": "Ainda nos Veremos de Novo",
+    "ru-RU": "Мы ещё встретимся",
+    "th-TH": "We Will Meet Again",
+    "vi-VN": "Hẹn Gặp Lại"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21029.png",
+    "thumbnail_uri": "icon/light_cone/21029.png"
+  }
+}

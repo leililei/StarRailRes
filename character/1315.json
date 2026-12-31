@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1315",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "波提歐",
+    "zh-CN": "波提欧",
+    "de-DE": "Boothill",
+    "en-US": "Boothill",
+    "es-419": "Boothill",
+    "fr-FR": "Le Fossoyeur",
+    "id-ID": "Boothill",
+    "ja-JP": "ブートヒル",
+    "ko-KR": "부트힐",
+    "pt-BR": "Boothill",
+    "ru-RU": "Бутхилл",
+    "th-TH": "Boothill",
+    "vi-VN": "Boothill"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1315.png",
+    "thumbnail_uri": "icon/character/1315.png"
+  }
+}

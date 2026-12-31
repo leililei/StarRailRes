@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20004",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "幽邃",
+    "zh-CN": "幽邃",
+    "de-DE": "Leere",
+    "en-US": "Void",
+    "es-419": "Vacío",
+    "fr-FR": "Néant",
+    "id-ID": "Void",
+    "ja-JP": "幽邃",
+    "ko-KR": "그윽",
+    "pt-BR": "Vazio",
+    "ru-RU": "Пустота",
+    "th-TH": "Void",
+    "vi-VN": "Tĩnh Mịch"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20004.png",
+    "thumbnail_uri": "icon/light_cone/20004.png"
+  }
+}

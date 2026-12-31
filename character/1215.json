@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1215",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "寒鴉",
+    "zh-CN": "寒鸦",
+    "de-DE": "Hanya",
+    "en-US": "Hanya",
+    "es-419": "Hanya",
+    "fr-FR": "Hanya",
+    "id-ID": "Hanya",
+    "ja-JP": "寒鴉",
+    "ko-KR": "한아",
+    "pt-BR": "Hanya",
+    "ru-RU": "Ханья",
+    "th-TH": "Hanya",
+    "vi-VN": "Hanya"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1215.png",
+    "thumbnail_uri": "icon/character/1215.png"
+  }
+}

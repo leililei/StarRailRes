@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23043",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "謊言在風中飄揚",
+    "zh-CN": "谎言在风中飘扬",
+    "de-DE": "Vom Winde verwehte Lügen",
+    "en-US": "Lies Dance on the Breeze",
+    "es-419": "Mentiras que vuelan en el viento",
+    "fr-FR": "Mensonges au gré du vent",
+    "id-ID": "Lies Dance on the Breeze",
+    "ja-JP": "風に揺蕩う虚言",
+    "ko-KR": "바람에 흩날리는 거짓말",
+    "pt-BR": "Mentiras Dançando ao Vento",
+    "ru-RU": "Летящая по ветру ложь",
+    "th-TH": "Lies Dance on the Breeze",
+    "vi-VN": "Lời Nói Dối Bay Trong Gió"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23043.png",
+    "thumbnail_uri": "icon/light_cone/23043.png"
+  }
+}

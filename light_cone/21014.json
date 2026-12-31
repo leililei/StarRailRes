@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21014",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "此時恰好",
+    "zh-CN": "此时恰好",
+    "de-DE": "Perfektes Timing",
+    "en-US": "Perfect Timing",
+    "es-419": "El momento oportuno",
+    "fr-FR": "Timing parfait",
+    "id-ID": "Perfect Timing",
+    "ja-JP": "今が丁度",
+    "ko-KR": "알맞은 타이밍",
+    "pt-BR": "Momento Perfeito",
+    "ru-RU": "Идеальное время",
+    "th-TH": "Perfect Timing",
+    "vi-VN": "Vừa Đúng Lúc"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21014.png",
+    "thumbnail_uri": "icon/light_cone/21014.png"
+  }
+}

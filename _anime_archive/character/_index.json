@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "category_name_i18n": {
+    "zh-CN": "角色",
+    "en-US": "Character"
+  },
+  "count": 101,
+  "items": [
+    {
+      "id": "1001",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "三月七",
+        "zh-CN": "三月七",
+        "de-DE": "7. März",
+        "en-US": "March 7th",
+        "es-419": "Siete de Marzo",
+        "fr-FR": "March 7th",
+        "id-ID": "March 7th",
+        "ja-JP": "三月なのか",
+        "ko-KR": "Mar. 7th",
+        "pt-BR": "7 de Março",
+        "ru-RU": "Март 7",
+        "th-TH": "March 7th",
+        "vi-VN": "March 7th"
+      },
+      "thumbnail_uri": "icon/character/1001.png"
+    },
+    {
+      "id": "1002",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "丹恆",
+        "zh-CN": "丹恒",
+        "de-DE": "Dan Heng",
+        "en-US": "Dan Heng",
+        "es-419": "Dan Heng",
+        "fr-FR": "Dan Heng",
+        "id-ID": "Dan Heng",
+        "ja-JP": "丹恒",
+        "ko-KR": "단항",
+        "pt-BR": "Dan Heng",
+        "ru-RU": "Дань Хэн",
+        "th-TH": "Dan Heng",
+        "vi-VN": "Dan Heng"
+      },
+      "thumbnail_uri": "icon/character/1002.png"
+    },
+    {
+      "id": "1003",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "姬子",
+        "zh-CN": "姬子",
+        "de-DE": "Himeko",
+        "en-US": "Himeko",
+        "es-419": "Himeko",
+        "fr-FR": "Himeko",
+        "id-ID": "Himeko",
+        "ja-JP": "姫子",
+        "ko-KR": "히메코",
+        "pt-BR": "Himeko",
+        "ru-RU": "Химеко",
+        "th-TH": "Himeko",
+        "vi-VN": "Himeko"
+      },
+      "thumbnail_uri": "icon/character/1003.png"
+    },
+    {
+      "id": "1004",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "瓦爾特",
+        "zh-CN": "瓦尔特",
+        "de-DE": "Welt",
+        "en-US": "Welt",
+        "es-419": "Welt",
+        "fr-FR": "Welt",
+        "id-ID": "Welt",
+        "ja-JP": "ヴェルト",
+        "ko-KR": "웰트",
+        "pt-BR": "Welt",
+        "ru-RU": "Вельт",
+        "th-TH": "Welt",
+        "vi-VN": "Welt"
+      },
+      "thumbnail_uri": "icon/character/1004.png"
+    },
+    {
+      "id": "1005",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "卡芙卡",
+        "zh-CN": "卡芙卡",
+        "de-DE": "Kafka",
+        "en-US": "Kafka",
+        "es-419": "Kafka",
+        "fr-FR": "Kafka",
+        "id-ID": "Kafka",
+        "ja-JP": "カフカ",
+        "ko-KR": "카프카",
+        "pt-BR": "Kafka",
+        "ru-RU": "Кафка",
+        "th-TH": "Kafka",
+        "vi-VN": "Kafka"
+      },
+      "thumbnail_uri": "icon/character/1005.png"
+    },
+    {
+      "id": "1006",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "銀狼",
+        "zh-CN": "银狼",
+        "de-DE": "Silberwolf",
+        "en-US": "Silver Wolf",
+        "es-419": "Silver Wolf",
+        "fr-FR": "Louve d'argent",
+        "id-ID": "Silver Wolf",
+        "ja-JP": "銀狼",
+        "ko-KR": "은랑",
+        "pt-BR": "Loba Prateada",
+        "ru-RU": "Серебряный Волк",
+        "th-TH": "Silver Wolf",
+        "vi-VN": "Sói Bạc"
+      },
+      "thumbnail_uri": "icon/character/1006.png"
+    },
+    {
+      "id": "1008",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "阿蘭",
+        "zh-CN": "阿兰",
+        "de-DE": "Arlan",
+        "en-US": "Arlan",
+        "es-419": "Arlan",
+        "fr-FR": "Arlan",
+        "id-ID": "Arlan",
+        "ja-JP": "アーラン",
+        "ko-KR": "아를란",
+        "pt-BR": "Arlan",
+        "ru-RU": "Арлан",
+        "th-TH": "Arlan",
+        "vi-VN": "Arlan"
+      },
+      "thumbnail_uri": "icon/character/1008.png"
+    },
+    {
+      "id": "1009",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "艾絲妲",
+        "zh-CN": "艾丝妲",
+        "de-DE": "Asta",
+        "en-US": "Asta",
+        "es-419": "Asta",
+        "fr-FR": "Asta",
+        "id-ID": "Asta",
+        "ja-JP": "アスター",
+        "ko-KR": "아스타",
+        "pt-BR": "Asta",
+        "ru-RU": "Аста",
+        "th-TH": "Asta",
+        "vi-VN": "Asta"
+      },
+      "thumbnail_uri": "icon/character/1009.png"
+    },
+    {
+      "id": "1013",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "黑塔",
+        "zh-CN": "黑塔",
+        "de-DE": "Herta",
+        "en-US": "Herta",
+        "es-419": "Herta",
+        "fr-FR": "Herta",
+        "id-ID": "Herta",
+        "ja-JP": "ヘルタ",
+        "ko-KR": "헤르타",
+        "pt-BR": "Herta",
+        "ru-RU": "Герта",
+        "th-TH": "Herta",
+        "vi-VN": "Herta"
+      },
+      "thumbnail_uri": "icon/character/1013.png"
+    },
+    {
+      "id": "1014",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "Saber",
+        "zh-CN": "Saber",
+        "de-DE": "Saber",
+        "en-US": "Saber",
+        "es-419": "Saber",
+        "fr-FR": "Saber",
+        "id-ID": "Saber",
+        "ja-JP": "セイバー",
+        "ko-KR": "세이버",
+        "pt-BR": "Saber",
+        "ru-RU": "Сэйбер",
+        "th-TH": "Saber",
+        "vi-VN": "Saber"
+      },
+      "thumbnail_uri": "icon/character/1014.png"
+    },
+    {
+      "id": "1015",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "Archer",
+        "zh-CN": "Archer",
+        "de-DE": "Archer",
+        "en-US": "Archer",
+        "es-419": "Archer",
+        "fr-FR": "Archer",
+        "id-ID": "Archer",
+        "ja-JP": "アーチャー",
+        "ko-KR": "아처",
+        "pt-BR": "Archer",
+        "ru-RU": "Арчер",
+        "th-TH": "Archer",
+        "vi-VN": "Archer"
+      },
+      "thumbnail_uri": "icon/character/1015.png"
+    },
+    {
+      "id": "1101",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "布洛妮婭",
+        "zh-CN": "布洛妮娅",
+        "de-DE": "Bronya",
+        "en-US": "Bronya",
+        "es-419": "Bronya",
+        "fr-FR": "Bronya",
+        "id-ID": "Bronya",
+        "ja-JP": "ブローニャ",
+        "ko-KR": "브로냐",
+        "pt-BR": "Bronya",
+        "ru-RU": "Броня",
+        "th-TH": "Bronya",
+        "vi-VN": "Bronya"
+      },
+      "thumbnail_uri": "icon/character/1101.png"
+    },
+    {
+      "id": "1102",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "希兒",
+        "zh-CN": "希儿",
+        "de-DE": "Seele",
+        "en-US": "Seele",
+        "es-419": "Seele",
+        "fr-FR": "Seele",
+        "id-ID": "Seele",
+        "ja-JP": "ゼーレ",
+        "ko-KR": "제레",
+        "pt-BR": "Seele",
+        "ru-RU": "Зеле",
+        "th-TH": "Seele",
+        "vi-VN": "Seele"
+      },
+      "thumbnail_uri": "icon/character/1102.png"
+    },
+    {
+      "id": "1103",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "希露瓦",
+        "zh-CN": "希露瓦",
+        "de-DE": "Serval",
+        "en-US": "Serval",
+        "es-419": "Serval",
+        "fr-FR": "Serval",
+        "id-ID": "Serval",
+        "ja-JP": "セーバル",
+        "ko-KR": "서벌",
+        "pt-BR": "Serval",
+        "ru-RU": "Сервал",
+        "th-TH": "Serval",
+        "vi-VN": "Serval"
+      },
+      "thumbnail_uri": "icon/character/1103.png"
+    },
+    {
+      "id": "1104",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "傑帕德",
+        "zh-CN": "杰帕德",
+        "de-DE": "Gepard",
+        "en-US": "Gepard",
+        "es-419": "Gepard",
+        "fr-FR": "Gepard",
+        "id-ID": "Gepard",
+        "ja-JP": "ジェパード",
+        "ko-KR": "게파드",
+        "pt-BR": "Gepard",
+        "ru-RU": "Гепард",
+        "th-TH": "Gepard",
+        "vi-VN": "Gepard"
+      },
+      "thumbnail_uri": "icon/character/1104.png"
+    },
+    {
+      "id": "1105",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "娜塔莎",
+        "zh-CN": "娜塔莎",
+        "de-DE": "Natasha",
+        "en-US": "Natasha",
+        "es-419": "Natasha",
+        "fr-FR": "Natasha",
+        "id-ID": "Natasha",
+        "ja-JP": "ナターシャ",
+        "ko-KR": "나타샤",
+        "pt-BR": "Natasha",
+        "ru-RU": "Наташа",
+        "th-TH": "Natasha",
+        "vi-VN": "Natasha"
+      },
+      "thumbnail_uri": "icon/character/1105.png"
+    },
+    {
+      "id": "1106",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "佩拉",
+        "zh-CN": "佩拉",
+        "de-DE": "Pela",
+        "en-US": "Pela",
+        "es-419": "Pela",
+        "fr-FR": "Pela",
+        "id-ID": "Pela",
+        "ja-JP": "ペラ",
+        "ko-KR": "페라",
+        "pt-BR": "Pela",
+        "ru-RU": "Пела",
+        "th-TH": "Pela",
+        "vi-VN": "Pela"
+      },
+      "thumbnail_uri": "icon/character/1106.png"
+    },
+    {
+      "id": "1107",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "克拉拉",
+        "zh-CN": "克拉拉",
+        "de-DE": "Clara",
+        "en-US": "Clara",
+        "es-419": "Clara",
+        "fr-FR": "Clara",
+        "id-ID": "Clara",
+        "ja-JP": "クラーラ",
+        "ko-KR": "클라라",
+        "pt-BR": "Clara",
+        "ru-RU": "Клара",
+        "th-TH": "Clara",
+        "vi-VN": "Clara"
+      },
+      "thumbnail_uri": "icon/character/1107.png"
+    },
+    {
+      "id": "1108",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "桑博",
+        "zh-CN": "桑博",
+        "de-DE": "Sampo",
+        "en-US": "Sampo",
+        "es-419": "Sampo",
+        "fr-FR": "Sampo",
+        "id-ID": "Sampo",
+        "ja-JP": "サンポ",
+        "ko-KR": "삼포",
+        "pt-BR": "Sampo",
+        "ru-RU": "Сампо",
+        "th-TH": "Sampo",
+        "vi-VN": "Sampo"
+      },
+      "thumbnail_uri": "icon/character/1108.png"
+    },
+    {
+      "id": "1109",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "虎克",
+        "zh-CN": "虎克",
+        "de-DE": "Hook",
+        "en-US": "Hook",
+        "es-419": "Hook",
+        "fr-FR": "Hook",
+        "id-ID": "Hook",
+        "ja-JP": "フック",
+        "ko-KR": "후크",
+        "pt-BR": "Hook",
+        "ru-RU": "Хук",
+        "th-TH": "Hook",
+        "vi-VN": "Hook"
+      },
+      "thumbnail_uri": "icon/character/1109.png"
+    },
+    {
+      "id": "1110",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "玲可",
+        "zh-CN": "玲可",
+        "de-DE": "Lynx",
+        "en-US": "Lynx",
+        "es-419": "Lynx",
+        "fr-FR": "Lynx",
+        "id-ID": "Lynx",
+        "ja-JP": "リンクス",
+        "ko-KR": "링스",
+        "pt-BR": "Lynx",
+        "ru-RU": "Рысь",
+        "th-TH": "Lynx",
+        "vi-VN": "Lynx"
+      },
+      "thumbnail_uri": "icon/character/1110.png"
+    },
+    {
+      "id": "1111",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "盧卡",
+        "zh-CN": "卢卡",
+        "de-DE": "Luka",
+        "en-US": "Luka",
+        "es-419": "Luka",
+        "fr-FR": "Luka",
+        "id-ID": "Luka",
+        "ja-JP": "ルカ",
+        "ko-KR": "루카",
+        "pt-BR": "Luka",
+        "ru-RU": "Лука",
+        "th-TH": "Luka",
+        "vi-VN": "Luka"
+      },
+      "thumbnail_uri": "icon/character/1111.png"
+    },
+    {
+      "id": "1112",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "托帕&帳帳",
+        "zh-CN": "托帕&账账",
+        "de-DE": "Topaz & Kontie",
+        "en-US": "Topaz & Numby",
+        "es-419": "Topaz y Conti",
+        "fr-FR": "Topaz et Compti",
+        "id-ID": "Topaz & Numby",
+        "ja-JP": "トパーズ&カブ",
+        "ko-KR": "토파즈&복순이",
+        "pt-BR": "Topaz e Dinheirinho",
+        "ru-RU": "Топаз и Счетовод",
+        "th-TH": "Topaz & Numby",
+        "vi-VN": "Topaz & Numby"
+      },
+      "thumbnail_uri": "icon/character/1112.png"
+    },
+    {
+      "id": "1201",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "青雀",
+        "zh-CN": "青雀",
+        "de-DE": "Qingque",
+        "en-US": "Qingque",
+        "es-419": "Qingque",
+        "fr-FR": "Qingque",
+        "id-ID": "Qingque",
+        "ja-JP": "青雀",
+        "ko-KR": "청작",
+        "pt-BR": "Qingque",
+        "ru-RU": "Цинцюэ",
+        "th-TH": "Qingque",
+        "vi-VN": "Qingque"
+      },
+      "thumbnail_uri": "icon/character/1201.png"
+    },
+    {
+      "id": "1202",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "停雲",
+        "zh-CN": "停云",
+        "de-DE": "Tingyun",
+        "en-US": "Tingyun",
+        "es-419": "Tingyun",
+        "fr-FR": "Tingyun",
+        "id-ID": "Tingyun",
+        "ja-JP": "停雲",
+        "ko-KR": "정운",
+        "pt-BR": "Tingyun",
+        "ru-RU": "Тинъюнь",
+        "th-TH": "Tingyun",
+        "vi-VN": "Tingyun"
+      },
+      "thumbnail_uri": "icon/character/1202.png"
+    },
+    {
+      "id": "1203",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "羅剎",
+        "zh-CN": "罗刹",
+        "de-DE": "Luocha",
+        "en-US": "Luocha",
+        "es-419": "Luocha",
+        "fr-FR": "Luocha",
+        "id-ID": "Luocha",
+        "ja-JP": "羅刹",
+        "ko-KR": "나찰",
+        "pt-BR": "Luocha",
+        "ru-RU": "Лоча",
+        "th-TH": "Luocha",
+        "vi-VN": "Luocha"
+      },
+      "thumbnail_uri": "icon/character/1203.png"
+    },
+    {
+      "id": "1204",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "景元",
+        "zh-CN": "景元",
+        "de-DE": "Jing Yuan",
+        "en-US": "Jing Yuan",
+        "es-419": "Jing Yuan",
+        "fr-FR": "Jing Yuan",
+        "id-ID": "Jing Yuan",
+        "ja-JP": "景元",
+        "ko-KR": "경원",
+        "pt-BR": "Jing Yuan",
+        "ru-RU": "Цзин Юань",
+        "th-TH": "Jing Yuan",
+        "vi-VN": "Jing Yuan"
+      },
+      "thumbnail_uri": "icon/character/1204.png"
+    },
+    {
+      "id": "1205",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "刃",
+        "zh-CN": "刃",
+        "de-DE": "Blade",
+        "en-US": "Blade",
+        "es-419": "Blade",
+        "fr-FR": "Blade",
+        "id-ID": "Blade",
+        "ja-JP": "刃",
+        "ko-KR": "블레이드",
+        "pt-BR": "Blade",
+        "ru-RU": "Блэйд",
+        "th-TH": "Blade",
+        "vi-VN": "Blade"
+      },
+      "thumbnail_uri": "icon/character/1205.png"
+    },
+    {
+      "id": "1206",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "素裳",
+        "zh-CN": "素裳",
+        "de-DE": "Sushang",
+        "en-US": "Sushang",
+        "es-419": "Sushang",
+        "fr-FR": "Sushang",
+        "id-ID": "Sushang",
+        "ja-JP": "素裳",
+        "ko-KR": "소상",
+        "pt-BR": "Sushang",
+        "ru-RU": "Сушан",
+        "th-TH": "Sushang",
+        "vi-VN": "Sushang"
+      },
+      "thumbnail_uri": "icon/character/1206.png"
+    },
+    {
+      "id": "1207",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "馭空",
+        "zh-CN": "驭空",
+        "de-DE": "Yukong",
+        "en-US": "Yukong",
+        "es-419": "Yukong",
+        "fr-FR": "Yukong",
+        "id-ID": "Yukong",
+        "ja-JP": "御空",
+        "ko-KR": "어공",
+        "pt-BR": "Yukong",
+        "ru-RU": "Юйкун",
+        "th-TH": "Yukong",
+        "vi-VN": "Yukong"
+      },
+      "thumbnail_uri": "icon/character/1207.png"
+    },
+    {
+      "id": "1208",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "符玄",
+        "zh-CN": "符玄",
+        "de-DE": "Fu Xuan",
+        "en-US": "Fu Xuan",
+        "es-419": "Fu Xuan",
+        "fr-FR": "Fu Xuan",
+        "id-ID": "Fu Xuan",
+        "ja-JP": "符玄",
+        "ko-KR": "부현",
+        "pt-BR": "Fu Xuan",
+        "ru-RU": "Фу Сюань",
+        "th-TH": "Fu Xuan",
+        "vi-VN": "Fu Xuan"
+      },
+      "thumbnail_uri": "icon/character/1208.png"
+    },
+    {
+      "id": "1209",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "彥卿",
+        "zh-CN": "彦卿",
+        "de-DE": "Yanqing",
+        "en-US": "Yanqing",
+        "es-419": "Yanqing",
+        "fr-FR": "Yanqing",
+        "id-ID": "Yanqing",
+        "ja-JP": "彦卿",
+        "ko-KR": "연경",
+        "pt-BR": "Yanqing",
+        "ru-RU": "Яньцин",
+        "th-TH": "Yanqing",
+        "vi-VN": "Yanqing"
+      },
+      "thumbnail_uri": "icon/character/1209.png"
+    },
+    {
+      "id": "1210",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "桂乃芬",
+        "zh-CN": "桂乃芬",
+        "de-DE": "Guinaifen",
+        "en-US": "Guinaifen",
+        "es-419": "Guinaifen",
+        "fr-FR": "Guinaifen",
+        "id-ID": "Guinaifen",
+        "ja-JP": "桂乃芬",
+        "ko-KR": "계네빈",
+        "pt-BR": "Guinaifen",
+        "ru-RU": "Гуйнайфэнь",
+        "th-TH": "Guinaifen",
+        "vi-VN": "Guinaifen"
+      },
+      "thumbnail_uri": "icon/character/1210.png"
+    },
+    {
+      "id": "1211",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "白露",
+        "zh-CN": "白露",
+        "de-DE": "Bailu",
+        "en-US": "Bailu",
+        "es-419": "Bailu",
+        "fr-FR": "Bailu",
+        "id-ID": "Bailu",
+        "ja-JP": "白露",
+        "ko-KR": "백로",
+        "pt-BR": "Bailu",
+        "ru-RU": "Байлу",
+        "th-TH": "Bailu",
+        "vi-VN": "Bailu"
+      },
+      "thumbnail_uri": "icon/character/1211.png"
+    },
+    {
+      "id": "1212",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "鏡流",
+        "zh-CN": "镜流",
+        "de-DE": "Jingliu",
+        "en-US": "Jingliu",
+        "es-419": "Jingliu",
+        "fr-FR": "Jingliu",
+        "id-ID": "Jingliu",
+        "ja-JP": "鏡流",
+        "ko-KR": "경류",
+        "pt-BR": "Jingliu",
+        "ru-RU": "Цзинлю",
+        "th-TH": "Jingliu",
+        "vi-VN": "Jingliu"
+      },
+      "thumbnail_uri": "icon/character/1212.png"
+    },
+    {
+      "id": "1213",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "丹恆•飲月",
+        "zh-CN": "丹恒•饮月",
+        "de-DE": "Dan Heng – Imbibitor Lunae",
+        "en-US": "Dan Heng • Imbibitor Lunae",
+        "es-419": "Dan Heng - Imbibitor Lunae",
+        "fr-FR": "Dan Heng • Imbibitor Lunae",
+        "id-ID": "Dan Heng · Imbibitor Lunae",
+        "ja-JP": "丹恒・飲月",
+        "ko-KR": "단항•음월",
+        "pt-BR": "Dan Heng - Embebidor Lunae",
+        "ru-RU": "Дань Хэн: Пожиратель Луны",
+        "th-TH": "Dan Heng - จ้าวยลจันทรา",
+        "vi-VN": "Dan Heng - Ẩm Nguyệt"
+      },
+      "thumbnail_uri": "icon/character/1213.png"
+    },
+    {
+      "id": "1214",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "雪衣",
+        "zh-CN": "雪衣",
+        "de-DE": "Xueyi",
+        "en-US": "Xueyi",
+        "es-419": "Xueyi",
+        "fr-FR": "Xueyi",
+        "id-ID": "Xueyi",
+        "ja-JP": "雪衣",
+        "ko-KR": "설의",
+        "pt-BR": "Xueyi",
+        "ru-RU": "Сюэи",
+        "th-TH": "Xueyi",
+        "vi-VN": "Xueyi"
+      },
+      "thumbnail_uri": "icon/character/1214.png"
+    },
+    {
+      "id": "1215",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "寒鴉",
+        "zh-CN": "寒鸦",
+        "de-DE": "Hanya",
+        "en-US": "Hanya",
+        "es-419": "Hanya",
+        "fr-FR": "Hanya",
+        "id-ID": "Hanya",
+        "ja-JP": "寒鴉",
+        "ko-KR": "한아",
+        "pt-BR": "Hanya",
+        "ru-RU": "Ханья",
+        "th-TH": "Hanya",
+        "vi-VN": "Hanya"
+      },
+      "thumbnail_uri": "icon/character/1215.png"
+    },
+    {
+      "id": "1217",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "藿藿",
+        "zh-CN": "藿藿",
+        "de-DE": "Huohuo",
+        "en-US": "Huohuo",
+        "es-419": "Huohuo",
+        "fr-FR": "Huohuo",
+        "id-ID": "Huohuo",
+        "ja-JP": "フォフォ",
+        "ko-KR": "곽향",
+        "pt-BR": "Huohuo",
+        "ru-RU": "Хохо",
+        "th-TH": "Huohuo",
+        "vi-VN": "Huohuo"
+      },
+      "thumbnail_uri": "icon/character/1217.png"
+    },
+    {
+      "id": "1218",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "椒丘",
+        "zh-CN": "椒丘",
+        "de-DE": "Jiaoqiu",
+        "en-US": "Jiaoqiu",
+        "es-419": "Jiaoqiu",
+        "fr-FR": "Jiaoqiu",
+        "id-ID": "Jiaoqiu",
+        "ja-JP": "椒丘",
+        "ko-KR": "초구",
+        "pt-BR": "Jiaoqiu",
+        "ru-RU": "Цзяоцю",
+        "th-TH": "Jiaoqiu",
+        "vi-VN": "Jiaoqiu"
+      },
+      "thumbnail_uri": "icon/character/1218.png"
+    },
+    {
+      "id": "1220",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "飛霄",
+        "zh-CN": "飞霄",
+        "de-DE": "Feixiao",
+        "en-US": "Feixiao",
+        "es-419": "Feixiao",
+        "fr-FR": "Feixiao",
+        "id-ID": "Feixiao",
+        "ja-JP": "飛霄",
+        "ko-KR": "비소",
+        "pt-BR": "Feixiao",
+        "ru-RU": "Фэйсяо",
+        "th-TH": "Feixiao",
+        "vi-VN": "Feixiao"
+      },
+      "thumbnail_uri": "icon/character/1220.png"
+    },
+    {
+      "id": "1221",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "雲璃",
+        "zh-CN": "云璃",
+        "de-DE": "Yunli",
+        "en-US": "Yunli",
+        "es-419": "Yunli",
+        "fr-FR": "Yunli",
+        "id-ID": "Yunli",
+        "ja-JP": "雲璃",
+        "ko-KR": "운리",
+        "pt-BR": "Yunli",
+        "ru-RU": "Юньли",
+        "th-TH": "Yunli",
+        "vi-VN": "Yunli"
+      },
+      "thumbnail_uri": "icon/character/1221.png"
+    },
+    {
+      "id": "1222",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "靈砂",
+        "zh-CN": "灵砂",
+        "de-DE": "Lingsha",
+        "en-US": "Lingsha",
+        "es-419": "Lingsha",
+        "fr-FR": "Lingsha",
+        "id-ID": "Lingsha",
+        "ja-JP": "霊砂",
+        "ko-KR": "영사",
+        "pt-BR": "Lingsha",
+        "ru-RU": "Линша",
+        "th-TH": "Lingsha",
+        "vi-VN": "Lingsha"
+      },
+      "thumbnail_uri": "icon/character/1222.png"
+    },
+    {
+      "id": "1223",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "貊澤",
+        "zh-CN": "貊泽",
+        "de-DE": "Moze",
+        "en-US": "Moze",
+        "es-419": "Moze",
+        "fr-FR": "Moze",
+        "id-ID": "Moze",
+        "ja-JP": "モゼ",
+        "ko-KR": "맥택",
+        "pt-BR": "Moze",
+        "ru-RU": "Моцзэ",
+        "th-TH": "Moze",
+        "vi-VN": "Moze"
+      },
+      "thumbnail_uri": "icon/character/1223.png"
+    },
+    {
+      "id": "1224",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "三月七",
+        "zh-CN": "三月七",
+        "de-DE": "7. März",
+        "en-US": "March 7th",
+        "es-419": "Siete de Marzo",
+        "fr-FR": "March 7th",
+        "id-ID": "March 7th",
+        "ja-JP": "三月なのか",
+        "ko-KR": "Mar. 7th",
+        "pt-BR": "7 de Março",
+        "ru-RU": "Март 7",
+        "th-TH": "March 7th",
+        "vi-VN": "March 7th"
+      },
+      "thumbnail_uri": "icon/character/1224.png"
+    },
+    {
+      "id": "1225",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "忘歸人",
+        "zh-CN": "忘归人",
+        "de-DE": "Fugue",
+        "en-US": "Fugue",
+        "es-419": "Fugue",
+        "fr-FR": "Pérégrine",
+        "id-ID": "Fugue",
+        "ja-JP": "帰忘の流離人",
+        "ko-KR": "망귀인",
+        "pt-BR": "Fugue",
+        "ru-RU": "Фуга",
+        "th-TH": "ผู้จากจรลืมหวน",
+        "vi-VN": "Fugue"
+      },
+      "thumbnail_uri": "icon/character/1225.png"
+    },
+    {
+      "id": "1301",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "加拉赫",
+        "zh-CN": "加拉赫",
+        "de-DE": "Gallagher",
+        "en-US": "Gallagher",
+        "es-419": "Gallagher",
+        "fr-FR": "Gallagher",
+        "id-ID": "Gallagher",
+        "ja-JP": "ギャラガー",
+        "ko-KR": "갤러거",
+        "pt-BR": "Gallagher",
+        "ru-RU": "Галлахер",
+        "th-TH": "Gallagher",
+        "vi-VN": "Gallagher"
+      },
+      "thumbnail_uri": "icon/character/1301.png"
+    },
+    {
+      "id": "1302",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "銀枝",
+        "zh-CN": "银枝",
+        "de-DE": "Argenti",
+        "en-US": "Argenti",
+        "es-419": "Argenti",
+        "fr-FR": "Argenti",
+        "id-ID": "Argenti",
+        "ja-JP": "アルジェンティ",
+        "ko-KR": "아젠티",
+        "pt-BR": "Argenti",
+        "ru-RU": "Аргенти",
+        "th-TH": "Argenti",
+        "vi-VN": "Argenti"
+      },
+      "thumbnail_uri": "icon/character/1302.png"
+    },
+    {
+      "id": "1303",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "阮•梅",
+        "zh-CN": "阮•梅",
+        "de-DE": "Ruan Mei",
+        "en-US": "Ruan Mei",
+        "es-419": "Ruan Mei",
+        "fr-FR": "Ruan Mei",
+        "id-ID": "Ruan Mei",
+        "ja-JP": "ルアン・メェイ",
+        "ko-KR": "완•매",
+        "pt-BR": "Ruan Mei",
+        "ru-RU": "Жуань Мэй",
+        "th-TH": "Ruan Mei",
+        "vi-VN": "Ruan Mei"
+      },
+      "thumbnail_uri": "icon/character/1303.png"
+    },
+    {
+      "id": "1304",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "砂金",
+        "zh-CN": "砂金",
+        "de-DE": "Aventurin",
+        "en-US": "Aventurine",
+        "es-419": "Aventurino",
+        "fr-FR": "Aventurine",
+        "id-ID": "Aventurine",
+        "ja-JP": "アベンチュリン",
+        "ko-KR": "어벤츄린",
+        "pt-BR": "Aventurine",
+        "ru-RU": "Авантюрин",
+        "th-TH": "Aventurine",
+        "vi-VN": "Aventurine"
+      },
+      "thumbnail_uri": "icon/character/1304.png"
+    },
+    {
+      "id": "1305",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "真理醫生",
+        "zh-CN": "真理医生",
+        "de-DE": "Dr. Wahrheit",
+        "en-US": "Dr. Ratio",
+        "es-419": "Dr. Ratio",
+        "fr-FR": "Dr Ratio",
+        "id-ID": "Dr. Ratio",
+        "ja-JP": "Dr.レイシオ",
+        "ko-KR": "Dr. 레이시오",
+        "pt-BR": "Dr. Ratio",
+        "ru-RU": "Доктор Рацио",
+        "th-TH": "Dr. Ratio",
+        "vi-VN": "Dr. Ratio"
+      },
+      "thumbnail_uri": "icon/character/1305.png"
+    },
+    {
+      "id": "1306",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "花火",
+        "zh-CN": "花火",
+        "de-DE": "Sparkle",
+        "en-US": "Sparkle",
+        "es-419": "Sparkle",
+        "fr-FR": "Sparkle",
+        "id-ID": "Sparkle",
+        "ja-JP": "花火",
+        "ko-KR": "스파클",
+        "pt-BR": "Sparkle",
+        "ru-RU": "Искорка",
+        "th-TH": "Sparkle",
+        "vi-VN": "Sparkle"
+      },
+      "thumbnail_uri": "icon/character/1306.png"
+    },
+    {
+      "id": "1307",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "黑天鵝",
+        "zh-CN": "黑天鹅",
+        "de-DE": "Schwarzer Schwan",
+        "en-US": "Black Swan",
+        "es-419": "Cisne Negro",
+        "fr-FR": "Cygne noir",
+        "id-ID": "Black Swan",
+        "ja-JP": "ブラックスワン",
+        "ko-KR": "블랙 스완",
+        "pt-BR": "Cisne Negro",
+        "ru-RU": "Чёрный Лебедь",
+        "th-TH": "Black Swan",
+        "vi-VN": "Black Swan"
+      },
+      "thumbnail_uri": "icon/character/1307.png"
+    },
+    {
+      "id": "1308",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "黃泉",
+        "zh-CN": "黄泉",
+        "de-DE": "Acheron",
+        "en-US": "Acheron",
+        "es-419": "Acheron",
+        "fr-FR": "Achéron",
+        "id-ID": "Acheron",
+        "ja-JP": "黄泉",
+        "ko-KR": "아케론",
+        "pt-BR": "Acheron",
+        "ru-RU": "Ахерон",
+        "th-TH": "Acheron",
+        "vi-VN": "Acheron"
+      },
+      "thumbnail_uri": "icon/character/1308.png"
+    },
+    {
+      "id": "1309",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "知更鳥",
+        "zh-CN": "知更鸟",
+        "de-DE": "Robin",
+        "en-US": "Robin",
+        "es-419": "Robin",
+        "fr-FR": "Robin",
+        "id-ID": "Robin",
+        "ja-JP": "ロビン",
+        "ko-KR": "로빈",
+        "pt-BR": "Robin",
+        "ru-RU": "Зарянка",
+        "th-TH": "Robin",
+        "vi-VN": "Robin"
+      },
+      "thumbnail_uri": "icon/character/1309.png"
+    },
+    {
+      "id": "1310",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "流螢",
+        "zh-CN": "流萤",
+        "de-DE": "Glühwürmchen",
+        "en-US": "Firefly",
+        "es-419": "Luciérnaga",
+        "fr-FR": "Luciole",
+        "id-ID": "Firefly",
+        "ja-JP": "ホタル",
+        "ko-KR": "반디",
+        "pt-BR": "Vaga-lume",
+        "ru-RU": "Светлячок",
+        "th-TH": "Firefly",
+        "vi-VN": "Firefly"
+      },
+      "thumbnail_uri": "icon/character/1310.png"
+    },
+    {
+      "id": "1312",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "米沙",
+        "zh-CN": "米沙",
+        "de-DE": "Misha",
+        "en-US": "Misha",
+        "es-419": "Misha",
+        "fr-FR": "Micha",
+        "id-ID": "Misha",
+        "ja-JP": "ミーシャ",
+        "ko-KR": "미샤",
+        "pt-BR": "Misha",
+        "ru-RU": "Миша",
+        "th-TH": "Misha",
+        "vi-VN": "Misha"
+      },
+      "thumbnail_uri": "icon/character/1312.png"
+    },
+    {
+      "id": "1313",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "星期日",
+        "zh-CN": "星期日",
+        "de-DE": "Sonntag",
+        "en-US": "Sunday",
+        "es-419": "Sunday",
+        "fr-FR": "Sunday",
+        "id-ID": "Sunday",
+        "ja-JP": "サンデー",
+        "ko-KR": "선데이",
+        "pt-BR": "Sunday",
+        "ru-RU": "Воскресенье",
+        "th-TH": "Sunday",
+        "vi-VN": "Sunday"
+      },
+      "thumbnail_uri": "icon/character/1313.png"
+    },
+    {
+      "id": "1314",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "翡翠",
+        "zh-CN": "翡翠",
+        "de-DE": "Jade",
+        "en-US": "Jade",
+        "es-419": "Jade",
+        "fr-FR": "Jade",
+        "id-ID": "Jade",
+        "ja-JP": "ジェイド",
+        "ko-KR": "제이드",
+        "pt-BR": "Jade",
+        "ru-RU": "Яшма",
+        "th-TH": "Jade",
+        "vi-VN": "Jade"
+      },
+      "thumbnail_uri": "icon/character/1314.png"
+    },
+    {
+      "id": "1315",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "波提歐",
+        "zh-CN": "波提欧",
+        "de-DE": "Boothill",
+        "en-US": "Boothill",
+        "es-419": "Boothill",
+        "fr-FR": "Le Fossoyeur",
+        "id-ID": "Boothill",
+        "ja-JP": "ブートヒル",
+        "ko-KR": "부트힐",
+        "pt-BR": "Boothill",
+        "ru-RU": "Бутхилл",
+        "th-TH": "Boothill",
+        "vi-VN": "Boothill"
+      },
+      "thumbnail_uri": "icon/character/1315.png"
+    },
+    {
+      "id": "1317",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "亂破",
+        "zh-CN": "乱破",
+        "de-DE": "Rappa",
+        "en-US": "Rappa",
+        "es-419": "Rappa",
+        "fr-FR": "Rappa",
+        "id-ID": "Rappa",
+        "ja-JP": "乱破",
+        "ko-KR": "라파",
+        "pt-BR": "Rappa",
+        "ru-RU": "Раппа",
+        "th-TH": "Rappa",
+        "vi-VN": "Rappa"
+      },
+      "thumbnail_uri": "icon/character/1317.png"
+    },
+    {
+      "id": "1321",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "大理花",
+        "zh-CN": "大丽花",
+        "de-DE": "Die Dahlie",
+        "en-US": "The Dahlia",
+        "es-419": "La Dalia",
+        "fr-FR": "Le Dahlia",
+        "id-ID": "The Dahlia",
+        "ja-JP": "ダリア",
+        "ko-KR": "달리아",
+        "pt-BR": "A Dália",
+        "ru-RU": "Георгина",
+        "th-TH": "ดอกดาห์เลีย",
+        "vi-VN": "Dahlia"
+      },
+      "thumbnail_uri": "icon/character/1321.png"
+    },
+    {
+      "id": "1401",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "大黑塔",
+        "zh-CN": "大黑塔",
+        "de-DE": "Große Herta",
+        "en-US": "The Herta",
+        "es-419": "Sra. Herta",
+        "fr-FR": "La Grande Herta",
+        "id-ID": "The Herta",
+        "ja-JP": "マダム・ヘルタ",
+        "ko-KR": "더 헤르타",
+        "pt-BR": "A Herta",
+        "ru-RU": "Великая Герта",
+        "th-TH": "ท่าน Herta",
+        "vi-VN": "Đại Herta"
+      },
+      "thumbnail_uri": "icon/character/1401.png"
+    },
+    {
+      "id": "1402",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "阿格萊雅",
+        "zh-CN": "阿格莱雅",
+        "de-DE": "Aglaea",
+        "en-US": "Aglaea",
+        "es-419": "Aglaea",
+        "fr-FR": "Aglaé",
+        "id-ID": "Aglaea",
+        "ja-JP": "アグライア",
+        "ko-KR": "아글라이아",
+        "pt-BR": "Aglaea",
+        "ru-RU": "Аглая",
+        "th-TH": "Aglaea",
+        "vi-VN": "Aglaea"
+      },
+      "thumbnail_uri": "icon/character/1402.png"
+    },
+    {
+      "id": "1403",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "緹寶",
+        "zh-CN": "缇宝",
+        "de-DE": "Tribbie",
+        "en-US": "Tribbie",
+        "es-419": "Tribbie",
+        "fr-FR": "Tribbie",
+        "id-ID": "Tribbie",
+        "ja-JP": "トリビー",
+        "ko-KR": "트리비",
+        "pt-BR": "Tribbie",
+        "ru-RU": "Трибби",
+        "th-TH": "Tribbie",
+        "vi-VN": "Tribbie"
+      },
+      "thumbnail_uri": "icon/character/1403.png"
+    },
+    {
+      "id": "1404",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "萬敵",
+        "zh-CN": "万敌",
+        "de-DE": "Mydei",
+        "en-US": "Mydei",
+        "es-419": "Midei",
+        "fr-FR": "Mydei",
+        "id-ID": "Mydei",
+        "ja-JP": "モーディス",
+        "ko-KR": "마이데이",
+        "pt-BR": "Mydei",
+        "ru-RU": "Мидей",
+        "th-TH": "Mydei",
+        "vi-VN": "Mydei"
+      },
+      "thumbnail_uri": "icon/character/1404.png"
+    },
+    {
+      "id": "1405",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "那刻夏",
+        "zh-CN": "那刻夏",
+        "de-DE": "Anaxa",
+        "en-US": "Anaxa",
+        "es-419": "Anaxa",
+        "fr-FR": "Anaxa",
+        "id-ID": "Anaxa",
+        "ja-JP": "アナイクス",
+        "ko-KR": "아낙사",
+        "pt-BR": "Anaxa",
+        "ru-RU": "Анакса",
+        "th-TH": "Anaxa",
+        "vi-VN": "Anaxa"
+      },
+      "thumbnail_uri": "icon/character/1405.png"
+    },
+    {
+      "id": "1406",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "賽飛兒",
+        "zh-CN": "赛飞儿",
+        "de-DE": "Cipher",
+        "en-US": "Cipher",
+        "es-419": "Cífer",
+        "fr-FR": "Cipher",
+        "id-ID": "Cipher",
+        "ja-JP": "サフェル",
+        "ko-KR": "사이퍼",
+        "pt-BR": "Cipher",
+        "ru-RU": "Цифер",
+        "th-TH": "Cipher",
+        "vi-VN": "Cipher"
+      },
+      "thumbnail_uri": "icon/character/1406.png"
+    },
+    {
+      "id": "1407",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "遐蝶",
+        "zh-CN": "遐蝶",
+        "de-DE": "Castorice",
+        "en-US": "Castorice",
+        "es-419": "Castorice",
+        "fr-FR": "Castorice",
+        "id-ID": "Castorice",
+        "ja-JP": "キャストリス",
+        "ko-KR": "카스토리스",
+        "pt-BR": "Castorice",
+        "ru-RU": "Кастория",
+        "th-TH": "Castorice",
+        "vi-VN": "Castorice"
+      },
+      "thumbnail_uri": "icon/character/1407.png"
+    },
+    {
+      "id": "1408",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "白厄",
+        "zh-CN": "白厄",
+        "de-DE": "Phainon",
+        "en-US": "Phainon",
+        "es-419": "Fainón",
+        "fr-FR": "Phaénon",
+        "id-ID": "Phainon",
+        "ja-JP": "ファイノン",
+        "ko-KR": "파이논",
+        "pt-BR": "Phainon",
+        "ru-RU": "Фаенон",
+        "th-TH": "Phainon",
+        "vi-VN": "Phainon"
+      },
+      "thumbnail_uri": "icon/character/1408.png"
+    },
+    {
+      "id": "1409",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "風堇",
+        "zh-CN": "风堇",
+        "de-DE": "Hyacine",
+        "en-US": "Hyacine",
+        "es-419": "Hyacine",
+        "fr-FR": "Hyacine",
+        "id-ID": "Hyacine",
+        "ja-JP": "ヒアンシー",
+        "ko-KR": "히아킨",
+        "pt-BR": "Hyacine",
+        "ru-RU": "Гиацина",
+        "th-TH": "Hyacine",
+        "vi-VN": "Hyacine"
+      },
+      "thumbnail_uri": "icon/character/1409.png"
+    },
+    {
+      "id": "1410",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "海瑟音",
+        "zh-CN": "海瑟音",
+        "de-DE": "Hysilens",
+        "en-US": "Hysilens",
+        "es-419": "Hysilens",
+        "fr-FR": "Hysilens",
+        "id-ID": "Hysilens",
+        "ja-JP": "セイレンス",
+        "ko-KR": "히실렌스",
+        "pt-BR": "Hysilens",
+        "ru-RU": "Гисиленса",
+        "th-TH": "Hysilens",
+        "vi-VN": "Hysilens"
+      },
+      "thumbnail_uri": "icon/character/1410.png"
+    },
+    {
+      "id": "1412",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "刻律德菈",
+        "zh-CN": "刻律德菈",
+        "de-DE": "Cerydra",
+        "en-US": "Cerydra",
+        "es-419": "Céridra",
+        "fr-FR": "Cérydra",
+        "id-ID": "Cerydra",
+        "ja-JP": "ケリュドラ",
+        "ko-KR": "케리드라",
+        "pt-BR": "Cerydra",
+        "ru-RU": "Керидра",
+        "th-TH": "Cerydra",
+        "vi-VN": "Cerydra"
+      },
+      "thumbnail_uri": "icon/character/1412.png"
+    },
+    {
+      "id": "1413",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "長夜月",
+        "zh-CN": "长夜月",
+        "de-DE": "Evernight",
+        "en-US": "Evernight",
+        "es-419": "Larganoche",
+        "fr-FR": "Nocterna",
+        "id-ID": "Evernight",
+        "ja-JP": "長夜月",
+        "ko-KR": "에버나이트",
+        "pt-BR": "Noite Eterna",
+        "ru-RU": "Темень",
+        "th-TH": "Evernight",
+        "vi-VN": "Evernight"
+      },
+      "thumbnail_uri": "icon/character/1413.png"
+    },
+    {
+      "id": "1414",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "丹恆•騰荒",
+        "zh-CN": "丹恒•腾荒",
+        "de-DE": "Dan Heng – Permansor Terrae",
+        "en-US": "Dan Heng • Permansor Terrae",
+        "es-419": "Dan Heng - Permansor Terrae",
+        "fr-FR": "Dan Heng • Permansor Terrae",
+        "id-ID": "Dan Heng • Permansor Terrae",
+        "ja-JP": "丹恒・騰荒",
+        "ko-KR": "단항•등황",
+        "pt-BR": "Dan Heng - Permansor Terrae",
+        "ru-RU": "Дань Хэн: Освободитель Пустошей",
+        "th-TH": "Dan Heng - จ้าวทระนงคงปฐพี",
+        "vi-VN": "Dan Heng - Permansor Terrae"
+      },
+      "thumbnail_uri": "icon/character/1414.png"
+    },
+    {
+      "id": "1415",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "昔漣",
+        "zh-CN": "昔涟",
+        "de-DE": "Cyrene",
+        "en-US": "Cyrene",
+        "es-419": "Cirene",
+        "fr-FR": "Cyrène",
+        "id-ID": "Cyrene",
+        "ja-JP": "キュレネ",
+        "ko-KR": "키레네",
+        "pt-BR": "Cyrene",
+        "ru-RU": "Кирена",
+        "th-TH": "Cyrene",
+        "vi-VN": "Cyrene"
+      },
+      "thumbnail_uri": "icon/character/1415.png"
+    },
+    {
+      "id": "1501",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "火花",
+        "zh-CN": "火花",
+        "de-DE": "Sparxie",
+        "en-US": "Sparxie",
+        "es-419": "Chispa",
+        "fr-FR": "Sparxie",
+        "id-ID": "Sparxie",
+        "ja-JP": "火花",
+        "ko-KR": "스파키",
+        "pt-BR": "Sparxie",
+        "ru-RU": "Искра",
+        "th-TH": "Sparxie",
+        "vi-VN": "Sparxie"
+      },
+      "thumbnail_uri": "icon/character/1501.png"
+    },
+    {
+      "id": "1502",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "爻光",
+        "zh-CN": "爻光",
+        "de-DE": "Yao Guang",
+        "en-US": "Yao Guang",
+        "es-419": "Yao Guang",
+        "fr-FR": "Yao Guang",
+        "id-ID": "Yao Guang",
+        "ja-JP": "爻光",
+        "ko-KR": "효광",
+        "pt-BR": "Yao Guang",
+        "ru-RU": "Яо Гуан",
+        "th-TH": "Yao Guang",
+        "vi-VN": "Yao Guang"
+      },
+      "thumbnail_uri": "icon/character/1502.png"
+    },
+    {
+      "id": "1503",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "真珠",
+        "zh-CN": "真珠",
+        "de-DE": "Pearl",
+        "en-US": "Pearl",
+        "es-419": "Perla",
+        "fr-FR": "Perle",
+        "id-ID": "Pearl",
+        "ja-JP": "パール",
+        "ko-KR": "펄",
+        "pt-BR": "Pearl",
+        "ru-RU": "Жемчуг",
+        "th-TH": "Pearl",
+        "vi-VN": "Pearl"
+      },
+      "thumbnail_uri": "icon/character/1503.png"
+    },
+    {
+      "id": "1504",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "不死途",
+        "zh-CN": "不死途",
+        "de-DE": "Ashveil",
+        "en-US": "Ashveil",
+        "es-419": "Ashveil",
+        "fr-FR": "Ashveil",
+        "id-ID": "Ashveil",
+        "ja-JP": "不死途",
+        "ko-KR": "애쉬베일",
+        "pt-BR": "Ashveil",
+        "ru-RU": "Эшвейл",
+        "th-TH": "Ashveil",
+        "vi-VN": "Ashveil"
+      },
+      "thumbnail_uri": "icon/character/1504.png"
+    },
+    {
+      "id": "1505",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "緋英",
+        "zh-CN": "绯英",
+        "de-DE": "Evanescia",
+        "en-US": "Evanescia",
+        "es-419": "Evanescia",
+        "fr-FR": "Evanescia",
+        "id-ID": "Evanescia",
+        "ja-JP": "緋英",
+        "ko-KR": "에바네시아",
+        "pt-BR": "Evanescia",
+        "ru-RU": "Эванесса",
+        "th-TH": "Evanescia",
+        "vi-VN": "Evanescia"
+      },
+      "thumbnail_uri": "icon/character/1505.png"
+    },
+    {
+      "id": "1506",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "銀狼LV.999",
+        "zh-CN": "银狼LV.999",
+        "de-DE": "Silberwolf St. 999",
+        "en-US": "Silver Wolf LV.999",
+        "es-419": "Silver Wolf Niv. 999",
+        "fr-FR": "Louve d'argent Niv. 999",
+        "id-ID": "Silver Wolf LV.999",
+        "ja-JP": "銀狼LV.999",
+        "ko-KR": "은랑 LV.999",
+        "pt-BR": "Loba Prateada Nv. 999",
+        "ru-RU": "Серебряный Волк ур. 999",
+        "th-TH": "Silver Wolf LV.999",
+        "vi-VN": "Sói Bạc LV.999"
+      },
+      "thumbnail_uri": "icon/character/1506.png"
+    },
+    {
+      "id": "1507",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "千冶•刃",
+        "zh-CN": "千冶•刃",
+        "de-DE": "Mortenax Blade",
+        "en-US": "Mortenax Blade",
+        "es-419": "Mortenax Blade",
+        "fr-FR": "Blade Mortenax",
+        "id-ID": "Mortenax Blade",
+        "ja-JP": "千冶・刃",
+        "ko-KR": "천야•블레이드",
+        "pt-BR": "Mortenax Blade",
+        "ru-RU": "Мортенакс Блэйд",
+        "th-TH": "ผู้ฝ่าบ่วงมฤตยู Blade",
+        "vi-VN": "Mortenax Blade"
+      },
+      "thumbnail_uri": "icon/character/1507.png"
+    },
+    {
+      "id": "1508",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "遠坂凜",
+        "zh-CN": "远坂凛",
+        "de-DE": "Rin Tohsaka",
+        "en-US": "Rin Tohsaka",
+        "es-419": "Rin Tohsaka",
+        "fr-FR": "Rin Tohsaka",
+        "id-ID": "Rin Tohsaka",
+        "ja-JP": "遠坂凛",
+        "ko-KR": "토오사카 린",
+        "pt-BR": "Rin Tohsaka",
+        "ru-RU": "Рин Тосака",
+        "th-TH": "Rin Tohsaka",
+        "vi-VN": "Rin Tohsaka"
+      },
+      "thumbnail_uri": "icon/character/1508.png"
+    },
+    {
+      "id": "1509",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "吉爾伽美什",
+        "zh-CN": "吉尔伽美什",
+        "de-DE": "Gilgamesh",
+        "en-US": "Gilgamesh",
+        "es-419": "Gilgamesh",
+        "fr-FR": "Gilgamesh",
+        "id-ID": "Gilgamesh",
+        "ja-JP": "ギルガメッシュ",
+        "ko-KR": "길가메시",
+        "pt-BR": "Gilgamesh",
+        "ru-RU": "Гильгамеш",
+        "th-TH": "Gilgamesh",
+        "vi-VN": "Gilgamesh"
+      },
+      "thumbnail_uri": "icon/character/1509.png"
+    },
+    {
+      "id": "1510",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "姬子•啟行",
+        "zh-CN": "姬子•启行",
+        "de-DE": "Himeko – Nova",
+        "en-US": "Himeko • Nova",
+        "es-419": "Himeko Nova",
+        "fr-FR": "Himeko • Nova",
+        "id-ID": "Himeko • Nova",
+        "ja-JP": "姫子・旅立ち",
+        "ko-KR": "히메코•노바",
+        "pt-BR": "Himeko - Nova",
+        "ru-RU": "Химеко: Нова",
+        "th-TH": "Himeko - นวดารา",
+        "vi-VN": "Himeko - Nova"
+      },
+      "thumbnail_uri": "icon/character/1510.png"
+    },
+    {
+      "id": "1511",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "星神★阿哈",
+        "zh-CN": "星神★阿哈",
+        "de-DE": "Äonin ★ Aha",
+        "en-US": "Aeon ★ Aha",
+        "es-419": "Eón ★ Aha",
+        "fr-FR": "Aiôn ★ Aha",
+        "id-ID": "Aeon ★ Aha",
+        "ja-JP": "星神★アッハ",
+        "ko-KR": "에이언즈★아하",
+        "pt-BR": "Aeon ★ Aha",
+        "ru-RU": "Эон ★ Аха",
+        "th-TH": "เทพดารา ★ Aha",
+        "vi-VN": "Aeon ★ Aha"
+      },
+      "thumbnail_uri": "icon/character/1511.png"
+    },
+    {
+      "id": "1512",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "知更鳥•晴歌",
+        "zh-CN": "知更鸟•晴歌",
+        "de-DE": "Robin – Summeretto",
+        "en-US": "Robin • Summeretto",
+        "es-419": "Robin Estival",
+        "fr-FR": "Robin • Estivaria",
+        "id-ID": "Robin • Summeretto",
+        "ja-JP": "ロビン・夏空の歌",
+        "ko-KR": "로빈•서머레토",
+        "pt-BR": "Robin - Summeretto",
+        "ru-RU": "Зарянка: Яснопея",
+        "th-TH": "Robin - คีตะคิมหันต์",
+        "vi-VN": "Robin - Summeretto"
+      },
+      "thumbnail_uri": "icon/character/1512.png"
+    },
+    {
+      "id": "1513",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "砂金•戲浪",
+        "zh-CN": "砂金•戏浪",
+        "de-DE": "Aventurin – Wellenflair",
+        "en-US": "Aventurine • Waveflair",
+        "es-419": "Aventurino Oleaje",
+        "fr-FR": "Aventurine • Croisette",
+        "id-ID": "Aventurine • Waveflair",
+        "ja-JP": "アベンチュリン・波と戯れる夏",
+        "ko-KR": "어벤츄린•웨이브",
+        "pt-BR": "Aventurine - Veraneio",
+        "ru-RU": "Авантюрин: Прибой",
+        "th-TH": "Aventurine - คลื่นสำราญ",
+        "vi-VN": "Aventurine - Waveflair"
+      },
+      "thumbnail_uri": "icon/character/1513.png"
+    },
+    {
+      "id": "1514",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "艾蓮",
+        "zh-CN": "艾莲",
+        "de-DE": "Ellen",
+        "en-US": "Ellen",
+        "es-419": "Ellen",
+        "fr-FR": "Ellen",
+        "id-ID": "Ellen",
+        "ja-JP": "エレン",
+        "ko-KR": "엘렌",
+        "pt-BR": "Ellen",
+        "ru-RU": "Эллен",
+        "th-TH": "Ellen",
+        "vi-VN": "Ellen"
+      },
+      "thumbnail_uri": "icon/character/1514.png"
+    },
+    {
+      "id": "1515",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "耀嘉音",
+        "zh-CN": "耀嘉音",
+        "de-DE": "Astra Yao",
+        "en-US": "Astra Yao",
+        "es-419": "Astra Yao",
+        "fr-FR": "Astra Yao",
+        "id-ID": "Astra Yao",
+        "ja-JP": "アストラ・ヤオ",
+        "ko-KR": "아스트라 야오",
+        "pt-BR": "Astra Yao",
+        "ru-RU": "Астра Яо",
+        "th-TH": "Astra Yao",
+        "vi-VN": "Astra Yao"
+      },
+      "thumbnail_uri": "icon/character/1515.png"
+    },
+    {
+      "id": "8001",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8001.png"
+    },
+    {
+      "id": "8002",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8002.png"
+    },
+    {
+      "id": "8003",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8003.png"
+    },
+    {
+      "id": "8004",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8004.png"
+    },
+    {
+      "id": "8005",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8005.png"
+    },
+    {
+      "id": "8006",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8006.png"
+    },
+    {
+      "id": "8007",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8007.png"
+    },
+    {
+      "id": "8008",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8008.png"
+    },
+    {
+      "id": "8009",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8009.png"
+    },
+    {
+      "id": "8010",
+      "category": "character",
+      "name_i18n": {
+        "zh-TW": "{NICKNAME}",
+        "zh-CN": "{NICKNAME}",
+        "de-DE": "{NICKNAME}",
+        "en-US": "{NICKNAME}",
+        "es-419": "{NICKNAME}",
+        "fr-FR": "{NICKNAME}",
+        "id-ID": "{NICKNAME}",
+        "ja-JP": "{NICKNAME}",
+        "ko-KR": "{NICKNAME}",
+        "pt-BR": "{NICKNAME}",
+        "ru-RU": "{NICKNAME}",
+        "th-TH": "{NICKNAME}",
+        "vi-VN": "{NICKNAME}"
+      },
+      "thumbnail_uri": "icon/character/8010.png"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21044",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "無邊曼舞",
+    "zh-CN": "无边曼舞",
+    "de-DE": "Grenzenloser Tanz",
+    "en-US": "Boundless Choreo",
+    "es-419": "Tango ilimitado",
+    "fr-FR": "Danse endiablée",
+    "id-ID": "Boundless Choreo",
+    "ja-JP": "終わりなき舞踏",
+    "ko-KR": "끝없는 춤",
+    "pt-BR": "Dança Ilimitada",
+    "ru-RU": "Безграничный танец",
+    "th-TH": "Boundless Choreo",
+    "vi-VN": "Vũ Điệu Vô Biên"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21044.png",
+    "thumbnail_uri": "icon/light_cone/21044.png"
+  }
+}

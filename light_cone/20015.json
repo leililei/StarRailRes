@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20015",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "蕃息",
+    "zh-CN": "蕃息",
+    "de-DE": "Aufschwung",
+    "en-US": "Multiplication",
+    "es-419": "Multiplicación",
+    "fr-FR": "Démultiplication",
+    "id-ID": "Multiplication",
+    "ja-JP": "蕃殖",
+    "ko-KR": "증식",
+    "pt-BR": "Multiplicação",
+    "ru-RU": "Размножение",
+    "th-TH": "Multiplication",
+    "vi-VN": "Sinh Sôi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20015.png",
+    "thumbnail_uri": "icon/light_cone/20015.png"
+  }
+}

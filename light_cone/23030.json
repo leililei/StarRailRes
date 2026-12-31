@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23030",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "落日時起舞",
+    "zh-CN": "落日时起舞",
+    "de-DE": "Tanz im Sonnenuntergang",
+    "en-US": "Dance at Sunset",
+    "es-419": "Danza crepuscular",
+    "fr-FR": "Danse au crépuscule",
+    "id-ID": "Dance at Sunset",
+    "ja-JP": "夕日に舞う",
+    "ko-KR": "해 질 무렵 시작되는 춤",
+    "pt-BR": "Dança ao Pôr do Sol",
+    "ru-RU": "Танец на закате",
+    "th-TH": "Dance at Sunset",
+    "vi-VN": "Điệu Múa Dưới Hoàng Hôn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23030.png",
+    "thumbnail_uri": "icon/light_cone/23030.png"
+  }
+}

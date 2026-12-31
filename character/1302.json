@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1302",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "銀枝",
+    "zh-CN": "银枝",
+    "de-DE": "Argenti",
+    "en-US": "Argenti",
+    "es-419": "Argenti",
+    "fr-FR": "Argenti",
+    "id-ID": "Argenti",
+    "ja-JP": "アルジェンティ",
+    "ko-KR": "아젠티",
+    "pt-BR": "Argenti",
+    "ru-RU": "Аргенти",
+    "th-TH": "Argenti",
+    "vi-VN": "Argenti"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1302.png",
+    "thumbnail_uri": "icon/character/1302.png"
+  }
+}

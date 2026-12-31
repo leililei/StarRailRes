@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1402",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "阿格萊雅",
+    "zh-CN": "阿格莱雅",
+    "de-DE": "Aglaea",
+    "en-US": "Aglaea",
+    "es-419": "Aglaea",
+    "fr-FR": "Aglaé",
+    "id-ID": "Aglaea",
+    "ja-JP": "アグライア",
+    "ko-KR": "아글라이아",
+    "pt-BR": "Aglaea",
+    "ru-RU": "Аглая",
+    "th-TH": "Aglaea",
+    "vi-VN": "Aglaea"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1402.png",
+    "thumbnail_uri": "icon/character/1402.png"
+  }
+}

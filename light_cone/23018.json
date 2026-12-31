@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23018",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "片刻，留在眼底",
+    "zh-CN": "片刻，留在眼底",
+    "de-DE": "Ein unvergesslicher Augenblick",
+    "en-US": "An Instant Before A Gaze",
+    "es-419": "Instante grabado a fuego",
+    "fr-FR": "Moment de grâce",
+    "id-ID": "An Instant Before A Gaze",
+    "ja-JP": "その一刻、目に焼き付けて",
+    "ko-KR": "눈에 담긴 순간",
+    "pt-BR": "Um Instante Eternamente Adorado",
+    "ru-RU": "Остановись, мгновенье",
+    "th-TH": "An Instant Before A Gaze",
+    "vi-VN": "Khoảnh Khắc Nơi Đáy Mắt"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23018.png",
+    "thumbnail_uri": "icon/light_cone/23018.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1312",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "米沙",
+    "zh-CN": "米沙",
+    "de-DE": "Misha",
+    "en-US": "Misha",
+    "es-419": "Misha",
+    "fr-FR": "Micha",
+    "id-ID": "Misha",
+    "ja-JP": "ミーシャ",
+    "ko-KR": "미샤",
+    "pt-BR": "Misha",
+    "ru-RU": "Миша",
+    "th-TH": "Misha",
+    "vi-VN": "Misha"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1312.png",
+    "thumbnail_uri": "icon/character/1312.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1222",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "靈砂",
+    "zh-CN": "灵砂",
+    "de-DE": "Lingsha",
+    "en-US": "Lingsha",
+    "es-419": "Lingsha",
+    "fr-FR": "Lingsha",
+    "id-ID": "Lingsha",
+    "ja-JP": "霊砂",
+    "ko-KR": "영사",
+    "pt-BR": "Lingsha",
+    "ru-RU": "Линша",
+    "th-TH": "Lingsha",
+    "vi-VN": "Lingsha"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1222.png",
+    "thumbnail_uri": "icon/character/1222.png"
+  }
+}

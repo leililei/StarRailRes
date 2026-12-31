@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23024",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "行於流逝的岸",
+    "zh-CN": "行于流逝的岸",
+    "de-DE": "Entlang am vorbeiziehenden Ufer",
+    "en-US": "Along the Passing Shore",
+    "es-419": "En las orillas transitorias",
+    "fr-FR": "Le long de la rive",
+    "id-ID": "Along the Passing Shore",
+    "ja-JP": "流れ逝く岸を歩いて",
+    "ko-KR": "흘러가는 강가를 따라",
+    "pt-BR": "Ao Longo da Margem Transitória",
+    "ru-RU": "Вдоль уходящего берега",
+    "th-TH": "Along the Passing Shore",
+    "vi-VN": "Bước Theo Bến Bờ Thời Gian"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23024.png",
+    "thumbnail_uri": "icon/light_cone/23024.png"
+  }
+}

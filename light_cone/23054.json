@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23054",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "當她決定看見",
+    "zh-CN": "当她决定看见",
+    "de-DE": "Der Entschluss zu sehen",
+    "en-US": "When She Decided to See",
+    "es-419": "Cuando se decidió a ver",
+    "fr-FR": "Lorsqu'elle décida de voir",
+    "id-ID": "When She Decided to See",
+    "ja-JP": "彼女が視ると決めた時",
+    "ko-KR": "그녀가 보기로 결심했을 때",
+    "pt-BR": "Quando Ela Decidiu Ver",
+    "ru-RU": "Когда она решилась увидеть",
+    "th-TH": "When She Decided to See",
+    "vi-VN": "Khi Cô Ấy Quyết Định Nhìn Thấy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23054.png",
+    "thumbnail_uri": "icon/light_cone/23054.png"
+  }
+}

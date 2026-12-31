@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20003",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "琥珀",
+    "zh-CN": "琥珀",
+    "de-DE": "Bernstein",
+    "en-US": "Amber",
+    "es-419": "Ámbar",
+    "fr-FR": "Ambre",
+    "id-ID": "Amber",
+    "ja-JP": "琥珀",
+    "ko-KR": "앰버",
+    "pt-BR": "Âmbar",
+    "ru-RU": "Янтарь",
+    "th-TH": "Amber",
+    "vi-VN": "Hổ Phách"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20003.png",
+    "thumbnail_uri": "icon/light_cone/20003.png"
+  }
+}

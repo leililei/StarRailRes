@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1307",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "黑天鵝",
+    "zh-CN": "黑天鹅",
+    "de-DE": "Schwarzer Schwan",
+    "en-US": "Black Swan",
+    "es-419": "Cisne Negro",
+    "fr-FR": "Cygne noir",
+    "id-ID": "Black Swan",
+    "ja-JP": "ブラックスワン",
+    "ko-KR": "블랙 스완",
+    "pt-BR": "Cisne Negro",
+    "ru-RU": "Чёрный Лебедь",
+    "th-TH": "Black Swan",
+    "vi-VN": "Black Swan"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1307.png",
+    "thumbnail_uri": "icon/character/1307.png"
+  }
+}

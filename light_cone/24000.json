@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "24000",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "記一位星神的殞落",
+    "zh-CN": "记一位星神的陨落",
+    "de-DE": "Der Niedergang eines Äons",
+    "en-US": "On the Fall of an Aeon",
+    "es-419": "Sobre la caída de un Eón",
+    "fr-FR": "La chute d'un Aiôn",
+    "id-ID": "On the Fall of an Aeon",
+    "ja-JP": "とある星神の殞落を記す",
+    "ko-KR": "어떤 에이언즈의 몰락",
+    "pt-BR": "Na Queda de Um Aeon",
+    "ru-RU": "О падении Эона",
+    "th-TH": "On the Fall of an Aeon",
+    "vi-VN": "Sự Sụp Đổ Của Aeon"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/24000.png",
+    "thumbnail_uri": "icon/light_cone/24000.png"
+  }
+}

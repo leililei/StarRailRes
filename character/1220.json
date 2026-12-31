@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1220",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "飛霄",
+    "zh-CN": "飞霄",
+    "de-DE": "Feixiao",
+    "en-US": "Feixiao",
+    "es-419": "Feixiao",
+    "fr-FR": "Feixiao",
+    "id-ID": "Feixiao",
+    "ja-JP": "飛霄",
+    "ko-KR": "비소",
+    "pt-BR": "Feixiao",
+    "ru-RU": "Фэйсяо",
+    "th-TH": "Feixiao",
+    "vi-VN": "Feixiao"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1220.png",
+    "thumbnail_uri": "icon/character/1220.png"
+  }
+}

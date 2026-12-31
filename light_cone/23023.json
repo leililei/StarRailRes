@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23023",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "命運從未公平",
+    "zh-CN": "命运从未公平",
+    "de-DE": "Ungerechtes Schicksal",
+    "en-US": "Inherently Unjust Destiny",
+    "es-419": "El destino nunca es justo",
+    "fr-FR": "Destin injuste",
+    "id-ID": "Inherently Unjust Destiny",
+    "ja-JP": "運命は常に不公平",
+    "ko-KR": "언제나 불공평한 운명",
+    "pt-BR": "Destino Inerentemente Injusto",
+    "ru-RU": "Несправедливая судьба",
+    "th-TH": "Inherently Unjust Destiny",
+    "vi-VN": "Vận Mệnh Chưa Từng Công Bằng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23023.png",
+    "thumbnail_uri": "icon/light_cone/23023.png"
+  }
+}

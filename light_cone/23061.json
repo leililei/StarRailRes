@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23061",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "星火悄然閃耀",
+    "zh-CN": "星火悄然闪耀",
+    "de-DE": "Die leise flackernde Sternenflamme",
+    "en-US": "Flickering Stars",
+    "es-419": "Destelleos silentes",
+    "fr-FR": "Étoiles scintillantes",
+    "id-ID": "Flickering Stars",
+    "ja-JP": "静かに瞬く小さな火",
+    "ko-KR": "고요히 빛나는 불티",
+    "pt-BR": "Estrelas Cintilantes",
+    "ru-RU": "Мерцающие звёзды",
+    "th-TH": "Flickering Stars",
+    "vi-VN": "Ngọn Lửa Nhỏ Thầm Lặng Tỏa Sáng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23061.png",
+    "thumbnail_uri": "icon/light_cone/23061.png"
+  }
+}

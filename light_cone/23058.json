@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23058",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "邂逅於下一個花季",
+    "zh-CN": "邂逅于下一个花季",
+    "de-DE": "Begegnung in der nächsten Blütezeit",
+    "en-US": "Until the Flowers Bloom Again",
+    "es-419": "Encuentro en la próxima primavera",
+    "fr-FR": "Printemps des retrouvailles",
+    "id-ID": "Until the Flowers Bloom Again",
+    "ja-JP": "再び花が咲く季節に",
+    "ko-KR": "다음 꽃피는 계절의 만남",
+    "pt-BR": "Um Encontro na Próxima Primavera",
+    "ru-RU": "Пока не распустятся цветы",
+    "th-TH": "Until the Flowers Bloom Again",
+    "vi-VN": "Hẹn Gặp Mùa Hoa Tới"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23058.png",
+    "thumbnail_uri": "icon/light_cone/23058.png"
+  }
+}

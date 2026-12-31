@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1401",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "大黑塔",
+    "zh-CN": "大黑塔",
+    "de-DE": "Große Herta",
+    "en-US": "The Herta",
+    "es-419": "Sra. Herta",
+    "fr-FR": "La Grande Herta",
+    "id-ID": "The Herta",
+    "ja-JP": "マダム・ヘルタ",
+    "ko-KR": "더 헤르타",
+    "pt-BR": "A Herta",
+    "ru-RU": "Великая Герта",
+    "th-TH": "ท่าน Herta",
+    "vi-VN": "Đại Herta"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1401.png",
+    "thumbnail_uri": "icon/character/1401.png"
+  }
+}

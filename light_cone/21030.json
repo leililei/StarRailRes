@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21030",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "這就是我啦！",
+    "zh-CN": "这就是我啦！",
+    "de-DE": "Das bin ich!",
+    "en-US": "This Is Me!",
+    "es-419": "¡Así soy yo!",
+    "fr-FR": "C'est moi !",
+    "id-ID": "This Is Me!",
+    "ja-JP": "これがウチだよ！",
+    "ko-KR": "이게 바로 나야!",
+    "pt-BR": "Essa Sou Eu!",
+    "ru-RU": "Это я!",
+    "th-TH": "This Is Me!",
+    "vi-VN": "Đó Chính Là Tôi!"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21030.png",
+    "thumbnail_uri": "icon/light_cone/21030.png"
+  }
+}

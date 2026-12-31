@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23037",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "向著不可追問處",
+    "zh-CN": "向着不可追问处",
+    "de-DE": "Auf zu unerklärlichen Orten",
+    "en-US": "Into the Unreachable Veil",
+    "es-419": "Hacia lo inescrutable",
+    "fr-FR": "L'impénétrable à portée de main",
+    "id-ID": "Into the Unreachable Veil",
+    "ja-JP": "触れてはならぬ領域へ",
+    "ko-KR": "추궁할 수 없는 곳을 향해",
+    "pt-BR": "Ao Véu Inalcançável",
+    "ru-RU": "Навстречу неоспоримому",
+    "th-TH": "Into the Unreachable Veil",
+    "vi-VN": "Hướng Về Điều Không Thể Truy Hỏi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23037.png",
+    "thumbnail_uri": "icon/light_cone/23037.png"
+  }
+}

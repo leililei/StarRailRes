@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1218",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "椒丘",
+    "zh-CN": "椒丘",
+    "de-DE": "Jiaoqiu",
+    "en-US": "Jiaoqiu",
+    "es-419": "Jiaoqiu",
+    "fr-FR": "Jiaoqiu",
+    "id-ID": "Jiaoqiu",
+    "ja-JP": "椒丘",
+    "ko-KR": "초구",
+    "pt-BR": "Jiaoqiu",
+    "ru-RU": "Цзяоцю",
+    "th-TH": "Jiaoqiu",
+    "vi-VN": "Jiaoqiu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1218.png",
+    "thumbnail_uri": "icon/character/1218.png"
+  }
+}

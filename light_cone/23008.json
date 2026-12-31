@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23008",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "棺的迴響",
+    "zh-CN": "棺的回响",
+    "de-DE": "Echos des Sarges",
+    "en-US": "Echoes of the Coffin",
+    "es-419": "Ecos del ataúd",
+    "fr-FR": "Échos du cercueil",
+    "id-ID": "Echoes of the Coffin",
+    "ja-JP": "棺のこだま",
+    "ko-KR": "관의 울림",
+    "pt-BR": "Ecos do Caixão",
+    "ru-RU": "Эхо из гроба",
+    "th-TH": "Echoes of the Coffin",
+    "vi-VN": "Tiếng Vọng Của Quan Tài"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23008.png",
+    "thumbnail_uri": "icon/light_cone/23008.png"
+  }
+}

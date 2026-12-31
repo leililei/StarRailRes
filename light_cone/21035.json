@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21035",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "何物為真",
+    "zh-CN": "何物为真",
+    "de-DE": "Sache der Wahrheit",
+    "en-US": "What Is Real?",
+    "es-419": "Cuestión de verdad",
+    "fr-FR": "Réalité et faux-semblants",
+    "id-ID": "What Is Real?",
+    "ja-JP": "何が真か",
+    "ko-KR": "무엇이 진실인가",
+    "pt-BR": "O Que É Real?",
+    "ru-RU": "Что есть реальность?",
+    "th-TH": "What Is Real?",
+    "vi-VN": "Đâu Là Thật?"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21035.png",
+    "thumbnail_uri": "icon/light_cone/21035.png"
+  }
+}

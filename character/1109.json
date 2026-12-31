@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1109",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "虎克",
+    "zh-CN": "虎克",
+    "de-DE": "Hook",
+    "en-US": "Hook",
+    "es-419": "Hook",
+    "fr-FR": "Hook",
+    "id-ID": "Hook",
+    "ja-JP": "フック",
+    "ko-KR": "후크",
+    "pt-BR": "Hook",
+    "ru-RU": "Хук",
+    "th-TH": "Hook",
+    "vi-VN": "Hook"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1109.png",
+    "thumbnail_uri": "icon/character/1109.png"
+  }
+}

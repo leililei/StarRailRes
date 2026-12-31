@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21027",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "早餐的儀式感",
+    "zh-CN": "早餐的仪式感",
+    "de-DE": "Die Ernsthaftigkeit des Frühstücks",
+    "en-US": "The Seriousness of Breakfast",
+    "es-419": "La solemnidad del desayuno",
+    "fr-FR": "Le petit-déjeuner, c'est sacré",
+    "id-ID": "The Seriousness of Breakfast",
+    "ja-JP": "朝食の儀式感",
+    "ko-KR": "느낌 있는 아침 식사 루틴",
+    "pt-BR": "A Solenidade do Café da Manhã",
+    "ru-RU": "Важность завтрака",
+    "th-TH": "The Seriousness of Breakfast",
+    "vi-VN": "Bữa Sáng Đúng Điệu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21027.png",
+    "thumbnail_uri": "icon/light_cone/21027.png"
+  }
+}

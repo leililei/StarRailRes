@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1006",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "銀狼",
+    "zh-CN": "银狼",
+    "de-DE": "Silberwolf",
+    "en-US": "Silver Wolf",
+    "es-419": "Silver Wolf",
+    "fr-FR": "Louve d'argent",
+    "id-ID": "Silver Wolf",
+    "ja-JP": "銀狼",
+    "ko-KR": "은랑",
+    "pt-BR": "Loba Prateada",
+    "ru-RU": "Серебряный Волк",
+    "th-TH": "Silver Wolf",
+    "vi-VN": "Sói Bạc"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1006.png",
+    "thumbnail_uri": "icon/character/1006.png"
+  }
+}

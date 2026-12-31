@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21057",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "花兒不會忘記",
+    "zh-CN": "花儿不会忘记",
+    "de-DE": "Die Blumen werden nicht vergessen",
+    "en-US": "The Flower Remembers",
+    "es-419": "Las flores nunca olvidan",
+    "fr-FR": "Les fleurs n'oublient pas",
+    "id-ID": "The Flower Remembers",
+    "ja-JP": "花は忘れない",
+    "ko-KR": "꽃은 잊지 않는다",
+    "pt-BR": "A Flor se Recorda",
+    "ru-RU": "Цветы не забывают",
+    "th-TH": "The Flower Remembers",
+    "vi-VN": "Hoa Sẽ Không Quên"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21057.png",
+    "thumbnail_uri": "icon/light_cone/21057.png"
+  }
+}

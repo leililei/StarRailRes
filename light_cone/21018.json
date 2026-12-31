@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21018",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "舞！舞！舞！",
+    "zh-CN": "舞！舞！舞！",
+    "de-DE": "Tanz! Tanz! Tanz!",
+    "en-US": "Dance! Dance! Dance!",
+    "es-419": "¡A bailar!",
+    "fr-FR": "Ça n'arrête pas de danser !",
+    "id-ID": "Dance! Dance! Dance!",
+    "ja-JP": "ダンス！ダンス！ダンス！",
+    "ko-KR": "댄스! 댄스! 댄스!",
+    "pt-BR": "Dance! Dance! Dance!",
+    "ru-RU": "Танцуй! Танцуй! Танцуй!",
+    "th-TH": "Dance! Dance! Dance!",
+    "vi-VN": "Múa! Múa! Múa!"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21018.png",
+    "thumbnail_uri": "icon/light_cone/21018.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22006",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "飛向粉紅色的明天",
+    "zh-CN": "飞向粉色的明天",
+    "de-DE": "Flug in einen rosaroten Morgen",
+    "en-US": "Fly Into a Pink Tomorrow",
+    "es-419": "Volando hacia un mañana rosado",
+    "fr-FR": "Envol vers un lendemain rosé",
+    "id-ID": "Fly Into a Pink Tomorrow",
+    "ja-JP": "ピンク色の明日へ",
+    "ko-KR": "핑크빛 내일을 향해",
+    "pt-BR": "Rumo ao Amanhã Cor-de-Rosa",
+    "ru-RU": "Полёт к розовому завтра",
+    "th-TH": "Fly Into a Pink Tomorrow",
+    "vi-VN": "Bay Đến Ngày Mai Màu Hồng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22006.png",
+    "thumbnail_uri": "icon/light_cone/22006.png"
+  }
+}

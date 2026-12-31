@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23007",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "雨一直下",
+    "zh-CN": "雨一直下",
+    "de-DE": "Unaufhörlicher Regen",
+    "en-US": "Incessant Rain",
+    "es-419": "Lluvia incesante",
+    "fr-FR": "Pluie incessante",
+    "id-ID": "Incessant Rain",
+    "ja-JP": "降りやまぬ雨",
+    "ko-KR": "계속 내리는 비",
+    "pt-BR": "Chuva Constante",
+    "ru-RU": "Непрекращающийся дождь",
+    "th-TH": "Incessant Rain",
+    "vi-VN": "Cơn Mưa Tầm Tã"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23007.png",
+    "thumbnail_uri": "icon/light_cone/23007.png"
+  }
+}

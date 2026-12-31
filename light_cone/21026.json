@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21026",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "汪！散步時間！",
+    "zh-CN": "汪！散步时间！",
+    "de-DE": "Wuff! Zeit zum Laufen!",
+    "en-US": "Woof! Walk Time!",
+    "es-419": "¡Guau! ¡Hora de pasear!",
+    "fr-FR": "Ouaf ! C'est l'heure de la promenade !",
+    "id-ID": "Woof! Walk Time!",
+    "ja-JP": "ワン！散歩の時間！",
+    "ko-KR": "멍! 산책 시간!",
+    "pt-BR": "Au! Hora de Passear!",
+    "ru-RU": "Гав! Время прогулок!",
+    "th-TH": "Woof! Walk Time!",
+    "vi-VN": "Gâu! Thời Gian Tản Bộ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21026.png",
+    "thumbnail_uri": "icon/light_cone/21026.png"
+  }
+}

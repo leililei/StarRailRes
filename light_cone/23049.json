@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23049",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "致長夜的星光",
+    "zh-CN": "致长夜的星光",
+    "de-DE": "Auf das Sternenlicht der langen Nacht",
+    "en-US": "To Evernight's Stars",
+    "es-419": "A la estrella de la larga noche",
+    "fr-FR": "Jusqu'aux étoiles de l'Éternuitée",
+    "id-ID": "To Evernight's Stars",
+    "ja-JP": "長き夜に輝く星へ",
+    "ko-KR": "긴 밤의 별빛에게",
+    "pt-BR": "Ao Brilho Estelar da Noite Eterna",
+    "ru-RU": "Звёздному свету во тьме",
+    "th-TH": "To Evernight's Stars",
+    "vi-VN": "Gửi Ánh Sao Của Đêm Dài"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23049.png",
+    "thumbnail_uri": "icon/light_cone/23049.png"
+  }
+}

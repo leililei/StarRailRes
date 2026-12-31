@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20022",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "溯憶",
+    "zh-CN": "溯忆",
+    "de-DE": "Rückblick",
+    "en-US": "Reminiscence",
+    "es-419": "Retrospección",
+    "fr-FR": "Réminiscence",
+    "id-ID": "Reminiscence",
+    "ja-JP": "辿る記憶",
+    "ko-KR": "추억 회상",
+    "pt-BR": "Reminiscência",
+    "ru-RU": "Образ прошлого",
+    "th-TH": "Reminiscence",
+    "vi-VN": "Tìm Về Ký Ức"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20022.png",
+    "thumbnail_uri": "icon/light_cone/20022.png"
+  }
+}

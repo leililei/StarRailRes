@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20008",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "嘉果",
+    "zh-CN": "嘉果",
+    "de-DE": "Feines Obst",
+    "en-US": "Fine Fruit",
+    "es-419": "Fruto excelente",
+    "fr-FR": "Fruit délicat",
+    "id-ID": "Fine Fruit",
+    "ja-JP": "嘉果",
+    "ko-KR": "알찬 열매",
+    "pt-BR": "Fruta Delicada",
+    "ru-RU": "Спелый плод",
+    "th-TH": "Fine Fruit",
+    "vi-VN": "Trái Ngọt"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20008.png",
+    "thumbnail_uri": "icon/light_cone/20008.png"
+  }
+}

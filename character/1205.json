@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1205",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "刃",
+    "zh-CN": "刃",
+    "de-DE": "Blade",
+    "en-US": "Blade",
+    "es-419": "Blade",
+    "fr-FR": "Blade",
+    "id-ID": "Blade",
+    "ja-JP": "刃",
+    "ko-KR": "블레이드",
+    "pt-BR": "Blade",
+    "ru-RU": "Блэйд",
+    "th-TH": "Blade",
+    "vi-VN": "Blade"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1205.png",
+    "thumbnail_uri": "icon/character/1205.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20001",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "物穰",
+    "zh-CN": "物穰",
+    "de-DE": "Füllhorn",
+    "en-US": "Cornucopia",
+    "es-419": "Cornucopia",
+    "fr-FR": "Corne d'abondance",
+    "id-ID": "Cornucopia",
+    "ja-JP": "物穣",
+    "ko-KR": "풍작",
+    "pt-BR": "Cornucópia",
+    "ru-RU": "Рог изобилия",
+    "th-TH": "Cornucopia",
+    "vi-VN": "Dồi Dào"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20001.png",
+    "thumbnail_uri": "icon/light_cone/20001.png"
+  }
+}

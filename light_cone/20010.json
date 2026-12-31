@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20010",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "戍禦",
+    "zh-CN": "戍御",
+    "de-DE": "Verteidigung",
+    "en-US": "Defense",
+    "es-419": "Blindaje",
+    "fr-FR": "Défense",
+    "id-ID": "Defense",
+    "ja-JP": "防衛",
+    "ko-KR": "수비",
+    "pt-BR": "Defesa",
+    "ru-RU": "Оборона",
+    "th-TH": "Defense",
+    "vi-VN": "Phòng Thủ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20010.png",
+    "thumbnail_uri": "icon/light_cone/20010.png"
+  }
+}

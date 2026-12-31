@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23004",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "以世界之名",
+    "zh-CN": "以世界之名",
+    "de-DE": "Im Namen der Welt",
+    "en-US": "In the Name of the World",
+    "es-419": "En nombre del mundo",
+    "fr-FR": "Au nom du monde",
+    "id-ID": "In the Name of the World",
+    "ja-JP": "世界の名を以て",
+    "ko-KR": "세계의 이름으로",
+    "pt-BR": "Em Nome do Mundo",
+    "ru-RU": "Во имя мира",
+    "th-TH": "In the Name of the World",
+    "vi-VN": "Nhân Danh Thế Giới"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23004.png",
+    "thumbnail_uri": "icon/light_cone/23004.png"
+  }
+}

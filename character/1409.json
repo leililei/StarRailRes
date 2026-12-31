@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1409",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "風堇",
+    "zh-CN": "风堇",
+    "de-DE": "Hyacine",
+    "en-US": "Hyacine",
+    "es-419": "Hyacine",
+    "fr-FR": "Hyacine",
+    "id-ID": "Hyacine",
+    "ja-JP": "ヒアンシー",
+    "ko-KR": "히아킨",
+    "pt-BR": "Hyacine",
+    "ru-RU": "Гиацина",
+    "th-TH": "Hyacine",
+    "vi-VN": "Hyacine"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1409.png",
+    "thumbnail_uri": "icon/character/1409.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20024",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "殘淚",
+    "zh-CN": "残泪",
+    "de-DE": "Verweilende Träne",
+    "en-US": "Lingering Tear",
+    "es-419": "Las lágrimas que quedan",
+    "fr-FR": "Larmes persistantes",
+    "id-ID": "Lingering Tears",
+    "ja-JP": "残涙",
+    "ko-KR": "눈물의 흔적",
+    "pt-BR": "Lágrima Persistente",
+    "ru-RU": "Безудержные слёзы",
+    "th-TH": "Lingering Tear",
+    "vi-VN": "Lệ Tàn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20024.png",
+    "thumbnail_uri": "icon/light_cone/20024.png"
+  }
+}

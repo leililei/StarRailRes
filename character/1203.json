@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1203",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "羅剎",
+    "zh-CN": "罗刹",
+    "de-DE": "Luocha",
+    "en-US": "Luocha",
+    "es-419": "Luocha",
+    "fr-FR": "Luocha",
+    "id-ID": "Luocha",
+    "ja-JP": "羅刹",
+    "ko-KR": "나찰",
+    "pt-BR": "Luocha",
+    "ru-RU": "Лоча",
+    "th-TH": "Luocha",
+    "vi-VN": "Luocha"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1203.png",
+    "thumbnail_uri": "icon/character/1203.png"
+  }
+}

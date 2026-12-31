@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23048",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "金血銘刻的時代",
+    "zh-CN": "金血铭刻的时代",
+    "de-DE": "Zeitalter des goldenen Blutes",
+    "en-US": "Epoch Etched in Golden Blood",
+    "es-419": "Era grabada en sangre dorada",
+    "fr-FR": "Une ère gravée dans le sang doré",
+    "id-ID": "Epoch Etched in Golden Blood",
+    "ja-JP": "黄金の血で刻む時代",
+    "ko-KR": "황금 피가 새긴 시대",
+    "pt-BR": "Era Gravada pelo Sangue Dourado",
+    "ru-RU": "Эпоха золотой крови",
+    "th-TH": "Epoch Etched in Golden Blood",
+    "vi-VN": "Thời Đại Máu Vàng Khắc Ghi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23048.png",
+    "thumbnail_uri": "icon/light_cone/23048.png"
+  }
+}

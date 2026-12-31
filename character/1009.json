@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1009",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "艾絲妲",
+    "zh-CN": "艾丝妲",
+    "de-DE": "Asta",
+    "en-US": "Asta",
+    "es-419": "Asta",
+    "fr-FR": "Asta",
+    "id-ID": "Asta",
+    "ja-JP": "アスター",
+    "ko-KR": "아스타",
+    "pt-BR": "Asta",
+    "ru-RU": "Аста",
+    "th-TH": "Asta",
+    "vi-VN": "Asta"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1009.png",
+    "thumbnail_uri": "icon/character/1009.png"
+  }
+}

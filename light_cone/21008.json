@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21008",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "獵物的視線",
+    "zh-CN": "猎物的视线",
+    "de-DE": "Die Augen der Beute",
+    "en-US": "Eyes of the Prey",
+    "es-419": "Visión de presa",
+    "fr-FR": "Les yeux de la proie",
+    "id-ID": "Eyes of the Prey",
+    "ja-JP": "獲物の視線",
+    "ko-KR": "사냥감의 시선",
+    "pt-BR": "Olhos da Presa",
+    "ru-RU": "Взгляд жертвы",
+    "th-TH": "Eyes of the Prey",
+    "vi-VN": "Tầm Mắt Của Con Mồi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21008.png",
+    "thumbnail_uri": "icon/light_cone/21008.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23026",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "夜色流光溢彩",
+    "zh-CN": "夜色流光溢彩",
+    "de-DE": "Schillernde Nacht",
+    "en-US": "Flowing Nightglow",
+    "es-419": "Luces de la noche",
+    "fr-FR": "Lumières nocturnes",
+    "id-ID": "Flowing Nightglow",
+    "ja-JP": "光あふれる夜",
+    "ko-KR": "찬란하게 빛나는 밤",
+    "pt-BR": "Luzes Noturnas",
+    "ru-RU": "Мимолётные ночные огни",
+    "th-TH": "Flowing Nightglow",
+    "vi-VN": "Sắc Đêm Rực Sáng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23026.png",
+    "thumbnail_uri": "icon/light_cone/23026.png"
+  }
+}

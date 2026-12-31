@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1105",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "娜塔莎",
+    "zh-CN": "娜塔莎",
+    "de-DE": "Natasha",
+    "en-US": "Natasha",
+    "es-419": "Natasha",
+    "fr-FR": "Natasha",
+    "id-ID": "Natasha",
+    "ja-JP": "ナターシャ",
+    "ko-KR": "나타샤",
+    "pt-BR": "Natasha",
+    "ru-RU": "Наташа",
+    "th-TH": "Natasha",
+    "vi-VN": "Natasha"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1105.png",
+    "thumbnail_uri": "icon/character/1105.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23059",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "灼盡煉獄的新骸",
+    "zh-CN": "灼尽炼狱的新骸",
+    "de-DE": "Neue Überreste des versengenden Fegefeuers",
+    "en-US": "Reforged in Hellfire",
+    "es-419": "Nuevo cuerpo del averno ardiente",
+    "fr-FR": "Refonte infernale",
+    "id-ID": "Reforged in Hellfire",
+    "ja-JP": "煉獄に焼かれし新身",
+    "ko-KR": "연옥을 불사른 새로운 몸",
+    "pt-BR": "Reforjado nas Chamas do Inferno",
+    "ru-RU": "Перерождённый в пламени",
+    "th-TH": "Reforged in Hellfire",
+    "vi-VN": "Hình Hài Tái Sinh Từ Hỏa Ngục"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23059.png",
+    "thumbnail_uri": "icon/light_cone/23059.png"
+  }
+}

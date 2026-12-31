@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22000",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "新手任務開始前",
+    "zh-CN": "新手任务开始前",
+    "de-DE": "Bevor das Tutorial beginnt",
+    "en-US": "Before the Tutorial Mission Starts",
+    "es-419": "Antes de que comience la misión del tutorial",
+    "fr-FR": "Avant que le tutoriel ne commence",
+    "id-ID": "Before the Tutorial Mission Starts",
+    "ja-JP": "初めてのクエストの前に",
+    "ko-KR": "초보자 임무 시작 전",
+    "pt-BR": "Antes do Início da Missão do Tutorial",
+    "ru-RU": "Перед началом тренировочной миссии",
+    "th-TH": "Before the Tutorial Mission Starts",
+    "vi-VN": "Trước Khi Bắt Đầu Nhiệm Vụ Tân Thủ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22000.png",
+    "thumbnail_uri": "icon/light_cone/22000.png"
+  }
+}

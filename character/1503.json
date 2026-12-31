@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1503",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "真珠",
+    "zh-CN": "真珠",
+    "de-DE": "Pearl",
+    "en-US": "Pearl",
+    "es-419": "Perla",
+    "fr-FR": "Perle",
+    "id-ID": "Pearl",
+    "ja-JP": "パール",
+    "ko-KR": "펄",
+    "pt-BR": "Pearl",
+    "ru-RU": "Жемчуг",
+    "th-TH": "Pearl",
+    "vi-VN": "Pearl"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1503.png",
+    "thumbnail_uri": "icon/character/1503.png"
+  }
+}

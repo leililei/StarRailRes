@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23046",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "理想燃燒的地獄",
+    "zh-CN": "理想燃烧的地狱",
+    "de-DE": "Hölle der brennenden Ideale",
+    "en-US": "The Hell Where Ideals Burn",
+    "es-419": "Infierno donde arden los ideales",
+    "fr-FR": "L'Enfer où brûlent les idéaux",
+    "id-ID": "The Hell Where Ideals Burn",
+    "ja-JP": "理想を焼く奈落で",
+    "ko-KR": "이상이 불타는 지옥",
+    "pt-BR": "O Inferno Onde os Ideais Ardem",
+    "ru-RU": "Ад горящих идеалов",
+    "th-TH": "The Hell Where Ideals Burn",
+    "vi-VN": "Địa Ngục Thiêu Đốt Lý Tưởng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23046.png",
+    "thumbnail_uri": "icon/light_cone/23046.png"
+  }
+}

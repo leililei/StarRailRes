@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23040",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "讓告別，更美一點",
+    "zh-CN": "让告别，更美一些",
+    "de-DE": "Ein noch schönerer Abschied",
+    "en-US": "Make Farewells More Beautiful",
+    "es-419": "Despedidas más bellas",
+    "fr-FR": "Des adieux encore plus beaux",
+    "id-ID": "Make Farewells More Beautiful",
+    "ja-JP": "永訣よ美しくあれ",
+    "ko-KR": "이별이 더 아름답도록",
+    "pt-BR": "O Adeus Mais Belo",
+    "ru-RU": "Пусть прощание будет прекрасным",
+    "th-TH": "Make Farewells More Beautiful",
+    "vi-VN": "Để Lời Từ Biệt Đẹp Đẽ Hơn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23040.png",
+    "thumbnail_uri": "icon/light_cone/23040.png"
+  }
+}

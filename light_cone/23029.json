@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23029",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "那無數個春天",
+    "zh-CN": "那无数个春天",
+    "de-DE": "Jene unzähligen Frühlinge",
+    "en-US": "Those Many Springs",
+    "es-419": "Esas incontables primaveras",
+    "fr-FR": "Le temps du printemps",
+    "id-ID": "Those Many Springs",
+    "ja-JP": "幾度目かの春",
+    "ko-KR": "그 무수한 봄날",
+    "pt-BR": "Aquelas Incontáveis Primaveras",
+    "ru-RU": "Бесчисленные весенние дни",
+    "th-TH": "Those Many Springs",
+    "vi-VN": "Vô Số Mùa Xuân Ấy"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23029.png",
+    "thumbnail_uri": "icon/light_cone/23029.png"
+  }
+}

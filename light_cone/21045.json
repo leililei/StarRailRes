@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21045",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "諧樂靜默之後",
+    "zh-CN": "谐乐静默之后",
+    "de-DE": "Nach dem Fall der Harmonie",
+    "en-US": "After the Charmony Fall",
+    "es-419": "Tras el silencio de La Armonía",
+    "fr-FR": "Après la chute",
+    "id-ID": "After the Charmony Fall",
+    "ja-JP": "調和が沈黙した後",
+    "ko-KR": "조화가 침묵한 후",
+    "pt-BR": "Depois que a Harmonia se Dissipa",
+    "ru-RU": "После затишья Гармонии",
+    "th-TH": "After the Charmony Fall",
+    "vi-VN": "Sau Sự Im Lặng Hài Hòa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21045.png",
+    "thumbnail_uri": "icon/light_cone/21045.png"
+  }
+}

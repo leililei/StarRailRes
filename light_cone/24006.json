@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "24006",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "歡愉滿溢祝福",
+    "zh-CN": "欢愉满溢祝福",
+    "de-DE": "Hochgefühl voller Segen",
+    "en-US": "Elation Brimming With Blessings",
+    "es-419": "Exultación desbordante de bendiciones",
+    "fr-FR": "Eau bénite de l'Allégresse",
+    "id-ID": "Elation Brimming With Blessings",
+    "ja-JP": "愉悦溢れる祝福",
+    "ko-KR": "넘치는 환락의 축복",
+    "pt-BR": "Euforia Repleta de Bênçãos",
+    "ru-RU": "Переполненная благословением Радость",
+    "th-TH": "Elation Brimming With Blessings",
+    "vi-VN": "Chúc Phúc Tràn Đầy Vui Vẻ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/24006.png",
+    "thumbnail_uri": "icon/light_cone/24006.png"
+  }
+}

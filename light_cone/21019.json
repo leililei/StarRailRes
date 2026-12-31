@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21019",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "在藍天下",
+    "zh-CN": "在蓝天下",
+    "de-DE": "Unter dem blauen Himmel",
+    "en-US": "Under the Blue Sky",
+    "es-419": "Bajo el cielo azul",
+    "fr-FR": "Sous le ciel bleu",
+    "id-ID": "Under the Blue Sky",
+    "ja-JP": "青空の下で",
+    "ko-KR": "푸른 하늘 아래",
+    "pt-BR": "Sob o Céu Azul",
+    "ru-RU": "Под голубым небом",
+    "th-TH": "Under the Blue Sky",
+    "vi-VN": "Dưới Bầu Trời Xanh"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21019.png",
+    "thumbnail_uri": "icon/light_cone/21019.png"
+  }
+}

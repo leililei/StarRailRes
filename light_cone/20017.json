@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20017",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "開疆",
+    "zh-CN": "开疆",
+    "de-DE": "Pionierarbeit",
+    "en-US": "Pioneering",
+    "es-419": "Colonización",
+    "fr-FR": "Expansion",
+    "id-ID": "Pioneering",
+    "ja-JP": "新天地",
+    "ko-KR": "강토 개척",
+    "pt-BR": "Pioneirismo",
+    "ru-RU": "Новые горизонты",
+    "th-TH": "Pioneering",
+    "vi-VN": "Mở Rộng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20017.png",
+    "thumbnail_uri": "icon/light_cone/20017.png"
+  }
+}

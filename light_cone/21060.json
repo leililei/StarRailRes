@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21060",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "氤氳麥香的夢",
+    "zh-CN": "氤氲麦香的梦",
+    "de-DE": "Träume von duftendem Weizen",
+    "en-US": "A Dream Scented in Wheat",
+    "es-419": "Sueños de trigo fragante",
+    "fr-FR": "Rêve au parfum de blé",
+    "id-ID": "A Dream Scented in Wheat",
+    "ja-JP": "麦の香り漂う夢",
+    "ko-KR": "밀 내음이 가득한 꿈",
+    "pt-BR": "Um Sonho Perfumado de Trigo",
+    "ru-RU": "Пшеничные мечты",
+    "th-TH": "A Dream Scented in Wheat",
+    "vi-VN": "Giấc Mơ Vấn Vương Hương Lúa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21060.png",
+    "thumbnail_uri": "icon/light_cone/21060.png"
+  }
+}

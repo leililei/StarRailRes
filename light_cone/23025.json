@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23025",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "夢應歸於何處",
+    "zh-CN": "梦应归于何处",
+    "de-DE": "Wohin sollen die Träume gehen",
+    "en-US": "Whereabouts Should Dreams Rest",
+    "es-419": "A donde regresan los sueños",
+    "fr-FR": "Là où les rêves se reposent",
+    "id-ID": "Whereabouts Should Dreams Rest",
+    "ja-JP": "夢が帰り着く場所",
+    "ko-KR": "꿈은 어디로 돌아가야 하는가",
+    "pt-BR": "Onde os Sonhos Deveriam Repousar",
+    "ru-RU": "Куда возвращаются сны",
+    "th-TH": "Whereabouts Should Dreams Rest",
+    "vi-VN": "Giấc Mộng Sẽ Đi Về Đâu"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23025.png",
+    "thumbnail_uri": "icon/light_cone/23025.png"
+  }
+}

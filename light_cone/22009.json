@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22009",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "在世界盡頭相會吧！",
+    "zh-CN": "在世界尽头相会吧！",
+    "de-DE": "Wir sehen uns am Ende der Welt!",
+    "en-US": "See You at the World's End!",
+    "es-419": "¡Nos vemos en El Fin del Mundo!",
+    "fr-FR": "Retrouvons-nous au bout du monde !",
+    "id-ID": "See You at the World's End!",
+    "ja-JP": "世界の果てで会おう！",
+    "ko-KR": "세상 끝에서 만나자!",
+    "pt-BR": "Te Vejo no Fim do Mundo!",
+    "ru-RU": "Встретимся на краю света!",
+    "th-TH": "See You at the World's End!",
+    "vi-VN": "Hẹn Gặp Lại Tại Tận Thế Nhé!"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22009.png",
+    "thumbnail_uri": "icon/light_cone/22009.png"
+  }
+}

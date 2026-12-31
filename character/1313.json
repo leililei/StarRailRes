@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1313",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "星期日",
+    "zh-CN": "星期日",
+    "de-DE": "Sonntag",
+    "en-US": "Sunday",
+    "es-419": "Sunday",
+    "fr-FR": "Sunday",
+    "id-ID": "Sunday",
+    "ja-JP": "サンデー",
+    "ko-KR": "선데이",
+    "pt-BR": "Sunday",
+    "ru-RU": "Воскресенье",
+    "th-TH": "Sunday",
+    "vi-VN": "Sunday"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1313.png",
+    "thumbnail_uri": "icon/character/1313.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1001",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "三月七",
+    "zh-CN": "三月七",
+    "de-DE": "7. März",
+    "en-US": "March 7th",
+    "es-419": "Siete de Marzo",
+    "fr-FR": "March 7th",
+    "id-ID": "March 7th",
+    "ja-JP": "三月なのか",
+    "ko-KR": "Mar. 7th",
+    "pt-BR": "7 de Março",
+    "ru-RU": "Март 7",
+    "th-TH": "March 7th",
+    "vi-VN": "March 7th"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1001.png",
+    "thumbnail_uri": "icon/character/1001.png"
+  }
+}

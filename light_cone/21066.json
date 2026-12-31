@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21066",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "放個小假",
+    "zh-CN": "放个短假",
+    "de-DE": "Kleiner Kurzurlaub",
+    "en-US": "A Little Getaway",
+    "es-419": "Un breve descanso",
+    "fr-FR": "Une pause bien méritée",
+    "id-ID": "A Little Getaway",
+    "ja-JP": "バカンスのひと時",
+    "ko-KR": "짧은 휴가",
+    "pt-BR": "Um Breve Descanso",
+    "ru-RU": "Короткий отпуск",
+    "th-TH": "A Little Getaway",
+    "vi-VN": "Kỳ Nghỉ Ngắn Ngủi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21066.png",
+    "thumbnail_uri": "icon/light_cone/21066.png"
+  }
+}

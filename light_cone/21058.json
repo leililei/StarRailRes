@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21058",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "一行往日的血",
+    "zh-CN": "一行往日的血",
+    "de-DE": "Blutzeichen aus der Vergangenheit",
+    "en-US": "A Trail of Bygone Blood",
+    "es-419": "Sangre del pasado",
+    "fr-FR": "Trace de sang du passé",
+    "id-ID": "A Trail of Bygone Blood",
+    "ja-JP": "古より受け継がれる血",
+    "ko-KR": "과거의 핏자국",
+    "pt-BR": "Um Rastro de Sangue do Passado",
+    "ru-RU": "Кровь прошлого",
+    "th-TH": "A Trail of Bygone Blood",
+    "vi-VN": "Vệt Máu Ngày Cũ"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21058.png",
+    "thumbnail_uri": "icon/light_cone/21058.png"
+  }
+}

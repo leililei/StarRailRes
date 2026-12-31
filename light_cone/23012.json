@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23012",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "如泥酣眠",
+    "zh-CN": "如泥酣眠",
+    "de-DE": "Schlafen wie die Toten",
+    "en-US": "Sleep Like the Dead",
+    "es-419": "Dormir como un tronco",
+    "fr-FR": "D'un sommeil de mort",
+    "id-ID": "Sleep Like the Dead",
+    "ja-JP": "泥の如き眠り",
+    "ko-KR": "깊게 든 단잠",
+    "pt-BR": "Sono Profundo",
+    "ru-RU": "Мертвецкий сон",
+    "th-TH": "Sleep Like the Dead",
+    "vi-VN": "Giấc Ngủ Say Mềm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23012.png",
+    "thumbnail_uri": "icon/light_cone/23012.png"
+  }
+}

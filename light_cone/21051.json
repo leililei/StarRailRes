@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21051",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "天才們的問候",
+    "zh-CN": "天才们的问候",
+    "de-DE": "Der Gruß der Genies",
+    "en-US": "Geniuses' Greetings",
+    "es-419": "Saludo entre genios",
+    "fr-FR": "Salutation des génies",
+    "id-ID": "Geniuses' Greetings",
+    "ja-JP": "天才たちの「挨拶」",
+    "ko-KR": "천재들의 안부 인사",
+    "pt-BR": "Saudações dos Gênios",
+    "ru-RU": "Привет от гениев",
+    "th-TH": "Geniuses' Greetings",
+    "vi-VN": "Lời Chào Hỏi Của Thiên Tài"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21051.png",
+    "thumbnail_uri": "icon/light_cone/21051.png"
+  }
+}

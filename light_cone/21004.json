@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21004",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "記憶中的模樣",
+    "zh-CN": "记忆中的模样",
+    "de-DE": "Erinnerungen an die Vergangenheit",
+    "en-US": "Memories of the Past",
+    "es-419": "Imagen en el recuerdo",
+    "fr-FR": "Souvenirs du passé",
+    "id-ID": "Memories of the Past",
+    "ja-JP": "記憶の中の姿",
+    "ko-KR": "기억 속 모습",
+    "pt-BR": "Memórias do Passado",
+    "ru-RU": "Воспоминания о прошлом",
+    "th-TH": "Memories of the Past",
+    "vi-VN": "Dáng Hình Trong Ký Ức"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21004.png",
+    "thumbnail_uri": "icon/light_cone/21004.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1405",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "那刻夏",
+    "zh-CN": "那刻夏",
+    "de-DE": "Anaxa",
+    "en-US": "Anaxa",
+    "es-419": "Anaxa",
+    "fr-FR": "Anaxa",
+    "id-ID": "Anaxa",
+    "ja-JP": "アナイクス",
+    "ko-KR": "아낙사",
+    "pt-BR": "Anaxa",
+    "ru-RU": "Анакса",
+    "th-TH": "Anaxa",
+    "vi-VN": "Anaxa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1405.png",
+    "thumbnail_uri": "icon/character/1405.png"
+  }
+}

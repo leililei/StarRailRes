@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1301",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "加拉赫",
+    "zh-CN": "加拉赫",
+    "de-DE": "Gallagher",
+    "en-US": "Gallagher",
+    "es-419": "Gallagher",
+    "fr-FR": "Gallagher",
+    "id-ID": "Gallagher",
+    "ja-JP": "ギャラガー",
+    "ko-KR": "갤러거",
+    "pt-BR": "Gallagher",
+    "ru-RU": "Галлахер",
+    "th-TH": "Gallagher",
+    "vi-VN": "Gallagher"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1301.png",
+    "thumbnail_uri": "icon/character/1301.png"
+  }
+}

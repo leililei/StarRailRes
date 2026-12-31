@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23039",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "血火啊，燃燒前路",
+    "zh-CN": "血火啊，燃烧前路",
+    "de-DE": "Flamme des Blutes, entzünde meinen Pfad",
+    "en-US": "Flame of Blood, Blaze My Path",
+    "es-419": "Sangre y fuego, abran camino",
+    "fr-FR": "Flamme de sang, illumine mon chemin",
+    "id-ID": "Flame of Blood, Blaze My Path",
+    "ja-JP": "前途燃やす血の如き炎",
+    "ko-KR": "피의 불꽃이여, 앞길을 태워라",
+    "pt-BR": "Chamas de Sangue, Incendeiem o Meu Caminho",
+    "ru-RU": "Огонь крови, воспламени мой путь",
+    "th-TH": "Flame of Blood, Blaze My Path",
+    "vi-VN": "Huyết Hỏa, Hãy Thiêu Đốt Con Đường Phía Trước"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23039.png",
+    "thumbnail_uri": "icon/light_cone/23039.png"
+  }
+}

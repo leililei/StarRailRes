@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1013",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "黑塔",
+    "zh-CN": "黑塔",
+    "de-DE": "Herta",
+    "en-US": "Herta",
+    "es-419": "Herta",
+    "fr-FR": "Herta",
+    "id-ID": "Herta",
+    "ja-JP": "ヘルタ",
+    "ko-KR": "헤르타",
+    "pt-BR": "Herta",
+    "ru-RU": "Герта",
+    "th-TH": "Herta",
+    "vi-VN": "Herta"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1013.png",
+    "thumbnail_uri": "icon/character/1013.png"
+  }
+}

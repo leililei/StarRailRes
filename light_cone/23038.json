@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23038",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "如果時間是一朵花",
+    "zh-CN": "如果时间是一朵花",
+    "de-DE": "Wenn Zeit eine Blume wäre",
+    "en-US": "If Time Were a Flower",
+    "es-419": "Si el tiempo fuera una flor",
+    "fr-FR": "Si le temps était une fleur",
+    "id-ID": "If Time Were a Flower",
+    "ja-JP": "もしも時が花だったら",
+    "ko-KR": "시간이 한 송이 꽃이라면",
+    "pt-BR": "Se o Tempo Fosse Uma Flor",
+    "ru-RU": "Если бы время было цветком",
+    "th-TH": "If Time Were a Flower",
+    "vi-VN": "Nếu Thời Gian Là Một Đóa Hoa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23038.png",
+    "thumbnail_uri": "icon/light_cone/23038.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1309",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "知更鳥",
+    "zh-CN": "知更鸟",
+    "de-DE": "Robin",
+    "en-US": "Robin",
+    "es-419": "Robin",
+    "fr-FR": "Robin",
+    "id-ID": "Robin",
+    "ja-JP": "ロビン",
+    "ko-KR": "로빈",
+    "pt-BR": "Robin",
+    "ru-RU": "Зарянка",
+    "th-TH": "Robin",
+    "vi-VN": "Robin"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1309.png",
+    "thumbnail_uri": "icon/character/1309.png"
+  }
+}

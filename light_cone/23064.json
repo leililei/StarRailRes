@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23064",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "向浪花擲下盛夏",
+    "zh-CN": "向浪花掷下盛夏",
+    "de-DE": "Hochsommer auf den Wellen",
+    "en-US": "Summer Rides the Surf",
+    "es-419": "Verano entre olas",
+    "fr-FR": "Un déferlement d'été",
+    "id-ID": "Summer Rides the Surf",
+    "ja-JP": "波しぶきが躍る夏へ",
+    "ko-KR": "파도에 내던진 한여름",
+    "pt-BR": "Surfando a Onda do Verão",
+    "ru-RU": "Лето в волнах",
+    "th-TH": "Summer Rides the Surf",
+    "vi-VN": "Ném Mùa Hè Vào Bọt Sóng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23064.png",
+    "thumbnail_uri": "icon/light_cone/23064.png"
+  }
+}

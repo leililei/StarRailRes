@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23014",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "此身為劍",
+    "zh-CN": "此身为剑",
+    "de-DE": "Eins mit dem Schwert",
+    "en-US": "I Shall Be My Own Sword",
+    "es-419": "Yo seré mi propia espada",
+    "fr-FR": "Ma propre épée, je serai",
+    "id-ID": "I Shall Be My Own Sword",
+    "ja-JP": "この身は剣なり",
+    "ko-KR": "이 몸이 검이니",
+    "pt-BR": "Eu Serei Minha Própria Espada",
+    "ru-RU": "Отныне я сама буду мечом",
+    "th-TH": "I Shall Be My Own Sword",
+    "vi-VN": "Thân Này Là Kiếm"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23014.png",
+    "thumbnail_uri": "icon/light_cone/23014.png"
+  }
+}

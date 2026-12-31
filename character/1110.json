@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1110",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "玲可",
+    "zh-CN": "玲可",
+    "de-DE": "Lynx",
+    "en-US": "Lynx",
+    "es-419": "Lynx",
+    "fr-FR": "Lynx",
+    "id-ID": "Lynx",
+    "ja-JP": "リンクス",
+    "ko-KR": "링스",
+    "pt-BR": "Lynx",
+    "ru-RU": "Рысь",
+    "th-TH": "Lynx",
+    "vi-VN": "Lynx"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1110.png",
+    "thumbnail_uri": "icon/character/1110.png"
+  }
+}

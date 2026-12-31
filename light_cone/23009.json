@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23009",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "到不了的彼岸",
+    "zh-CN": "到不了的彼岸",
+    "de-DE": "Unerreichbares Jenseits",
+    "en-US": "The Unreachable Side",
+    "es-419": "Orilla inalcanzable",
+    "fr-FR": "Traversée impossible",
+    "id-ID": "The Unreachable Side",
+    "ja-JP": "着かない彼岸",
+    "ko-KR": "닿을 수 없는 저편",
+    "pt-BR": "O Lado Inacessível",
+    "ru-RU": "Недоступная сторона",
+    "th-TH": "The Unreachable Side",
+    "vi-VN": "Bến Bờ Xa Diệu Vợi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23009.png",
+    "thumbnail_uri": "icon/light_cone/23009.png"
+  }
+}

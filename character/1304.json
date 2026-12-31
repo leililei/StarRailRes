@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1304",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "砂金",
+    "zh-CN": "砂金",
+    "de-DE": "Aventurin",
+    "en-US": "Aventurine",
+    "es-419": "Aventurino",
+    "fr-FR": "Aventurine",
+    "id-ID": "Aventurine",
+    "ja-JP": "アベンチュリン",
+    "ko-KR": "어벤츄린",
+    "pt-BR": "Aventurine",
+    "ru-RU": "Авантюрин",
+    "th-TH": "Aventurine",
+    "vi-VN": "Aventurine"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1304.png",
+    "thumbnail_uri": "icon/character/1304.png"
+  }
+}

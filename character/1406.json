@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1406",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "賽飛兒",
+    "zh-CN": "赛飞儿",
+    "de-DE": "Cipher",
+    "en-US": "Cipher",
+    "es-419": "Cífer",
+    "fr-FR": "Cipher",
+    "id-ID": "Cipher",
+    "ja-JP": "サフェル",
+    "ko-KR": "사이퍼",
+    "pt-BR": "Cipher",
+    "ru-RU": "Цифер",
+    "th-TH": "Cipher",
+    "vi-VN": "Cipher"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1406.png",
+    "thumbnail_uri": "icon/character/1406.png"
+  }
+}

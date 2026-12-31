@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20007",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "離弦",
+    "zh-CN": "离弦",
+    "de-DE": "Wurfpfeil",
+    "en-US": "Darting Arrow",
+    "es-419": "Flecha voladora",
+    "fr-FR": "Flèche plongeante",
+    "id-ID": "Darting Arrow",
+    "ja-JP": "離弦",
+    "ko-KR": "시위를 떠난 화살",
+    "pt-BR": "Flecha Veloz",
+    "ru-RU": "Выпущенная стрела",
+    "th-TH": "Darting Arrow",
+    "vi-VN": "Tên Bắn"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20007.png",
+    "thumbnail_uri": "icon/light_cone/20007.png"
+  }
+}

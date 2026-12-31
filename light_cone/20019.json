@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "20019",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "調和",
+    "zh-CN": "调和",
+    "de-DE": "Vermittlung",
+    "en-US": "Mediation",
+    "es-419": "Mediación",
+    "fr-FR": "Harmonisation",
+    "id-ID": "Mediation",
+    "ja-JP": "同調",
+    "ko-KR": "어울림",
+    "pt-BR": "Mediação",
+    "ru-RU": "Созвучие",
+    "th-TH": "Mediation",
+    "vi-VN": "Hài Hòa"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/20019.png",
+    "thumbnail_uri": "icon/light_cone/20019.png"
+  }
+}

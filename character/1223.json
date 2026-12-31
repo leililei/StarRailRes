@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1223",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "貊澤",
+    "zh-CN": "貊泽",
+    "de-DE": "Moze",
+    "en-US": "Moze",
+    "es-419": "Moze",
+    "fr-FR": "Moze",
+    "id-ID": "Moze",
+    "ja-JP": "モゼ",
+    "ko-KR": "맥택",
+    "pt-BR": "Moze",
+    "ru-RU": "Моцзэ",
+    "th-TH": "Moze",
+    "vi-VN": "Moze"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1223.png",
+    "thumbnail_uri": "icon/character/1223.png"
+  }
+}

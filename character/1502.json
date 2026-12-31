@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1502",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "爻光",
+    "zh-CN": "爻光",
+    "de-DE": "Yao Guang",
+    "en-US": "Yao Guang",
+    "es-419": "Yao Guang",
+    "fr-FR": "Yao Guang",
+    "id-ID": "Yao Guang",
+    "ja-JP": "爻光",
+    "ko-KR": "효광",
+    "pt-BR": "Yao Guang",
+    "ru-RU": "Яо Гуан",
+    "th-TH": "Yao Guang",
+    "vi-VN": "Yao Guang"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1502.png",
+    "thumbnail_uri": "icon/character/1502.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21032",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "鏤月裁雲之意",
+    "zh-CN": "镂月裁云之意",
+    "de-DE": "Den Mond schnitzen, die Wolken weben",
+    "en-US": "Carve the Moon, Weave the Clouds",
+    "es-419": "Esculpir la luna y tejer las nubes",
+    "fr-FR": "Nuages taillés dans la lune",
+    "id-ID": "Carve the Moon, Weave the Clouds",
+    "ja-JP": "彫月裁雲の意",
+    "ko-KR": "누월재운의 뜻",
+    "pt-BR": "Esculpindo a Lua, Tecendo as Nuvens",
+    "ru-RU": "Вырезать луну и кроить облака",
+    "th-TH": "Carve the Moon, Weave the Clouds",
+    "vi-VN": "Khắc Lên Ánh Trăng"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21032.png",
+    "thumbnail_uri": "icon/light_cone/21032.png"
+  }
+}

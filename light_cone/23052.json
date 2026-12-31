@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "23052",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "愛如此刻永恆",
+    "zh-CN": "爱如此刻永恒",
+    "de-DE": "Liebe, so ewig wie dieser Moment",
+    "en-US": "This Love, Forever",
+    "es-419": "Amor eterno como este momento",
+    "fr-FR": "Éternel amour",
+    "id-ID": "This Love, Forever",
+    "ja-JP": "愛はいま永遠に",
+    "ko-KR": "이 순간처럼 영원한 사랑",
+    "pt-BR": "Instante de Eterno Amor",
+    "ru-RU": "Как этот миг вечна любовь",
+    "th-TH": "This Love, Forever",
+    "vi-VN": "Nguyện Yêu Như Lúc Này, Mãi Mãi"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/23052.png",
+    "thumbnail_uri": "icon/light_cone/23052.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "22007",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "未來，有我們一起",
+    "zh-CN": "未来，有我们一起",
+    "de-DE": "Gemeinsam in die Zukunft",
+    "en-US": "Tomorrow, Together",
+    "es-419": "Juntos hacia el futuro",
+    "fr-FR": "L'avenir nous verra réunis",
+    "id-ID": "Tomorrow, Together",
+    "ja-JP": "みんなで一緒に未来へ",
+    "ko-KR": "미래엔 우리가 함께할 거야",
+    "pt-BR": "Juntos no Futuro",
+    "ru-RU": "Будущее вместе",
+    "th-TH": "Tomorrow, Together",
+    "vi-VN": "Tương Lai, Có Chúng Ta Cùng Nhau"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/22007.png",
+    "thumbnail_uri": "icon/light_cone/22007.png"
+  }
+}

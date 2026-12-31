@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "character",
+  "id": "1410",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "海瑟音",
+    "zh-CN": "海瑟音",
+    "de-DE": "Hysilens",
+    "en-US": "Hysilens",
+    "es-419": "Hysilens",
+    "fr-FR": "Hysilens",
+    "id-ID": "Hysilens",
+    "ja-JP": "セイレンス",
+    "ko-KR": "히실렌스",
+    "pt-BR": "Hysilens",
+    "ru-RU": "Гисиленса",
+    "th-TH": "Hysilens",
+    "vi-VN": "Hysilens"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/character_portrait/1410.png",
+    "thumbnail_uri": "icon/character/1410.png"
+  }
+}

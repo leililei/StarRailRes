@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "game_id": "honkai-star-rail",
+  "category": "light_cone",
+  "id": "21034",
+  "links": [],
+  "name_i18n": {
+    "zh-TW": "今日亦是和平的一日",
+    "zh-CN": "今日亦是和平的一日",
+    "de-DE": "Heute ist wieder ein friedlicher Tag",
+    "en-US": "Today Is Another Peaceful Day",
+    "es-419": "Hoy es otro día tranquilo",
+    "fr-FR": "Encore une belle journée qui s'annonce",
+    "id-ID": "Today Is Another Peaceful Day",
+    "ja-JP": "今日も平和な一日",
+    "ko-KR": "오늘도 평화로운 하루",
+    "pt-BR": "Hoje é Mais um Dia de Paz",
+    "ru-RU": "Сегодня тоже мирный день",
+    "th-TH": "Today Is Another Peaceful Day",
+    "vi-VN": "Hôm Nay Là Ngày Yên Lành"
+  },
+  "asset": {
+    "type": "image",
+    "uri": "image/light_cone_portrait/21034.png",
+    "thumbnail_uri": "icon/light_cone/21034.png"
+  }
+}
